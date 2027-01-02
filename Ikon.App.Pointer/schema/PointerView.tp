@@ -1,0 +1,15 @@
+# The picture that friends watch: browser -> server -> the friends who have been let in. It is passed on and not kept.
+type    = "PointerView"
+version = 1
+
+[namespaces]
+csharp     = "Ikon.App.Pointer.Protocol"
+typescript = ""
+
+[fields]
+Picture = "binary"
+# Where the pointer is on it, as shares. All 0 when it points nowhere
+Left = "float32"
+Top = "float32"
+Right = "float32"
+Bottom = "float32"

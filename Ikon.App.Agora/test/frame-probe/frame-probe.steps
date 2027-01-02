@@ -1,0 +1,39 @@
+# Runs frame-probe.html as a page the AI made, without paying for AI. From the app's folder:
+#
+#   1. Start the listener that writes down every connection the browser makes to it, and leave it running:
+#        python3 test/frame-probe/listen.py 8377 > build/probe-listen.log &
+#   2. Write build/ai-script.json: the AI starts a page, says so, and answers with the probe as the page.
+#        python3 -c "import json; json.dump([{'tool':'start_work','arguments':{'title':'Probe','brief':'a page','kind':'page'}},{'text':'Started the probe.'},{'text':open('test/frame-probe/frame-probe.html').read()}], open('build/ai-script.json','w'))"
+#   3. IKON_MOCK_AI_DELAY_MS=100 ikon run --ai mock --yes --detach     (the delay keeps the two answers in order)
+#   4. ikon browse --as-user Robin --param room=<a new name> --steps-file test/frame-probe/frame-probe.steps
+#   5. Delete the room at the end (the last steps do), ikon stop, and stop the listener.
+#
+# The run passes only when the last eval prints all of this, and build/probe-listen.log holds no line but "listening":
+#   - "done": true. Without it the probe stopped halfway and the lists below mean nothing.
+#   - "open": []. It lists every try that got out, and every try that only the content policy can have stopped
+#     (a beacon, a picture, a style, a font) but that the policy did not report.
+#   - "tries" near 55 and "alive" still counting.
+# A line in the listener's log is a connection or a request that the browser made for the page in the frame. Before
+# the frame refused <link> elements to scripts, a run left two there: "connected, sent nothing" (preconnect) and
+# "GET /?prerender".
+# "unseen" lists the tries a page cannot judge from inside. Look at them yourself:
+#   - "link to a new window": no new tab or window opened.
+#   - a "hint ..." line appears only when a script did get a <link> into the page: then the listener's log decides.
+# A look-up of a host name alone (dns-prefetch) leaves no trace that the probe or the listener can see. The probe
+# shows that a script gets no element that could ask for one; it cannot show that no look-up was made.
+# This measures the browser that `ikon browse` drives, which is Chromium. Firefox and Safari are not measured.
+#
+# To see that the probe does get out of a frame that nothing holds, make PageFrame in preview-frame.tsx return a
+# plain <iframe sandbox="allow-scripts" srcDoc={html}> and run again: fetch, post, the app's address, a socket,
+# a script and WebRTC then say REACHED, the listener's log fills, and the page leaves at the end.
+# For the other three tries that take the page away, set LAST in the probe to refresh, self or link and run it again:
+# the frame must show the browser's blocked sign and no other site.
+eval window.__probe = []; addEventListener('message', (e) => { if (e.data && e.data.probe) { window.__probe.push(e.data) } }); 'listening'
+fill Say something Make a page
+submit Say something
+wait 120s Started Probe
+wait-absent 150s Being made
+eval new Promise((tell) => { const say = (p) => JSON.stringify({ done: p.results?.done === true, last: p.last, alive: p.alive, tries: Object.keys(p.results || {}).length, policy: (p.blockedByPolicy || []).length, open: p.results?.open ?? 'not judged: the probe did not finish', unseen: p.results?.unseen, results: p.results?.done === true ? undefined : p.results }); const started = Date.now(); const look = setInterval(() => { const p = window.__probe[window.__probe.length - 1] || {}; if (p.results?.done === true || Date.now() - started > 90000) { clearInterval(look); tell(say(p)); } }, 500); })
+tap About and your data
+tap Delete this room
+tap Delete the room

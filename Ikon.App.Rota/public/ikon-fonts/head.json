@@ -1,0 +1,65 @@
+[
+  {
+    "tag": "link",
+    "attrs": {
+      "rel": "preload",
+      "as": "font",
+      "type": "font/woff2",
+      "href": "/ikon-fonts/files/-F63fjptAgt5VM-kVkqdyU8n1i8q1w.woff2",
+      "crossorigin": true
+    },
+    "injectTo": "head"
+  },
+  {
+    "tag": "link",
+    "attrs": {
+      "rel": "preload",
+      "as": "font",
+      "type": "font/woff2",
+      "href": "/ikon-fonts/files/-F6qfjptAgt5VM-kVkqdyU8n3twJwlBFgg.woff2",
+      "crossorigin": true
+    },
+    "injectTo": "head"
+  },
+  {
+    "tag": "link",
+    "attrs": {
+      "rel": "preload",
+      "as": "font",
+      "type": "font/woff2",
+      "href": "/ikon-fonts/files/-F6qfjptAgt5VM-kVkqdyU8n3vAOwlBFgg.woff2",
+      "crossorigin": true
+    },
+    "injectTo": "head"
+  },
+  {
+    "tag": "link",
+    "attrs": {
+      "rel": "preload",
+      "as": "font",
+      "type": "font/woff2",
+      "href": "/ikon-fonts/files/-F6qfjptAgt5VM-kVkqdyU8n3pQPwlBFgg.woff2",
+      "crossorigin": true
+    },
+    "injectTo": "head"
+  },
+  {
+    "tag": "link",
+    "attrs": {
+      "rel": "preload",
+      "as": "font",
+      "type": "font/woff2",
+      "href": "/ikon-fonts/files/zYXzKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1syxeKYY.woff2",
+      "crossorigin": true
+    },
+    "injectTo": "head"
+  },
+  {
+    "tag": "link",
+    "attrs": {
+      "rel": "stylesheet",
+      "href": "/ikon-fonts/fonts.css"
+    },
+    "injectTo": "head"
+  }
+]

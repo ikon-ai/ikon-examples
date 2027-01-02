@@ -1,0 +1,187 @@
+{
+  "Id": "ja-llamas",
+  "Language": "ja",
+  "Title": "ラマ4ひき、門なし",
+  "Happened": "10:30に、だれかが放牧場をあけて、じまんのラマ4ひきを村のお祭りに逃がしてしまいました。",
+  "Picture": "rooms/llamas.jpg",
+  "Plot": {
+    "Culprit": 3,
+    "Scene": 2,
+    "Time": 1,
+    "Places": 5,
+    "Paths": [
+      [
+        2,
+        3,
+        3,
+        4
+      ],
+      [
+        2,
+        1,
+        1,
+        0
+      ],
+      [
+        2,
+        1,
+        3,
+        0
+      ],
+      [
+        0,
+        2,
+        3,
+        2
+      ]
+    ],
+    "Lies": [
+      {
+        "Suspect": 3,
+        "Time": 1,
+        "Place": 3
+      },
+      {
+        "Suspect": 0,
+        "Time": 1,
+        "Place": 4
+      }
+    ],
+    "Proofs": [
+      {
+        "Time": 1,
+        "Place": 4,
+        "Who": null
+      },
+      {
+        "Time": 3,
+        "Place": 0,
+        "Who": 1
+      },
+      {
+        "Time": 2,
+        "Place": 3,
+        "Who": 0
+      }
+    ],
+    "Touchy": [
+      1,
+      2,
+      3,
+      1
+    ]
+  },
+  "Times": [
+    "10:00",
+    "10:30",
+    "11:00",
+    "11:30"
+  ],
+  "Places": [
+    "パン屋",
+    "果樹園",
+    "放牧場",
+    "納屋",
+    "喫茶室"
+  ],
+  "Suspects": [
+    {
+      "Name": "ルーファス",
+      "Role": "町長",
+      "Look": {
+        "Body": "Round",
+        "Skin": "Peach",
+        "Hair": "None",
+        "HairColor": "Ginger",
+        "Hat": "Top",
+        "Glasses": "Monocle",
+        "FacialHair": "Moustache",
+        "Outfit": "Suit",
+        "Cloth": "Poppy",
+        "Trim": "Butter"
+      },
+      "Voice": "Daniel",
+      "Manner": "Pompous and booming, speaks as if to a crowd, and always comes back to the ribbon he is going to cut.",
+      "Confession": "わかったよ! 10:30には納屋にいたんだ。賞のたすきをかけてみてたのさ。ヤギ用だけど、わたしのほうがずっとにあうんだ!",
+      "Offended": "わたしが? 町長はお祭りをひらくのが仕事だよ、きみ。門をあけるのは仕事じゃない!"
+    },
+    {
+      "Name": "イングリッド",
+      "Role": "郵便屋さん",
+      "Look": {
+        "Body": "Tall",
+        "Skin": "Porcelain",
+        "Hair": "Bob",
+        "HairColor": "Blond",
+        "Hat": "Cap",
+        "Glasses": "Square",
+        "FacialHair": "None",
+        "Outfit": "Uniform",
+        "Cloth": "Sky",
+        "Trim": "Butter"
+      },
+      "Voice": "Alice",
+      "Manner": "Exact and brisk, counts everything, and always comes back to letters with too few stamps.",
+      "Confession": "",
+      "Offended": "わたし? 自分あてじゃないものは、あけたことがないわ。"
+    },
+    {
+      "Name": "トビアス",
+      "Role": "養蜂家",
+      "Look": {
+        "Body": "Sturdy",
+        "Skin": "Umber",
+        "Hair": "Short",
+        "HairColor": "Grey",
+        "Hat": "Straw",
+        "Glasses": "None",
+        "FacialHair": "Beard",
+        "Outfit": "Overalls",
+        "Cloth": "Leaf",
+        "Trim": "Butter"
+      },
+      "Voice": "Bill",
+      "Manner": "Slow and calm, long pauses, compares everything to bees, and asks what the bees would say.",
+      "Confession": "",
+      "Offended": "ぼく? ちがうよ。ミツバチが教えてくれたはずさ。"
+    },
+    {
+      "Name": "ウィルマ",
+      "Role": "編み物の先生",
+      "Look": {
+        "Body": "Small",
+        "Skin": "Honey",
+        "Hair": "Afro",
+        "HairColor": "Brown",
+        "Hat": "None",
+        "Glasses": "Round",
+        "FacialHair": "None",
+        "Outfit": "Jumper",
+        "Cloth": "Pink",
+        "Trim": "Teal"
+      },
+      "Voice": "Jessica",
+      "Manner": "Chatty and warm, starts in the middle of a story, and always comes back to how soft something is.",
+      "Confession": "ああ、もう、わかったわ! 10:30には放牧場にいたの。毛がふわふわであったかそうで、しかもこっちを見たのよ!",
+      "Offended": "わたし? 目を数えてたのよ! また最初からやりなおしだわ。"
+    }
+  ],
+  "Things": [
+    {
+      "Name": "小さな札",
+      "Kind": "Note",
+      "Text": "喫茶室のドアにかかっていた札です。«ティーポットのたいへん。すぐもどります。» 10:30にかけられて、中にはだれもいませんでした。"
+    },
+    {
+      "Name": "レシート",
+      "Kind": "Receipt",
+      "Text": "パン屋のレシートです。11:30、パン1こ、切手2まい、はらったのはイングリッド。"
+    },
+    {
+      "Name": "賞の写真",
+      "Kind": "Camera",
+      "Text": "このカメラの写真は11:00のものです。納屋でヤギとあくしゅをするルーファスがうつっています。"
+    }
+  ],
+  "Ending": "ウィルマは、ラマたちにふわふわのお城を見せてあげると約束していました。そして、約束はちゃんとまもる人なのです。4ひきとも元気で、そのうち1ぴきはケーキをもらいました。"
+}

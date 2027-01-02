@@ -1,0 +1,159 @@
+{
+  "Id": "de-cake",
+  "Language": "de",
+  "Title": "Die hohle Torte",
+  "Happened": "Um 3:00 hat jemand in der Speisekammer die ganze Mitte aus der Hochzeitstorte gefuttert.",
+  "Picture": "rooms/cake.jpg",
+  "Plot": {
+    "Culprit": 0,
+    "Scene": 1,
+    "Time": 2,
+    "Places": 4,
+    "Paths": [
+      [
+        2,
+        1,
+        1,
+        2
+      ],
+      [
+        0,
+        2,
+        3,
+        0
+      ],
+      [
+        3,
+        3,
+        2,
+        0
+      ]
+    ],
+    "Lies": [
+      {
+        "Suspect": 0,
+        "Time": 2,
+        "Place": 3
+      },
+      {
+        "Suspect": 1,
+        "Time": 2,
+        "Place": 0
+      }
+    ],
+    "Proofs": [
+      {
+        "Time": 1,
+        "Place": 1,
+        "Who": 0
+      },
+      {
+        "Time": 0,
+        "Place": 0,
+        "Who": 1
+      },
+      {
+        "Time": 2,
+        "Place": 0,
+        "Who": null
+      }
+    ],
+    "Touchy": [
+      2,
+      2,
+      2
+    ]
+  },
+  "Times": [
+    "2:00",
+    "2:30",
+    "3:00",
+    "3:30"
+  ],
+  "Places": [
+    "Gewächshaus",
+    "Speisekammer",
+    "Terrasse",
+    "Keller"
+  ],
+  "Suspects": [
+    {
+      "Name": "Dotty",
+      "Role": "Großtante",
+      "Look": {
+        "Body": "Small",
+        "Skin": "Porcelain",
+        "Hair": "Bun",
+        "HairColor": "White",
+        "Hat": "Flowers",
+        "Glasses": "Round",
+        "FacialHair": "None",
+        "Outfit": "Dress",
+        "Cloth": "Plum",
+        "Trim": "Butter"
+      },
+      "Voice": "Lily",
+      "Manner": "Sweet and grand, calls everybody dear, and always comes back to how long she has waited for a slice of cake.",
+      "Confession": "Ach, na gut, mein Kind! Um 3:00 war ich in der Speisekammer. Ich wollte nur nachsehen, ob die Mitte wirklich so saftig ist, wie alle sagen!",
+      "Offended": "Ich? In meinem Alter? Das kränkt mich sehr, mein Kind."
+    },
+    {
+      "Name": "Marvin",
+      "Role": "Trauzeuge",
+      "Look": {
+        "Body": "Tall",
+        "Skin": "Bronze",
+        "Hair": "Curly",
+        "HairColor": "Black",
+        "Hat": "None",
+        "Glasses": "None",
+        "FacialHair": "Moustache",
+        "Outfit": "Suit",
+        "Cloth": "Teal",
+        "Trim": "Butter"
+      },
+      "Voice": "Will",
+      "Manner": "Nervous and terribly polite, apologises to furniture, and always comes back to the speech he has to give.",
+      "Confession": "Na gut, na gut! Um 3:00 war ich im Keller und habe meine Hochzeitsrede für die Essiggurken geübt. Sie waren ein wunderbares Publikum!",
+      "Offended": "Ich? Tut mir sehr leid, aber nein. Tut mir leid. Nein."
+    },
+    {
+      "Name": "Pilar",
+      "Role": "Floristin",
+      "Look": {
+        "Body": "Round",
+        "Skin": "Honey",
+        "Hair": "Long",
+        "HairColor": "Brown",
+        "Hat": "None",
+        "Glasses": "None",
+        "FacialHair": "None",
+        "Outfit": "Apron",
+        "Cloth": "Poppy",
+        "Trim": "Cream"
+      },
+      "Voice": "Matilda",
+      "Manner": "Blunt and quick, judges everybody by the plant they would be, and always comes back to her peonies.",
+      "Confession": "",
+      "Offended": "Ich? Ich mag nicht mal Kuchen. Ich mag Pfingstrosen."
+    }
+  ],
+  "Things": [
+    {
+      "Name": "Schnappschuss",
+      "Kind": "Photo",
+      "Text": "Ein Schnappschuss von Dotty, wie sie in der Speisekammer vor der Torte Wache steht. Die Uhr hinter ihr zeigt 2:30."
+    },
+    {
+      "Name": "Gästebuch",
+      "Kind": "Book",
+      "Text": "Das Gästebuch vom Gewächshaus. Die letzte Zeile ist von 2:00: «Marvin. Hat einer Zitrone Hallo gesagt.»"
+    },
+    {
+      "Name": "Türzettel",
+      "Kind": "Note",
+      "Text": "Ein Zettel von der Tür zum Gewächshaus: «Boden frisch gewischt. Um 3:00 abgeschlossen, und niemand drin!»"
+    }
+  ],
+  "Ending": "Dotty hat seit ihrem neunten Lebensjahr bei jeder Hochzeit das erste Stück versprochen bekommen und nie bekommen. Diesmal hat sie in der Mitte angefangen, damit es keiner merkt."
+}

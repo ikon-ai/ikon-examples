@@ -1,0 +1,43 @@
+R: 1
+A: value
+V: 1,152.00
+Q: Pike Pro 14 laptop, 32 GB memory, 1 TB drive. £1,152.00 each
+C: Our prices are in pounds sterling and include VAT at 20%
+B: unit
+T: once
+X: incl
+R: 1
+A: value
+V: 3,960.00
+Q: Care pack for three years, covering all 40 laptops. £3,960.00 in total
+C: Our prices are in pounds sterling and include VAT at 20%
+B: total
+T: once
+X: incl
+R: 1
+A: value
+V: 360.00
+Q: Shipping to Finland. £360.00
+C: Our prices are in pounds sterling and include VAT at 20%
+B: total
+T: once
+X: incl
+R: 2
+A: value
+V: 8 March 2027
+Q: The laptops are delivered on 8 March 2027
+R: 3
+A: value
+V: 3
+Q: Each laptop has a warranty of 3 years
+R: 4
+A: value
+V: 32
+Q: Pike Pro 14 laptop, 32 GB memory
+R: 5
+A: no
+Q: We do not offer on-site repair
+R: 6
+A: value
+V: 14
+Q: Payment is due within 14 days of the invoice date

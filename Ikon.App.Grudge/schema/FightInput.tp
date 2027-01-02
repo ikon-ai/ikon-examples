@@ -1,0 +1,15 @@
+# Fighter to server, about 30 times a second: what the fighter does. Each one repeats the last few steps, so the
+# next makes up for a lost one.
+type       = "FightInput"
+version    = 1
+unreliable = true
+
+[namespaces]
+csharp     = "Ikon.App.Grudge.Protocol"
+typescript = ""
+
+[fields]
+# The step of the arena's clock that the last input is for
+Step   = "int32"
+# Three bytes for each step, the oldest first: the way to go in x and z from -100 to 100, and the buttons of move.js
+Inputs = "binary"

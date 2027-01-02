@@ -1,0 +1,187 @@
+{
+  "Id": "sv-llamas",
+  "Language": "sv",
+  "Title": "Fyra lamor, ingen grind",
+  "Happened": "Klockan 10:30 var det någon som öppnade hagen och släppte ut fyra prisbelönta lamor på byfesten.",
+  "Picture": "rooms/llamas.jpg",
+  "Plot": {
+    "Culprit": 3,
+    "Scene": 2,
+    "Time": 1,
+    "Places": 5,
+    "Paths": [
+      [
+        2,
+        3,
+        3,
+        4
+      ],
+      [
+        2,
+        1,
+        1,
+        0
+      ],
+      [
+        2,
+        1,
+        3,
+        0
+      ],
+      [
+        0,
+        2,
+        3,
+        2
+      ]
+    ],
+    "Lies": [
+      {
+        "Suspect": 3,
+        "Time": 1,
+        "Place": 3
+      },
+      {
+        "Suspect": 0,
+        "Time": 1,
+        "Place": 4
+      }
+    ],
+    "Proofs": [
+      {
+        "Time": 1,
+        "Place": 4,
+        "Who": null
+      },
+      {
+        "Time": 3,
+        "Place": 0,
+        "Who": 1
+      },
+      {
+        "Time": 2,
+        "Place": 3,
+        "Who": 0
+      }
+    ],
+    "Touchy": [
+      1,
+      2,
+      3,
+      1
+    ]
+  },
+  "Times": [
+    "10:00",
+    "10:30",
+    "11:00",
+    "11:30"
+  ],
+  "Places": [
+    "Bageri",
+    "Fruktträdgård",
+    "Hage",
+    "Lada",
+    "Tesalong"
+  ],
+  "Suspects": [
+    {
+      "Name": "Rufus",
+      "Role": "borgmästare",
+      "Look": {
+        "Body": "Round",
+        "Skin": "Peach",
+        "Hair": "None",
+        "HairColor": "Ginger",
+        "Hat": "Top",
+        "Glasses": "Monocle",
+        "FacialHair": "Moustache",
+        "Outfit": "Suit",
+        "Cloth": "Poppy",
+        "Trim": "Butter"
+      },
+      "Voice": "Daniel",
+      "Manner": "Pompous and booming, speaks as if to a crowd, and always comes back to the ribbon he is going to cut.",
+      "Confession": "Okej då! Klockan 10:30 var jag i ladan och provade prisbandet. Det är gjort för en get, men det passar mig bättre!",
+      "Offended": "Jag? En borgmästare öppnar fester, min vän, inte grindar!"
+    },
+    {
+      "Name": "Ingrid",
+      "Role": "brevbärare",
+      "Look": {
+        "Body": "Tall",
+        "Skin": "Porcelain",
+        "Hair": "Bob",
+        "HairColor": "Blond",
+        "Hat": "Cap",
+        "Glasses": "Square",
+        "FacialHair": "None",
+        "Outfit": "Uniform",
+        "Cloth": "Sky",
+        "Trim": "Butter"
+      },
+      "Voice": "Alice",
+      "Manner": "Exact and brisk, counts everything, and always comes back to letters with too few stamps.",
+      "Confession": "",
+      "Offended": "Jag? Jag har aldrig öppnat något som inte var adresserat till mig."
+    },
+    {
+      "Name": "Tobias",
+      "Role": "biodlare",
+      "Look": {
+        "Body": "Sturdy",
+        "Skin": "Umber",
+        "Hair": "Short",
+        "HairColor": "Grey",
+        "Hat": "Straw",
+        "Glasses": "None",
+        "FacialHair": "Beard",
+        "Outfit": "Overalls",
+        "Cloth": "Leaf",
+        "Trim": "Butter"
+      },
+      "Voice": "Bill",
+      "Manner": "Slow and calm, long pauses, compares everything to bees, and asks what the bees would say.",
+      "Confession": "",
+      "Offended": "Jag? Nej. Bina hade sagt till."
+    },
+    {
+      "Name": "Wilma",
+      "Role": "stickningslärare",
+      "Look": {
+        "Body": "Small",
+        "Skin": "Honey",
+        "Hair": "Afro",
+        "HairColor": "Brown",
+        "Hat": "None",
+        "Glasses": "Round",
+        "FacialHair": "None",
+        "Outfit": "Jumper",
+        "Cloth": "Pink",
+        "Trim": "Teal"
+      },
+      "Voice": "Jessica",
+      "Manner": "Chatty and warm, starts in the middle of a story, and always comes back to how soft something is.",
+      "Confession": "Äh, jaja! Jag var i hagen klockan 10:30! De såg så varma ut i all den ullen, och de tittade på mig!",
+      "Offended": "Jag? Jag räknade maskor! Nu måste jag börja om."
+    }
+  ],
+  "Things": [
+    {
+      "Name": "Liten skylt",
+      "Kind": "Note",
+      "Text": "En skylt från tesalongens dörr: «Tekanneakut. Strax tillbaka.» Den hängdes upp klockan 10:30, när ingen fanns kvar därinne."
+    },
+    {
+      "Name": "Kvitto",
+      "Kind": "Receipt",
+      "Text": "Ett kvitto från bageriet, 11:30: en bulle, två frimärken, betalat av Ingrid."
+    },
+    {
+      "Name": "Prisfoto",
+      "Kind": "Camera",
+      "Text": "Bilden i den här kameran är från 11:00: Rufus i ladan när han skakar hand med en get."
+    }
+  ],
+  "Ending": "Wilma hade lovat lamorna att de skulle få titta på hoppborgen, och Wilma håller vad hon lovar. Alla fyra mår bra, och en av dem vann en tårta."
+}

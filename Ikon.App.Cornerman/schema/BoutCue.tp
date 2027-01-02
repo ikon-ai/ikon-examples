@@ -1,0 +1,20 @@
+# Server to everybody at a ring: something that is seen or heard once.
+type    = "BoutCue"
+version = 1
+
+[namespaces]
+csharp     = "Ikon.App.Cornerman.Protocol"
+typescript = ""
+
+[fields]
+Bout    = "int32"
+# Happened in Bout.cs, and from 100 on Said in Hall.cs
+Kind    = "int32"
+# 0 for the blue corner, 1 for the red one, -1 for neither
+Who     = "int32"
+Move    = "int32"
+Power   = "float32"
+Words   = "string"
+Seconds = "float32"
+# The word has worked for the coach: it was asked for, or it was obeyed
+Good    = "bool"

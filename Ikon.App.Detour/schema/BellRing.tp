@@ -1,0 +1,11 @@
+# Somebody rings their bell: client -> server, and from the server to everybody else
+type    = "BellRing"
+version = 1
+
+[namespaces]
+csharp     = "Ikon.App.Detour.Protocol"
+typescript = ""
+
+[fields]
+# Set by the server
+Rider = "int32"

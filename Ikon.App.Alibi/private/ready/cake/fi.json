@@ -1,0 +1,159 @@
+{
+  "Id": "fi-cake",
+  "Language": "fi",
+  "Title": "Ontto kakku",
+  "Happened": "Kello 3:00 joku söi ruokakomerossa hääkakusta koko keskiosan.",
+  "Picture": "rooms/cake.jpg",
+  "Plot": {
+    "Culprit": 0,
+    "Scene": 1,
+    "Time": 2,
+    "Places": 4,
+    "Paths": [
+      [
+        2,
+        1,
+        1,
+        2
+      ],
+      [
+        0,
+        2,
+        3,
+        0
+      ],
+      [
+        3,
+        3,
+        2,
+        0
+      ]
+    ],
+    "Lies": [
+      {
+        "Suspect": 0,
+        "Time": 2,
+        "Place": 3
+      },
+      {
+        "Suspect": 1,
+        "Time": 2,
+        "Place": 0
+      }
+    ],
+    "Proofs": [
+      {
+        "Time": 1,
+        "Place": 1,
+        "Who": 0
+      },
+      {
+        "Time": 0,
+        "Place": 0,
+        "Who": 1
+      },
+      {
+        "Time": 2,
+        "Place": 0,
+        "Who": null
+      }
+    ],
+    "Touchy": [
+      2,
+      2,
+      2
+    ]
+  },
+  "Times": [
+    "2:00",
+    "2:30",
+    "3:00",
+    "3:30"
+  ],
+  "Places": [
+    "Kasvihuone",
+    "Ruokakomero",
+    "Terassi",
+    "Kellari"
+  ],
+  "Suspects": [
+    {
+      "Name": "Dotty",
+      "Role": "isotäti",
+      "Look": {
+        "Body": "Small",
+        "Skin": "Porcelain",
+        "Hair": "Bun",
+        "HairColor": "White",
+        "Hat": "Flowers",
+        "Glasses": "Round",
+        "FacialHair": "None",
+        "Outfit": "Dress",
+        "Cloth": "Plum",
+        "Trim": "Butter"
+      },
+      "Voice": "Lily",
+      "Manner": "Sweet and grand, calls everybody dear, and always comes back to how long she has waited for a slice of cake.",
+      "Confession": "No hyvä on, kulta! Olin ruokakomerossa kello 3:00. Halusin vain nähdä, onko kakun keskusta yhtä mehukas kuin kaikki sanoivat!",
+      "Offended": "Minäkö? Tässä iässä? Olen kovin loukkaantunut, kulta."
+    },
+    {
+      "Name": "Marvin",
+      "Role": "bestman",
+      "Look": {
+        "Body": "Tall",
+        "Skin": "Bronze",
+        "Hair": "Curly",
+        "HairColor": "Black",
+        "Hat": "None",
+        "Glasses": "None",
+        "FacialHair": "Moustache",
+        "Outfit": "Suit",
+        "Cloth": "Teal",
+        "Trim": "Butter"
+      },
+      "Voice": "Will",
+      "Manner": "Nervous and terribly polite, apologises to furniture, and always comes back to the speech he has to give.",
+      "Confession": "Hyvä on, hyvä on! Kello 3:00 olin kellarissa harjoittelemassa hääpuhettani suolakurkuille. Ne olivat ihana yleisö!",
+      "Offended": "Minäkö? Anteeksi kamalasti, mutta ei. Anteeksi. Ei."
+    },
+    {
+      "Name": "Pilar",
+      "Role": "floristi",
+      "Look": {
+        "Body": "Round",
+        "Skin": "Honey",
+        "Hair": "Long",
+        "HairColor": "Brown",
+        "Hat": "None",
+        "Glasses": "None",
+        "FacialHair": "None",
+        "Outfit": "Apron",
+        "Cloth": "Poppy",
+        "Trim": "Cream"
+      },
+      "Voice": "Matilda",
+      "Manner": "Blunt and quick, judges everybody by the plant they would be, and always comes back to her peonies.",
+      "Confession": "",
+      "Offended": "Minäkö? En edes pidä kakusta. Pidän pioneista."
+    }
+  ],
+  "Things": [
+    {
+      "Name": "Valokuva",
+      "Kind": "Photo",
+      "Text": "Valokuva, jossa Dotty vartioi kakkua ruokakomerossa. Hänen takanaan olevan kellon mukaan aika on 2:30."
+    },
+    {
+      "Name": "Vieraskirja",
+      "Kind": "Book",
+      "Text": "Kasvihuoneen vieraskirja. Viimeinen rivi on kello 2:00: «Marvin. Sanoi päivää sitruunalle.»"
+    },
+    {
+      "Name": "Ovilappu",
+      "Kind": "Note",
+      "Text": "Lappu kasvihuoneen ovesta: «Lattia juuri pesty. Lukittu kello 3:00, eikä sisällä ole ketään!»"
+    }
+  ],
+  "Ending": "Dottylle on luvattu ensimmäinen pala kaikissa häissä siitä asti, kun hän oli yhdeksän, eikä hän ole koskaan saanut sitä. Tällä kertaa hän aloitti keskeltä, jottei kukaan huomaisi."
+}

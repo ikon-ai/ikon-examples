@@ -1,0 +1,12 @@
+# Browser -> server: the person who is helped has pressed something on the page.
+type    = "PointerAct"
+version = 1
+
+[namespaces]
+csharp     = "Ikon.App.Pointer.Protocol"
+typescript = ""
+
+[fields]
+# One of the names in ListenToStage and ActAsync in PointerApp.Helping.cs
+What = "string"
+Value = "string"

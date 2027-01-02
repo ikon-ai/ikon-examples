@@ -1,0 +1,21 @@
+[package]
+name = "demake-wasm"
+version = "0.1.0"
+description = "The DEMAKE ONE silicon behind a flat ABI, for wasm hosts"
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[lib]
+# cdylib for the wasm host, rlib so the ABI is reachable from a native test.
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+demake-one = { path = "../demake-one" }
+
+[lints.rust]
+missing_docs = "warn"
+
+[lints.clippy]
+all = "warn"

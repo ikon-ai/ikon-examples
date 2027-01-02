@@ -1,0 +1,17 @@
+{
+  "Id": "seesaw", "Folder": "ready/seesaw", "Title": "How can a child lift a grown-up?", "Language": "en", "Level": "9 to 12",
+  "Simplified": "This plank weighs nothing. A real one has a weight of its own, but that is the same on both sides.",
+  "Later": "Remember the child and the grown-up on the plank? Make it balance again.",
+  "Steps": [
+    { "Board": "balance left=60 left_at=2 right=20 right_at=2 left_name=\"Grown-up\" right_name=\"Child\" look=people fixed=left,right later=distances\ntitle \"How can a child lift a grown-up?\"\nknob left_at \"Grown-up\" 1..6 step 0.5 = 2 unit \"m\"\nknob right_at \"Child\" 1..6 step 0.5 = 2 unit \"m\"",
+      "Say": "Take [stone] a stone, and put [beam] a long plank on it. A grown-up sits [left] here, sixty kilos. And a child sits [right] there, only twenty. Down goes the grown-up. No surprise." },
+    { "Board": "", "Say": "But a plank doesn't only care about kilos. It cares about [distances] how far out they sit. Kilos times metres is the turning force. Here that's {left_turn} on this side, against {right_turn} on the other.",
+      "Ask": "Drag them along the plank until it balances.", "Goal": "tilt == 0",
+      "Hint": "The grown-up weighs three times as much. So the child has to sit three times as far out.",
+      "Praise": "Balanced! The child sits three times as far out as the grown-up, because the grown-up weighs three times as much." },
+    { "Board": "", "Say": "People have used this for thousands of years. A crowbar does it, and scissors, and a wheelbarrow. Let me [left_at=2] put them back [right_at=2] where they were.",
+      "Ask": "Now let the child lift the grown-up into the air.", "Goal": "tilt > 10",
+      "Hint": "Bring the grown-up close to the stone, and send the child far out.",
+      "Praise": "Up you go! It isn't free, though. The child has to go down a long way to lift the grown-up just a little." }
+  ]
+}

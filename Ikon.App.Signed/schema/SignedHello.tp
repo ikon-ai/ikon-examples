@@ -1,0 +1,11 @@
+# Browser to server: the page is ready to draw the card, and wants everything on it that it may see.
+type    = "SignedHello"
+version = 1
+
+[namespaces]
+csharp     = "Ikon.App.Signed.Protocol"
+typescript = ""
+
+[fields]
+# How often the page has asked, for the log
+Number = "int32"

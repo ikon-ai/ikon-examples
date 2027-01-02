@@ -1,0 +1,21 @@
+[
+  {
+    "tag": "link",
+    "attrs": {
+      "rel": "preload",
+      "as": "font",
+      "type": "font/woff2",
+      "href": "/ikon-fonts/files/V8mDoQDjQSkFtoMM3T6r8E7mPbF4Cw.woff2",
+      "crossorigin": true
+    },
+    "injectTo": "head"
+  },
+  {
+    "tag": "link",
+    "attrs": {
+      "rel": "stylesheet",
+      "href": "/ikon-fonts/fonts.css"
+    },
+    "injectTo": "head"
+  }
+]

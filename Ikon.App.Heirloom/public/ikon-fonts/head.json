@@ -1,0 +1,43 @@
+[
+  {
+    "tag": "link",
+    "attrs": {
+      "rel": "preload",
+      "as": "font",
+      "type": "font/woff2",
+      "href": "/ikon-fonts/files/9Bt23C1KxNDXMspQ1lPyU89-1h6ONRlW45G04pIo.woff2",
+      "crossorigin": true
+    },
+    "injectTo": "head"
+  },
+  {
+    "tag": "link",
+    "attrs": {
+      "rel": "preload",
+      "as": "font",
+      "type": "font/woff2",
+      "href": "/ikon-fonts/files/9Bt73C1KxNDXMspQ1lPyU89-1h6ONRlW45G8Wbc9dCWP.woff2",
+      "crossorigin": true
+    },
+    "injectTo": "head"
+  },
+  {
+    "tag": "link",
+    "attrs": {
+      "rel": "preload",
+      "as": "font",
+      "type": "font/woff2",
+      "href": "/ikon-fonts/files/6NUu8FyLNQOQZAnv9bYEvDiIdE9Ea92uemAk_WBq8U_9v0c2Wa0K7iN7hzFUPJH58nib14c7qv8.woff2",
+      "crossorigin": true
+    },
+    "injectTo": "head"
+  },
+  {
+    "tag": "link",
+    "attrs": {
+      "rel": "stylesheet",
+      "href": "/ikon-fonts/fonts.css"
+    },
+    "injectTo": "head"
+  }
+]

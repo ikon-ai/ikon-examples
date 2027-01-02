@@ -1,0 +1,292 @@
+.hunch {
+  --data: #f2b705;
+  --rest: #eee9db;
+  --soft: #6e6a60;
+  width: 100%;
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+
+.hunch button {
+  border: 0;
+  padding: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.hunch button:focus-visible {
+  outline: 2px solid #1e1d1a;
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+
+.hunch i {
+  background: var(--data);
+  transition:
+    width 0.45s cubic-bezier(0.2, 0.8, 0.2, 1),
+    height 0.45s cubic-bezier(0.2, 0.8, 0.2, 1),
+    bottom 0.45s cubic-bezier(0.2, 0.8, 0.2, 1),
+    background 0.2s;
+}
+
+.hunch i[data-below] {
+  background: #e4572e;
+}
+
+.hunch [data-faded] i {
+  background: var(--rest);
+}
+
+.hunch button:hover i {
+  background: #d9a200;
+}
+
+.hunch-bars {
+  display: grid;
+  grid-template-columns: minmax(0, 38%) 1fr minmax(58px, max-content);
+  column-gap: 12px;
+}
+
+.hunch .hunch-bar {
+  display: grid;
+  grid-column: 1 / -1;
+  grid-template-columns: subgrid;
+  align-items: center;
+  height: 32px;
+}
+
+.hunch-label {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.hunch-track {
+  height: 18px;
+}
+
+.hunch-track i {
+  display: block;
+  min-width: 2px;
+  height: 100%;
+  border-radius: 4px;
+}
+
+.hunch-text {
+  text-align: right;
+  white-space: nowrap;
+  font-weight: 600;
+}
+
+.hunch [data-faded] :is(.hunch-label, .hunch-text) {
+  color: var(--soft);
+}
+
+.hunch-columns {
+  position: relative;
+  padding: 26px 0 0 44px;
+}
+
+.hunch-grid {
+  position: absolute;
+  inset: 26px 0 26px;
+}
+
+.hunch-grid span {
+  position: absolute;
+  left: 0;
+  right: 0;
+  transform: translateY(50%);
+  color: var(--soft);
+  font-size: 12px;
+}
+
+.hunch-grid span::after {
+  content: '';
+  position: absolute;
+  inset: 50% 0 auto 44px;
+  border-top: 1px solid #f0ece1;
+}
+
+.hunch-row {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(var(--count), minmax(0, 1fr));
+  height: 200px;
+}
+
+.hunch .hunch-column {
+  position: relative;
+  height: 100%;
+}
+
+.hunch-column i {
+  position: absolute;
+  left: 12%;
+  right: 12%;
+  min-height: 2px;
+  border-radius: 4px;
+}
+
+.hunch-column b {
+  position: absolute;
+  left: 50%;
+  z-index: 1;
+  translate: -50% -4px;
+  padding: 3px 8px;
+  border-radius: 8px;
+  background: #1e1d1a;
+  color: #fff;
+  font-weight: 600;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.hunch-column b small {
+  margin-left: 6px;
+  font-weight: 400;
+  opacity: 0.7;
+}
+
+.hunch-column:is(:hover, :focus-visible, [aria-pressed='true']) b {
+  opacity: 1;
+}
+
+.hunch-names {
+  height: 26px;
+  align-items: end;
+  color: var(--soft);
+  font-size: 12px;
+}
+
+.hunch-names span {
+  display: flex;
+  justify-content: center;
+  white-space: nowrap;
+}
+
+.hunch-plot {
+  position: relative;
+  touch-action: pan-y;
+}
+
+.hunch-plot svg {
+  display: block;
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+.hunch-plot text {
+  fill: var(--soft);
+  font-size: 12px;
+}
+
+.hunch-rule {
+  stroke: #f0ece1;
+}
+
+.hunch-cross {
+  stroke: #1e1d1a;
+  stroke-dasharray: 2 3;
+}
+
+.hunch-land {
+  fill: #ece7da;
+}
+
+.hunch-dots {
+  fill: none;
+  stroke: #dc8a00;
+  stroke-linecap: round;
+  stroke-opacity: 0.45;
+}
+
+.hunch-near {
+  fill: none;
+  stroke: #1e1d1a;
+  stroke-width: 2;
+}
+
+.hunch-tip {
+  position: absolute;
+  top: 0;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  translate: -50% 0;
+  padding: 6px 10px;
+  border-radius: 10px;
+  background: #1e1d1a;
+  color: #fff;
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+.hunch-tip small {
+  opacity: 0.7;
+}
+
+.hunch-tip i,
+.hunch-key i {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  margin-right: 6px;
+  border-radius: 50%;
+}
+
+.hunch-key {
+  position: absolute;
+  right: 0;
+  bottom: 100%;
+  display: flex;
+  gap: 14px;
+  color: var(--soft);
+}
+
+.hunch-axes {
+  position: absolute;
+  right: 0;
+  top: -4px;
+  color: var(--soft);
+}
+
+.hunch-table {
+  max-height: 380px;
+  overflow: auto;
+}
+
+.hunch-table table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.hunch-table :is(th, td) {
+  padding: 7px 14px 7px 0;
+  border-bottom: 1px solid #f0ece1;
+  text-align: left;
+  vertical-align: top;
+}
+
+.hunch-table th {
+  position: sticky;
+  top: 0;
+  background: #fff;
+  color: var(--soft);
+  font-weight: 500;
+}
+
+.hunch-table [data-number] {
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hunch i {
+    transition: none;
+  }
+}

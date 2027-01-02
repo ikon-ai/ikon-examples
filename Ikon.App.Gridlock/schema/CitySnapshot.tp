@@ -1,0 +1,28 @@
+# Server -> every client, ~25 Hz: the whole city in one datagram.
+# Every snapshot is complete, so the next one makes up for a lost one. Cars and lights are
+# packed into bytes by hand, because a nested array would spend more on field headers than
+# on the values. A thousand cars fit in under 10 KB.
+type       = "CitySnapshot"
+version    = 1
+unreliable = true
+
+[namespaces]
+csharp     = "Ikon.App.Gridlock.Protocol"
+typescript = ""
+
+[fields]
+# Monotonic tick counter; the client uses it to drop snapshots that arrive out of order.
+Tick = "uint32"
+# Server clock in seconds when this snapshot was taken - the timebase the client interpolates on.
+Time = "float32"
+Cols = "int32"
+Rows = "int32"
+# Cars, 8 bytes each, little-endian: u16 id, u16 position (0..65535 across the
+# axis), u8 speed (0..255 of the top speed), u8 lane, u8 flags (bit0 axis,
+# bit1 direction, bits2-3 class), u8 hue.
+Cars = "binary"
+# One byte per intersection, row-major: bit0 green axis (0 = north-south,
+# 1 = east-west), bit1 all-red changeover, bit2 amber before the change,
+# bits3-7 queue depth clamped to 31.
+Lights = "binary"
+Paused = "bool"

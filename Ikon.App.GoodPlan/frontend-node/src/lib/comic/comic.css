@@ -1,0 +1,471 @@
+.comic,
+.comic-finished {
+  --ink: #1c1720;
+  --paper: #fffcf3;
+}
+
+.comic {
+  position: relative;
+  overflow: hidden;
+  container-type: size;
+  color: var(--ink);
+}
+
+.comic-finished > .comic {
+  position: absolute;
+  inset: 0;
+}
+
+/* The page is four square cells. It is drawn at the size of the close view, so that a picture is sharp there, and made smaller for the whole view. */
+.comic-page {
+  --cell: calc(min(100cqw, 100cqh) * 0.96);
+  --gap: calc(var(--cell) * 0.035);
+  --x: calc(var(--cell) + var(--gap) / 2);
+  --y: calc(var(--cell) + var(--gap) / 2);
+  --zoom: 0.49;
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  display: grid;
+  grid-template-columns: repeat(2, var(--cell));
+  grid-template-rows: repeat(2, var(--cell));
+  gap: var(--gap);
+  transform-origin: 0 0;
+  transform: scale(var(--zoom)) translate(calc(var(--x) * -1), calc(var(--y) * -1));
+  transition: transform 650ms cubic-bezier(0.6, 0, 0.15, 1);
+}
+
+.comic:not([data-camera='whole']) > .comic-page {
+  --zoom: 1;
+  --x: calc(var(--cell) / 2);
+  --y: calc(var(--cell) / 2);
+}
+
+.comic:is([data-camera='1'], [data-camera='3']) > .comic-page {
+  --x: calc(var(--cell) * 1.5 + var(--gap));
+}
+
+.comic:is([data-camera='2'], [data-camera='3']) > .comic-page {
+  --y: calc(var(--cell) * 1.5 + var(--gap));
+}
+
+.comic[data-camera='plan'] > .comic-page {
+  --zoom: 0.6;
+  opacity: 0;
+}
+
+.comic-panel {
+  position: relative;
+  overflow: hidden;
+  border: calc(var(--cell) * 0.011) solid var(--ink);
+  border-radius: calc(var(--cell) * 0.028);
+  background: var(--paper);
+}
+
+/* Nobody sees a panel before its turn. */
+.comic-panel > * {
+  visibility: hidden;
+}
+
+.comic-panel[data-open] > * {
+  visibility: visible;
+}
+
+.comic-picture,
+.comic-stand-in {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.comic-panel[data-now] > .comic-picture {
+  animation:
+    comic-ink 420ms ease-out both,
+    comic-near 9s linear both;
+}
+
+.comic-panel[data-shake] {
+  animation: comic-shake 420ms 120ms linear;
+}
+
+.comic-noise {
+  position: absolute;
+  top: 4%;
+  right: 5%;
+  font-size: calc(var(--cell) * 0.6 / var(--letters));
+  font-weight: 900;
+  line-height: 1;
+  color: #ffc93f;
+  -webkit-text-stroke: 0.16em var(--ink);
+  paint-order: stroke fill;
+  transform: rotate(7deg);
+}
+
+.comic-panel[data-number='1'] > .comic-noise {
+  right: auto;
+  left: 6%;
+  transform: rotate(-8deg);
+  color: #ff5a3c;
+}
+
+.comic-panel[data-number='2'] > .comic-noise {
+  color: #fffcf3;
+}
+
+.comic-panel[data-now] > .comic-noise {
+  animation: comic-pop 380ms 100ms cubic-bezier(0.2, 1.8, 0.4, 1) both;
+}
+
+.comic-caption {
+  position: absolute;
+  left: 3%;
+  bottom: 3%;
+  max-width: 94%;
+  margin: 0;
+  padding: 0.45em 0.75em 0.4em;
+  border: 0.13em solid var(--ink);
+  border-radius: 0.5em;
+  background: var(--paper);
+  font-size: calc(var(--cell) * 0.047);
+  font-weight: 700;
+  line-height: 1.22;
+  text-wrap: pretty;
+}
+
+.comic-caption[data-now] {
+  animation: comic-in 200ms 450ms both;
+}
+
+.comic-caption[data-now] > span {
+  animation: comic-in 120ms both;
+}
+
+.comic-verdict[data-open] {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: calc(var(--cell) * 0.045);
+  padding: calc(var(--cell) * 0.07);
+  background: var(--tone);
+}
+
+.comic-verdict {
+  --tone: #ffe08a;
+}
+
+.comic-verdict[data-outcome='Works'] {
+  --tone: #8fdccb;
+}
+
+.comic-verdict[data-outcome='Backfires'] {
+  --tone: #ff9d85;
+}
+
+.comic-verdict > strong {
+  align-self: flex-start;
+  margin-left: -0.1em;
+  padding: 0.12em 0.4em 0.02em;
+  border: 0.07em solid var(--ink);
+  border-radius: 0.2em;
+  background: var(--paper);
+  font-size: calc(var(--cell) * 0.125);
+  font-weight: 900;
+  line-height: 1.1;
+  transform: rotate(-4deg);
+}
+
+.comic[data-camera='3'] .comic-verdict > strong {
+  animation: comic-stamp 300ms cubic-bezier(0.3, 0, 0.2, 1) both;
+}
+
+.comic-verdict > q {
+  font-size: calc(var(--cell) * 0.075);
+  font-weight: 900;
+  line-height: 1.1;
+  text-wrap: balance;
+}
+
+.comic-verdict > p {
+  margin: 0;
+  font-size: calc(var(--cell) * 0.056);
+  font-weight: 600;
+  line-height: 1.25;
+  text-wrap: pretty;
+}
+
+.comic-verdict > em {
+  font-size: calc(var(--cell) * 0.085);
+  font-style: normal;
+  font-weight: 900;
+  line-height: 1;
+}
+
+.comic-cover {
+  position: absolute;
+  inset: 0;
+  width: min(100cqw - 4cqmin, 150cqh);
+  height: min(98cqh, 130cqw);
+  margin: auto;
+  overflow: hidden;
+  border: 0.7cqmin solid var(--ink);
+  border-radius: 2.6cqmin;
+  background: var(--paper);
+  animation: comic-in 200ms both;
+}
+
+.comic-scene {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  animation: comic-closer 14s linear both;
+}
+
+.comic-hero {
+  position: absolute;
+  left: 3%;
+  bottom: 4%;
+  width: 40cqmin;
+  aspect-ratio: 1;
+  border: 0.7cqmin solid var(--ink);
+  border-radius: 2.6cqmin;
+  object-fit: cover;
+  animation: comic-arrive 450ms 150ms cubic-bezier(0.2, 1.4, 0.4, 1) both;
+}
+
+.comic-said {
+  position: absolute;
+  left: calc(3% + 46cqmin);
+  bottom: calc(4% + 7cqmin);
+  max-width: min(62cqw, 90cqmin);
+  padding: 0.9em 1.2em 0.8em;
+  border: 0.7cqmin solid var(--ink);
+  border-radius: 4cqmin;
+  background: var(--paper);
+  font-size: 2.6cqmin;
+  transform-origin: left;
+  animation: comic-pop 380ms 400ms cubic-bezier(0.2, 1.6, 0.4, 1) both;
+}
+
+.comic-said::before {
+  content: '';
+  position: absolute;
+  left: -2.05cqmin;
+  top: 50%;
+  width: 3.4cqmin;
+  height: 3.4cqmin;
+  border: solid var(--ink);
+  border-width: 0 0 0.7cqmin 0.7cqmin;
+  background: var(--paper);
+  transform: translateY(-50%) rotate(45deg);
+}
+
+.comic-said > p {
+  margin: 0.15em 0 0;
+  font-size: calc(6.6cqmin / sqrt(var(--long)));
+  font-weight: 900;
+  line-height: 1.12;
+  overflow-wrap: anywhere;
+}
+
+.comic-pencil {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 34%;
+  transform: translate(-50%, -50%);
+  fill: none;
+  stroke: var(--ink);
+  stroke-width: 2.6;
+  stroke-linecap: round;
+  stroke-dasharray: 1;
+  animation: comic-draw 1.3s ease-in-out infinite;
+}
+
+/* Only when the first picture is late. */
+.comic-cover > .comic-pencil {
+  left: auto;
+  right: 3%;
+  top: 4%;
+  width: 17cqmin;
+  padding: 2cqmin;
+  border: 0.7cqmin solid var(--ink);
+  border-radius: 2.6cqmin;
+  background: var(--paper);
+  transform: none;
+  opacity: 0;
+  animation:
+    comic-draw 1.3s ease-in-out infinite,
+    comic-in 300ms 7s forwards;
+}
+
+@container (max-aspect-ratio: 1 / 1) {
+  .comic-hero {
+    left: 4%;
+    bottom: 3%;
+    width: 46cqmin;
+  }
+
+  .comic-said {
+    left: 4%;
+    right: 4%;
+    bottom: calc(3% + 51cqmin);
+    max-width: none;
+    font-size: 4cqmin;
+    transform-origin: bottom left;
+  }
+
+  .comic-said > p {
+    font-size: calc(8.5cqmin / sqrt(var(--long)));
+  }
+
+  .comic-said::before {
+    left: 22cqmin;
+    top: auto;
+    bottom: -2.05cqmin;
+    transform: rotate(-45deg);
+  }
+}
+
+.comic-press {
+  position: absolute;
+  inset: 0;
+  border: 0;
+  border-radius: 1rem;
+  background: none;
+  cursor: pointer;
+}
+
+.comic-press:focus-visible {
+  outline: 4px solid var(--ink);
+  outline-offset: 2px;
+}
+
+/* The verdict leaves its corner to the button. */
+.comic-finished .comic-verdict[data-open] {
+  justify-content: flex-start;
+}
+
+.comic-press > svg {
+  position: absolute;
+  right: 5%;
+  bottom: 5%;
+  width: clamp(2.6rem, 12%, 4.4rem);
+  padding: 0.6rem;
+  border: 3px solid var(--ink);
+  border-radius: 50%;
+  background: #d8341d;
+  fill: #fffcf3;
+  transition: transform 150ms;
+}
+
+.comic-press:hover > svg {
+  transform: scale(1.1);
+}
+
+@keyframes comic-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes comic-ink {
+  from {
+    clip-path: polygon(0 0, 0 0, 0 0, 0 100%, 0 100%);
+  }
+  to {
+    clip-path: polygon(0 0, 100% 0, 180% 50%, 100% 100%, 0 100%);
+  }
+}
+
+@keyframes comic-near {
+  from {
+    transform: scale(1);
+  }
+  to {
+    transform: scale(1.09);
+  }
+}
+
+@keyframes comic-closer {
+  to {
+    transform: scale(1.14);
+  }
+}
+
+@keyframes comic-pop {
+  from {
+    opacity: 0;
+    scale: 0.2;
+  }
+  to {
+    opacity: 1;
+    scale: 1;
+  }
+}
+
+@keyframes comic-arrive {
+  from {
+    opacity: 0;
+    transform: translateX(-30%) rotate(-10deg);
+  }
+}
+
+@keyframes comic-stamp {
+  from {
+    opacity: 0;
+    scale: 2.6;
+  }
+  70% {
+    opacity: 1;
+    scale: 0.94;
+  }
+}
+
+@keyframes comic-shake {
+  20% {
+    translate: 1.2% -0.9%;
+  }
+  40% {
+    translate: -1% 0.8%;
+  }
+  60% {
+    translate: 0.6% 0.5%;
+  }
+  80% {
+    translate: -0.3% -0.3%;
+  }
+}
+
+@keyframes comic-draw {
+  from {
+    stroke-dashoffset: 1;
+  }
+  60%,
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+/* Every step is a cut, and things only fade in. */
+@media (prefers-reduced-motion: reduce) {
+  .comic-page {
+    transition: none;
+  }
+
+  .comic,
+  .comic * {
+    animation-name: comic-in !important;
+    animation-iteration-count: 1 !important;
+  }
+
+  .comic-panel[data-shake] {
+    animation: none !important;
+  }
+}

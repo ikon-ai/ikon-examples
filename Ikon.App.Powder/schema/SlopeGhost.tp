@@ -1,0 +1,19 @@
+# Server to client: an earlier ride on this mountain, to race against.
+type    = "SlopeGhost"
+version = 1
+
+[namespaces]
+csharp     = "Ikon.App.Powder.Protocol"
+typescript = ""
+
+[fields]
+Mountain = "string"
+# 0 is the first of a new set, which takes the place of the earlier one
+Index    = "int32"
+Name     = "string"
+Color    = "int32"
+# Seconds
+Time     = "float32"
+IsMine   = "bool"
+# Marks (Marks.cs), little-endian, one every eight steps
+Path     = "binary"

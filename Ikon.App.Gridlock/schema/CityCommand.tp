@@ -1,0 +1,14 @@
+# Client -> server: something a person did on the city canvas. Sent reliably, because a
+# lost message would be a tap that did nothing.
+type    = "CityCommand"
+version = 1
+
+[namespaces]
+csharp     = "Ikon.App.Gridlock.Protocol"
+typescript = ""
+
+[fields]
+# 0 = flip one intersection's phase.
+Kind = "int32"
+# Row-major intersection index for a flip; ignored otherwise.
+Index = "int32"

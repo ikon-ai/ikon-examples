@@ -1,0 +1,81 @@
+SUPPLY AGREEMENT
+
+This Supply Agreement is made on 3 March 2025 between Halvard Bearings Oy, a company registered in Finland (the “Supplier”), and Tamsin Robotics Ltd, a company registered in England (the “Buyer”).
+
+1. Definitions
+
+1.1 "Goods" means the bearings and housings listed in Schedule 1.
+
+1.2 "Minimum Volume" means 40,000 units of the Goods in each calendar year.
+
+1.3 "Order" means a written purchase order that the Buyer sends to the Supplier under clause 3.
+
+1.4 "Specification" means the drawings and tolerances for the Goods that both parties have signed.
+
+2. Term
+
+2.1 This Agreement starts on 1 April 2025 and runs for an initial term of three years.
+
+2.2 After the initial term it renews for further periods of one year, unless either party gives the other at least 30 days' written notice before the end of the current term.
+
+3. Orders and delivery
+
+3.1 The Buyer shall send the Supplier a rolling forecast of its needs for the next six months on the first business day of each month. The Buyer shall order at least the Minimum Volume in each calendar year.
+
+3.2 The Supplier shall confirm or reject each Order within five business days of receiving it.
+
+3.3 The Supplier shall deliver the Goods to the Buyer's plant in Leeds within 45 days of confirming an Order.
+
+3.4 The Buyer may inspect the Supplier's production site on five business days' notice, no more than twice a year.
+
+3.5 If a delivery is more than 10 days late, the Buyer may cancel the Order without cost and claim liquidated damages under clause 3.6.
+
+3.6 Liquidated damages for late delivery are 1% of the price of the late Goods for each full week of delay, up to 5% of that price.
+
+4. Price and payment
+
+4.1 The prices of the Goods are set out in Schedule 1 and are fixed for the first year of the initial term. After that the Supplier may raise them once a year by up to 4%.
+
+4.2 The Supplier shall invoice the Buyer on delivery. The Buyer shall pay each invoice within 14 days of its date.
+
+4.3 Interest on a late payment runs at 8% a year from the due date until payment.
+
+4.4 The Supplier shall be entitled to suspend deliveries while an invoice is disputed in good faith.
+
+5. Quality and warranty
+
+5.1 The Supplier warrants that the Goods conform to the Specification and are free from defects in material and workmanship for 12 months from delivery.
+
+5.2 The Supplier may, at its own choice, repair or replace any Goods that do not conform, or credit their price, within 15 days of the Buyer's notice.
+
+6. Liability
+
+6.1 Neither party is liable to the other for loss of profit or for indirect or consequential loss.
+
+6.2 The Supplier's total liability under this Agreement in any calendar year is limited to EUR 500,000.
+
+6.3 Nothing in this Agreement limits liability for death or personal injury caused by negligence, or for fraud.
+
+7. Termination
+
+7.1 Either party may terminate this Agreement at once by written notice if the other commits a material breach and does not remedy it within 30 days of a notice that describes the breach.
+
+7.2 Either party may terminate this Agreement if the other becomes insolvent.
+
+7.3 The Supplier may terminate this Agreement for any reason on 60 days' written notice.
+
+7.4 On termination the Buyer shall pay for all Goods delivered before the date of termination.
+
+8. Confidentiality
+
+8.1 Each party shall keep the other's confidential information secret for five years after this Agreement ends.
+
+8.2 The Specification is the Buyer's confidential information.
+
+9. General
+
+9.1 Neither party may assign this Agreement without the other's written consent.
+
+9.2 This Agreement is governed by the laws of Finland. The courts of Helsinki have exclusive jurisdiction.
+
+9.3 Notices under clauses 2.2 and 7.1 must be sent by registered post and by email.

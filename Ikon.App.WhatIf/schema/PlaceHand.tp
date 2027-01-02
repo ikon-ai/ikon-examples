@@ -1,0 +1,17 @@
+# Page -> server -> the other pages: where somebody points. A lost one is replaced by the next.
+type       = "PlaceHand"
+version    = 1
+unreliable = true
+
+[namespaces]
+csharp     = "Ikon.App.WhatIf.Protocol"
+typescript = ""
+
+[fields]
+# Set by the server
+Person = "int32"
+Color  = "int32"
+# Which version they point at, and where on its ground. -1 is nowhere, and takes the hand away
+Side = "int32"
+X    = "float32"
+Z    = "float32"

@@ -1,0 +1,99 @@
+{
+  "facts": {
+    "dodgesLeft": [
+      "Väistät vasemmalle, {name}. {n} kertaa {of} väistöstä."
+    ],
+    "dodgesRight": [
+      "Väistät oikealle, {name}. {n} kertaa {of} väistöstä."
+    ],
+    "dodgesBack": [
+      "Hyppäät taaksepäin, {name}. {n} kertaa {of} väistöstä."
+    ],
+    "hidesBehindPillar": [
+      "Taasko huulipunan takana, {name}? Jo {n} kertaa, kun iskuja oli {of}!"
+    ],
+    "throwsFromFar": [
+      "Heittelet kaukaa, {name}. {n} kertaa {of} heitosta."
+    ],
+    "staysClose": [
+      "Seisot aivan nenäni alla, {name}. {n} kertaa {of} heitosta."
+    ],
+    "helpsSameFriend": [
+      "{name}, autat aina samaa ystävää. {friend} sai apua {n} kertaa, kun autoit {of} kertaa."
+    ],
+    "fallsForAttack": [
+      "Sama temppu on osunut sinuun {n} kertaa, {name}. {n} kertaa!"
+    ]
+  },
+  "factsAboutAll": {
+    "dodgesLeft": [
+      "Te kaikki väistätte vasemmalle. {n} kertaa {of} väistöstä!"
+    ],
+    "dodgesRight": [
+      "Te kaikki väistätte oikealle. {n} kertaa {of} väistöstä!"
+    ],
+    "dodgesBack": [
+      "Te kaikki hyppäätte taaksepäin. {n} kertaa {of} väistöstä!"
+    ],
+    "hidesBehindPillar": [
+      "Te kaikki piileskelette huulipunani takana. Jo {n} kertaa!"
+    ],
+    "throwsFromFar": [
+      "Te kaikki heittelette kaukaa. {n} kertaa {of} heitosta!"
+    ],
+    "staysClose": [
+      "Te kaikki seisotte nenäni alla. {n} kertaa {of} heitosta!"
+    ],
+    "fallsForAttack": [
+      "Sama temppu on osunut teihin {n} kertaa!"
+    ]
+  },
+  "threats": {
+    "dodgesLeft": [
+      "Toinen käteni odottaa siellä."
+    ],
+    "dodgesRight": [
+      "Toinen käteni odottaa siellä."
+    ],
+    "dodgesBack": [
+      "Katso, mitä takanasi on."
+    ],
+    "hidesBehindPillar": [
+      "Pidätkö hajuvedestä?"
+    ],
+    "throwsFromFar": [
+      "Katso, mitä löysin. Peili!"
+    ],
+    "staysClose": [
+      "Käteni kaipaa vähän liikuntaa."
+    ],
+    "helpsSameFriend": [
+      "Minäkin tulen sinne."
+    ],
+    "fallsForAttack": [
+      "Tässä se tulee taas."
+    ]
+  },
+  "began": [
+    "Kuka... koski... hiuksiini?",
+    "Hiukseni! Tästä saat maksaa!"
+  ],
+  "nothing": [
+    "Sinusta ei ota selvää. Ärsyttävää.",
+    "Pidän teitä silmällä. Kaikkia."
+  ],
+  "won": [
+    "Katsokaa nyt. Ei hiustakaan väärällä paikalla.",
+    "Minä voitin, ja olen upea. Taas!"
+  ],
+  "beaten": [
+    "Hiukseni! Tämän minä muistan. Minä muistan kaiken!",
+    "Tätä te vielä kadutte. Kirjoitan kaiken muistiin!"
+  ],
+  "deaf": [
+    "En kuullut. Kuuntelin hiuksiani."
+  ],
+  "hello": [
+    "Katsoa saa, mutta hiuksiin ei kosketa."
+  ]
+}

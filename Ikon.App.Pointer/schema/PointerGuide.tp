@@ -1,0 +1,16 @@
+# Browser -> server: the pictures of a guide, after the person has seen and approved each of them.
+type    = "PointerGuide"
+version = 1
+
+[namespaces]
+csharp     = "Ikon.App.Pointer.Protocol"
+typescript = ""
+
+[fields]
+Pages = "PointerPage[]"
+
+[nested.PointerPage]
+# The step it belongs to
+Number = "int32"
+# Empty when the person left the picture out
+Picture = "binary"

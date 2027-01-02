@@ -1,0 +1,22 @@
+# Server to everybody at a lump, about 15 times a second while it moves: where the glass is and where the others' hands are.
+# Each one is complete, so the next makes up for a lost one.
+type    = "LumpState"
+version = 1
+unreliable = true
+
+[namespaces]
+csharp     = "Ikon.App.Airhands.Protocol"
+typescript = ""
+
+[fields]
+# Which lump: 0 is the one on the bench, and during a challenge each person has one of their own
+Lump   = "int32"
+# Counts up with every change of the glass, so that a late message is not taken for news
+Tick   = "int32"
+# How many of this page's HandsInput messages have shaped the glass so far. While it is behind what the page has sent,
+# the page keeps what its own hands did
+Heard  = "int32"
+# Eight bytes for each grain (Shape.cs): x, y, z as 16-bit numbers, heat and piece. Empty when the glass did not move
+Grains = "binary"
+# For each other person at this lump: seat (one byte) and a pose as in HandsInput
+Hands  = "binary"

@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/Config/">
+    <File Path="ikon-config.development.toml" />
+  </Folder>
+  <Folder Name="/App/">
+    <Project Path="app/Ikon.App.Rota/Ikon.App.Rota.csproj" />
+  </Folder>
+  <Folder Name="/Frontend/">
+    <Project Path="frontend-node/Ikon.App.Rota.Frontend.Node.csproj" />
+  </Folder>
+</Solution>

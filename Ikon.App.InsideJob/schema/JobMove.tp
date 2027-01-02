@@ -1,0 +1,19 @@
+# Sneaker's browser -> server, 20 times a second: where the sneaker is. A lost one is replaced by the next.
+type       = "JobMove"
+version    = 1
+unreliable = true
+
+[namespaces]
+csharp     = "Ikon.App.InsideJob.Protocol"
+typescript = ""
+
+[fields]
+# Which placing by the server this follows. The server ignores moves from before it put the sneaker somewhere
+Placing = "int32"
+Floor   = "int32"
+# Metres east and south of the garden's north-west corner
+X       = "float32"
+Z       = "float32"
+# Radians, 0 = south, a quarter turn to the left is east
+Heading = "float32"
+Running = "bool"

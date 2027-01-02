@@ -1,0 +1,13 @@
+# One page to the server: a hand has moved something at a station.
+type    = "StationInput"
+version = 1
+
+[namespaces]
+csharp     = "Ikon.App.DeepSix.Protocol"
+typescript = ""
+
+[fields]
+Dive    = "int32"
+# Control in World.cs
+Control = "int32"
+Value   = "float32"

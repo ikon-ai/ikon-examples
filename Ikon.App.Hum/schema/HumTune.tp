@@ -1,0 +1,22 @@
+# Browser to server: what somebody hummed, as notes. The voice itself stays in the browser.
+type    = "HumTune"
+version = 1
+
+[namespaces]
+csharp     = "Ikon.App.Hum.Protocol"
+typescript = ""
+
+[fields]
+# A second tune for the one that plays, and not a new one
+IsPart    = "bool"
+Tempo     = "float64"
+Meter     = "int32"
+Tonic     = "int32"
+IsMinor   = "bool"
+Bars      = "int32"
+IsSwung   = "bool"
+IsTapped  = "bool"
+# Four numbers for each note: place and length in sixteenths, pitch, loudness from 0 to 100
+Notes     = "int32[]"
+# Which hum of this page it is, counted from 1. The page keeps the recording under this number
+Take      = "int32"

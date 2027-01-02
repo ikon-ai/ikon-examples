@@ -1,0 +1,46 @@
+{
+  "headline": "Marketing ran {b.widestrate} over its budget",
+  "standfirst": "Spending came in {b.rate} above budget overall, at {b.came}. Engineering alone holds {a.share} of the plan.",
+  "parts": [
+    {
+      "finding": "b",
+      "heading": "Over budget, narrowly",
+      "sentences": [
+        "Actual spending came to {b.came}, against a budget of {b.planned}.",
+        "That is {b.gap} above plan, or {b.rate}.",
+        "Marketing overshot by {b.widest}, which is {b.widestrate} above its budget."
+      ]
+    },
+    {
+      "finding": "c",
+      "heading": "Engineering stands apart",
+      "sentences": [
+        "Engineering has a budget of {c.odd}.",
+        "The typical department has {c.typical}, so Engineering gets {c.times} as much."
+      ]
+    },
+    {
+      "finding": "a",
+      "heading": "Who gets the money",
+      "sentences": [
+        "Engineering holds {a.share} of the total budget of {a.total}.",
+        "Legal has the smallest budget, {a.bottom}."
+      ]
+    },
+    {
+      "finding": "f",
+      "heading": "Where the people are",
+      "sentences": [
+        "Engineering employs {f.top}, or {f.share} of a headcount of {f.total}.",
+        "Legal has {f.bottom}."
+      ]
+    },
+    {
+      "finding": "d",
+      "heading": "Budget tracks headcount",
+      "sentences": [
+        "Budget and headcount move together, with a link of {d.link} across {d.rows} departments."
+      ]
+    }
+  ]
+}

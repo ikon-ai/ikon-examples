@@ -1,0 +1,12 @@
+# Server to the big screens: a line of the commentator to show. It is sent at once, and again when the voice says it.
+type    = "HerdCall"
+version = 1
+
+[namespaces]
+csharp     = "Ikon.App.Stampede.Protocol"
+typescript = ""
+
+[fields]
+Text     = "string"
+# True while a voice says it
+IsSpoken = "bool"

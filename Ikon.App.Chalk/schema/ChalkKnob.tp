@@ -1,0 +1,13 @@
+type = "ChalkKnob"
+version = 1
+doc = "Somebody moves a number of the drawing."
+
+[namespaces]
+csharp = "Chalk.Protocol"
+
+[fields]
+Board = "int32"
+Name = "string"
+Value = "float64"
+Hand = "int32"       # Whose hand it is. 0 is the app itself
+IsDone = "bool"      # The hand has let go

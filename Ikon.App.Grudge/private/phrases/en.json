@@ -1,0 +1,104 @@
+{
+  "facts": {
+    "dodgesLeft": [
+      "You dodge left, {name}. {n} times out of {of}."
+    ],
+    "dodgesRight": [
+      "You dodge right, {name}. {n} times out of {of}."
+    ],
+    "dodgesBack": [
+      "You jump backwards, {name}. {n} times out of {of}."
+    ],
+    "hidesBehindPillar": [
+      "Behind the lipstick again, {name}? {n} attacks out of {of}!"
+    ],
+    "throwsFromFar": [
+      "You throw from far away, {name}. {n} throws out of {of}."
+    ],
+    "staysClose": [
+      "You stand right under my nose, {name}. {n} throws out of {of}."
+    ],
+    "helpsSameFriend": [
+      "You always run to {friend}, {name}. {n} times out of {of}."
+    ],
+    "fallsForAttack": [
+      "The same trick has hit you {n} times, {name}. {n} times!"
+    ]
+  },
+  "factsAboutAll": {
+    "dodgesLeft": [
+      "You all dodge left. {n} times out of {of}!"
+    ],
+    "dodgesRight": [
+      "You all dodge right. {n} times out of {of}!"
+    ],
+    "dodgesBack": [
+      "You all jump backwards. {n} times out of {of}!"
+    ],
+    "hidesBehindPillar": [
+      "You all hide behind my lipstick. {n} times out of {of}!"
+    ],
+    "throwsFromFar": [
+      "You all throw from far away. {n} throws out of {of}!"
+    ],
+    "staysClose": [
+      "You all stand under my nose. {n} throws out of {of}!"
+    ],
+    "fallsForAttack": [
+      "The same trick has hit you all {n} times!"
+    ]
+  },
+  "threats": {
+    "dodgesLeft": [
+      "My other hand is waiting there.",
+      "I have put a hand there for you."
+    ],
+    "dodgesRight": [
+      "My other hand is waiting there.",
+      "I have put a hand there for you."
+    ],
+    "dodgesBack": [
+      "Mind what is behind you."
+    ],
+    "hidesBehindPillar": [
+      "Do you like perfume?"
+    ],
+    "throwsFromFar": [
+      "Look what I found. A mirror!"
+    ],
+    "staysClose": [
+      "My arm needs some exercise."
+    ],
+    "helpsSameFriend": [
+      "I will be there too."
+    ],
+    "fallsForAttack": [
+      "So here it comes again."
+    ]
+  },
+  "began": [
+    "Who... touched... my hair?",
+    "My hair! You will pay for that!",
+    "That curl took me all morning!"
+  ],
+  "nothing": [
+    "You are hard to read. How annoying.",
+    "I am watching you. All of you."
+  ],
+  "won": [
+    "Look at that. Not one hair out of place.",
+    "I win, and I am gorgeous. Again!"
+  ],
+  "beaten": [
+    "My hair! I will remember this. I remember everything!",
+    "You will regret this. I am writing it all down!"
+  ],
+  "deaf": [
+    "I didn't hear that. I was listening to my hair.",
+    "Speak up. The hair muffles everything."
+  ],
+  "hello": [
+    "Look, but do not touch the hair.",
+    "Do not even think about touching my hair."
+  ]
+}

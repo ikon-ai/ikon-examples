@@ -1,0 +1,224 @@
+.chalk-pavement {
+  overflow: hidden;
+  background: #5463a0;
+}
+
+.chalk-stone {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.chalk-shade {
+  position: absolute;
+  top: -4%;
+  right: -3%;
+  width: max(46vw, 420px);
+  aspect-ratio: 1;
+  opacity: 0.34;
+  filter: blur(5px);
+  transform-origin: 100% 0;
+  animation: chalk-sway 9s ease-in-out infinite alternate;
+}
+
+@keyframes chalk-sway {
+  from {
+    transform: rotate(-1.6deg) translate(0, 0);
+  }
+  to {
+    transform: rotate(1.8deg) translate(-8px, 6px);
+  }
+}
+
+.chalk-canvas {
+  display: block;
+  touch-action: none;
+}
+
+.chalk-board {
+  display: flex;
+  flex-direction: column;
+}
+
+.chalk-board > .chalk-canvas {
+  min-height: 0;
+  width: 100%;
+  flex: 1;
+}
+
+.chalk-words {
+  display: flex;
+  min-height: 5.25rem;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  padding: 0.25rem 1rem;
+}
+
+.chalk-words p {
+  max-width: 46rem;
+  margin: 0;
+  text-align: center;
+  text-wrap: balance;
+  font-size: clamp(1.1rem, 1rem + 0.7vw, 1.6rem);
+  font-weight: 500;
+  line-height: 1.35;
+}
+
+.chalk-say {
+  color: rgb(255 253 248 / 62%);
+}
+
+.chalk-say .is-said {
+  color: #fffdf8;
+}
+
+.chalk-goal {
+  padding: 0.75rem 1.4rem;
+  border-radius: 1.25rem;
+  background: #fffdf8;
+  color: #23283f;
+  font-weight: 650 !important;
+  box-shadow: 0 10px 30px rgb(20 24 45 / 25%);
+}
+
+.chalk-note {
+  color: rgb(255 253 248 / 82%);
+  font-size: 1rem !important;
+}
+
+.chalk-knobs {
+  display: flex;
+  flex-shrink: 0;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.25rem 1.75rem;
+  padding: 0 1rem 0.75rem;
+}
+
+.chalk-knob {
+  display: grid;
+  width: 13rem;
+  grid-template-columns: 1fr auto;
+  gap: 0 0.5rem;
+  color: #fffdf8;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.chalk-knob output {
+  order: 1;
+  font-variant-numeric: tabular-nums;
+}
+
+.chalk-knob input {
+  width: 100%;
+  height: 1.75rem;
+  grid-column: 1 / -1;
+  order: 2;
+  margin: 0;
+  accent-color: #ffe07a;
+  cursor: grab;
+}
+
+.chalk-switch {
+  display: flex;
+  min-height: 2.75rem;
+  align-items: center;
+  gap: 0.75rem;
+  border: 0;
+  background: none;
+  color: #fffdf8;
+  font: inherit;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.chalk-switch i {
+  position: relative;
+  width: 2.75rem;
+  height: 1.5rem;
+  border-radius: 1rem;
+  background: rgb(20 24 45 / 45%);
+  transition: background 0.15s;
+}
+
+.chalk-switch i::after {
+  position: absolute;
+  top: 0.2rem;
+  left: 0.2rem;
+  width: 1.1rem;
+  height: 1.1rem;
+  border-radius: 50%;
+  background: #fffdf8;
+  content: '';
+  transition: transform 0.15s;
+}
+
+.chalk-switch[aria-checked='true'] i {
+  background: #ffe07a;
+}
+
+.chalk-switch[aria-checked='true'] i::after {
+  background: #23283f;
+  transform: translateX(1.25rem);
+}
+
+.chalk-switch:focus-visible {
+  border-radius: 0.5rem;
+  outline: 2px solid #fffdf8;
+}
+
+@media (max-width: 700px) {
+  .chalk-goal {
+    padding: 0.6rem 1rem;
+    font-size: 1.05rem !important;
+  }
+
+  .chalk-switch {
+    justify-content: space-between;
+    font-size: 0.8rem;
+  }
+
+  .chalk-knobs {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0 1.25rem;
+  }
+
+  .chalk-knob {
+    width: auto;
+    font-size: 0.8rem;
+  }
+
+  .chalk-knob:only-child {
+    grid-column: 1 / -1;
+  }
+
+  .chalk-words {
+    min-height: 5.5rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .chalk-shade {
+    animation: none;
+  }
+}
+
+/* The microphone before the browser allows it, and when it refuses. The platform's colours for these are made for pages with a dark brand */
+[data-ikon-composer] [data-ikon-capture-state='prompt'],
+[data-ikon-composer] [data-ikon-capture-state='requesting'] {
+  border-color: transparent !important;
+  background: #ece8f0 !important;
+  color: #23283f !important;
+}
+
+[data-ikon-composer] [data-ikon-capture-state='denied'],
+[data-ikon-composer] [data-ikon-capture-state='unavailable'] {
+  border-color: transparent !important;
+  background: #ece8f0 !important;
+  color: #6d7188 !important;
+}

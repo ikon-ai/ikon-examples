@@ -1,0 +1,16 @@
+# Server to one page: the best lap on the track, to race against.
+type    = "RaceGhost"
+version = 1
+
+[namespaces]
+csharp     = "Ikon.App.Slipstream.Protocol"
+typescript = ""
+
+[fields]
+Track = "string"
+Name  = "string"
+Color = "int32"
+# Seconds
+Time  = "float32"
+# Marks (Marks.cs), little-endian, one every six steps
+Path  = "binary"

@@ -1,0 +1,98 @@
+{
+  "facts": {
+    "dodgesLeft": [
+      "Du hoppar åt vänster, {name}. {n} gånger av {of}."
+    ],
+    "dodgesRight": [
+      "Du hoppar åt höger, {name}. {n} gånger av {of}."
+    ],
+    "dodgesBack": [
+      "Du hoppar bakåt, {name}. {n} gånger av {of}."
+    ],
+    "hidesBehindPillar": [
+      "Bakom läppstiftet igen, {name}? {n} attacker av {of}!"
+    ],
+    "throwsFromFar": [
+      "Du kastar på långt håll, {name}. {n} kast av {of}."
+    ],
+    "staysClose": [
+      "Du står mitt under näsan på mig, {name}. {n} kast av {of}."
+    ],
+    "helpsSameFriend": [
+      "Du springer alltid till {friend}, {name}. {n} gånger av {of}."
+    ],
+    "fallsForAttack": [
+      "Samma knep har träffat dig {n} gånger, {name}. {n} gånger!"
+    ]
+  },
+  "factsAboutAll": {
+    "dodgesLeft": [
+      "Ni hoppar alla åt vänster. {n} gånger av {of}!"
+    ],
+    "dodgesRight": [
+      "Ni hoppar alla åt höger. {n} gånger av {of}!"
+    ],
+    "dodgesBack": [
+      "Ni hoppar alla bakåt. {n} gånger av {of}!"
+    ],
+    "hidesBehindPillar": [
+      "Ni gömmer er alla bakom mitt läppstift. {n} gånger av {of}!"
+    ],
+    "throwsFromFar": [
+      "Ni kastar alla på långt håll. {n} kast av {of}!"
+    ],
+    "staysClose": [
+      "Ni står alla under näsan på mig. {n} kast av {of}!"
+    ],
+    "fallsForAttack": [
+      "Samma knep har träffat er {n} gånger!"
+    ]
+  },
+  "threats": {
+    "dodgesLeft": [
+      "Min andra hand väntar där."
+    ],
+    "dodgesRight": [
+      "Min andra hand väntar där."
+    ],
+    "dodgesBack": [
+      "Se upp för det som är bakom dig."
+    ],
+    "hidesBehindPillar": [
+      "Tycker du om parfym?"
+    ],
+    "throwsFromFar": [
+      "Titta vad jag hittade. En spegel!"
+    ],
+    "staysClose": [
+      "Min arm behöver lite motion."
+    ],
+    "helpsSameFriend": [
+      "Jag kommer dit också."
+    ],
+    "fallsForAttack": [
+      "Så här kommer det igen."
+    ]
+  },
+  "began": [
+    "Vem... rörde... mitt hår?",
+    "Mitt hår! Det ska du få för!"
+  ],
+  "nothing": [
+    "Du är svår att läsa. Så irriterande.",
+    "Jag håller ögonen på er. Allihop."
+  ],
+  "won": [
+    "Titta på det. Inte ett hårstrå fel.",
+    "Jag vann, och jag är underbar. Igen!"
+  ],
+  "beaten": [
+    "Mitt hår! Det här ska jag minnas. Jag minns allt!"
+  ],
+  "deaf": [
+    "Jag hörde inte. Jag lyssnade på mitt hår."
+  ],
+  "hello": [
+    "Titta, men rör inte håret."
+  ]
+}

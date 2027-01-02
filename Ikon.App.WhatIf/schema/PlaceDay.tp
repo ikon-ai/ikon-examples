@@ -1,0 +1,33 @@
+# Server -> page: everybody who comes to one version of the business on one day. The page draws exactly these people.
+type    = "PlaceDay"
+version = 1
+
+[namespaces]
+csharp     = "Ikon.App.WhatIf.Protocol"
+typescript = ""
+
+[fields]
+# 0 is the business as it is, 1 is the one with the change
+Side = "int32"
+# False when there is no such side now, and then the other fields are empty
+IsThere = "bool"
+Day     = "int32"
+# Minutes from midnight
+Opens  = "float32"
+Closes = "float32"
+# The part of the day that is shown
+Begins = "float32"
+Ends   = "float32"
+IsRainy = "bool"
+Warmth  = "float32"
+# How many people work that day
+Staff = "int32"
+# The most who can serve at once on any day of the season, so that the counter is as long on a quiet day
+MostServers = "int32"
+# Seats, mats or rooms
+Places = "int32"
+# When classes begin
+Classes      = "float32[]"
+ClassMinutes = "float32"
+# 29 bytes for each person, little-endian: f32 arrives, starts, ends and leaves, i16 server and place, u8 fate, u32 paid in the smallest unit, u32 looks
+Visits = "binary"

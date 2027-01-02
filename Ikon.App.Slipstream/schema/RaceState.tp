@@ -1,0 +1,18 @@
+# Server to everybody on a track, 20 times a second while a race is on. Each one is complete, so the next makes
+# up for a lost one.
+type       = "RaceState"
+version    = 1
+unreliable = true
+
+[namespaces]
+csharp     = "Ikon.App.Slipstream.Protocol"
+typescript = ""
+
+[fields]
+Race = "int32"
+# Steps since the lights came on
+Step = "int32"
+# Every car: the fields of FIELDS in drive.js, float32 little-endian
+Cars = "binary"
+# For each car one signed byte: how many steps too early its driver's inputs arrive
+Early = "binary"

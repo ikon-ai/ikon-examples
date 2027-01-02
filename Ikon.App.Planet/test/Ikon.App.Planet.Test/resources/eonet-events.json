@@ -1,0 +1,142 @@
+{
+ "title": "EONET Events",
+ "events": [
+  {
+   "id": "EONET_6474",
+   "title": "Iceberg D35",
+   "description": null,
+   "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_6474",
+   "closed": null,
+   "categories": [
+    {
+     "id": "seaLakeIce",
+     "title": "Sea and Lake Ice"
+    }
+   ],
+   "sources": [
+    {
+     "id": "NATICE",
+     "url": "https://usicecenter.gov/pub/Iceberg_Tabular.csv"
+    }
+   ],
+   "geometry": [
+    {
+     "magnitudeValue": 168.0,
+     "magnitudeUnit": "NM^2",
+     "date": "2024-01-11T00:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      21.01,
+      -69.83
+     ]
+    },
+    {
+     "magnitudeValue": 168.0,
+     "magnitudeUnit": "NM^2",
+     "date": "2024-01-18T00:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      18.24,
+      -69.29
+     ]
+    },
+    {
+     "magnitudeValue": 168.0,
+     "magnitudeUnit": "NM^2",
+     "date": "2024-02-02T00:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      16.63,
+      -69.53
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EONET_23868",
+   "title": "Emergency Stabilization BAER McConnell, Humboldt, Nevada",
+   "description": null,
+   "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_23868",
+   "closed": null,
+   "categories": [
+    {
+     "id": "wildfires",
+     "title": "Wildfires"
+    }
+   ],
+   "sources": [
+    {
+     "id": "IRWIN",
+     "url": "https://irwin.doi.gov/observer/incidents/2026-NVWID-020663"
+    }
+   ],
+   "geometry": [
+    {
+     "magnitudeValue": 500.0,
+     "magnitudeUnit": "acres",
+     "date": "2026-09-03T13:03:00Z",
+     "type": "Point",
+     "coordinates": [
+      -117.74215,
+      41.517567
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EONET_23800",
+   "title": "Hurricane Marie",
+   "description": null,
+   "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_23800",
+   "closed": null,
+   "categories": [
+    {
+     "id": "severeStorms",
+     "title": "Severe Storms"
+    }
+   ],
+   "sources": [
+    {
+     "id": "JTWC",
+     "url": "https://www.metoc.navy.mil/jtwc/products/ep1326.tcw"
+    },
+    {
+     "id": "NOAA_NHC",
+     "url": "https://www.nhc.noaa.gov/archive/2026/MARIE.shtml"
+    }
+   ],
+   "geometry": [
+    {
+     "magnitudeValue": 40.0,
+     "magnitudeUnit": "kts",
+     "date": "2026-09-01T06:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -108.1,
+      14.1
+     ]
+    },
+    {
+     "magnitudeValue": 40.0,
+     "magnitudeUnit": "kts",
+     "date": "2026-09-01T12:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -108.5,
+      14.8
+     ]
+    },
+    {
+     "magnitudeValue": 50.0,
+     "magnitudeUnit": "kts",
+     "date": "2026-09-01T18:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -109.2,
+      15.4
+     ]
+    }
+   ]
+  }
+ ]
+}

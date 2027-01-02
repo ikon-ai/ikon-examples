@@ -1,0 +1,13 @@
+# Server -> page: what time it is in the business. Between two of these the page lets the clock run by itself.
+type    = "PlaceClock"
+version = 1
+
+[namespaces]
+csharp     = "Ikon.App.WhatIf.Protocol"
+typescript = ""
+
+[fields]
+Day    = "int32"
+Minute = "float32"
+# Minutes of the business in one real second. 0 is a pause
+Pace = "float32"

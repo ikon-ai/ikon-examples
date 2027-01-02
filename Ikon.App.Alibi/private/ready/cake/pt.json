@@ -1,0 +1,159 @@
+{
+  "Id": "pt-cake",
+  "Language": "pt",
+  "Title": "O Bolo Oco",
+  "Happened": "Às 3:00, na despensa, alguém comeu o miolo todo do bolo de casamento.",
+  "Picture": "rooms/cake.jpg",
+  "Plot": {
+    "Culprit": 0,
+    "Scene": 1,
+    "Time": 2,
+    "Places": 4,
+    "Paths": [
+      [
+        2,
+        1,
+        1,
+        2
+      ],
+      [
+        0,
+        2,
+        3,
+        0
+      ],
+      [
+        3,
+        3,
+        2,
+        0
+      ]
+    ],
+    "Lies": [
+      {
+        "Suspect": 0,
+        "Time": 2,
+        "Place": 3
+      },
+      {
+        "Suspect": 1,
+        "Time": 2,
+        "Place": 0
+      }
+    ],
+    "Proofs": [
+      {
+        "Time": 1,
+        "Place": 1,
+        "Who": 0
+      },
+      {
+        "Time": 0,
+        "Place": 0,
+        "Who": 1
+      },
+      {
+        "Time": 2,
+        "Place": 0,
+        "Who": null
+      }
+    ],
+    "Touchy": [
+      2,
+      2,
+      2
+    ]
+  },
+  "Times": [
+    "2:00",
+    "2:30",
+    "3:00",
+    "3:30"
+  ],
+  "Places": [
+    "Estufa",
+    "Despensa",
+    "Terraço",
+    "Cave"
+  ],
+  "Suspects": [
+    {
+      "Name": "Dotty",
+      "Role": "tia-avó",
+      "Look": {
+        "Body": "Small",
+        "Skin": "Porcelain",
+        "Hair": "Bun",
+        "HairColor": "White",
+        "Hat": "Flowers",
+        "Glasses": "Round",
+        "FacialHair": "None",
+        "Outfit": "Dress",
+        "Cloth": "Plum",
+        "Trim": "Butter"
+      },
+      "Voice": "Lily",
+      "Manner": "Sweet and grand, calls everybody dear, and always comes back to how long she has waited for a slice of cake.",
+      "Confession": "Ora bem, está bem, querido! Estava na despensa às 3:00. Só queria ver se o miolo era tão fofinho como diziam!",
+      "Offended": "Eu? Na minha idade? Fiquei muito ofendida, querido."
+    },
+    {
+      "Name": "Marvin",
+      "Role": "padrinho",
+      "Look": {
+        "Body": "Tall",
+        "Skin": "Bronze",
+        "Hair": "Curly",
+        "HairColor": "Black",
+        "Hat": "None",
+        "Glasses": "None",
+        "FacialHair": "Moustache",
+        "Outfit": "Suit",
+        "Cloth": "Teal",
+        "Trim": "Butter"
+      },
+      "Voice": "Will",
+      "Manner": "Nervous and terribly polite, apologises to furniture, and always comes back to the speech he has to give.",
+      "Confession": "Está bem, está bem! Às 3:00 estava na cave, a ensaiar o meu discurso de casamento para os pepinos em conserva. Eram um público maravilhoso!",
+      "Offended": "Eu? Lamento muito, mas não. Desculpem. Não."
+    },
+    {
+      "Name": "Pilar",
+      "Role": "florista",
+      "Look": {
+        "Body": "Round",
+        "Skin": "Honey",
+        "Hair": "Long",
+        "HairColor": "Brown",
+        "Hat": "None",
+        "Glasses": "None",
+        "FacialHair": "None",
+        "Outfit": "Apron",
+        "Cloth": "Poppy",
+        "Trim": "Cream"
+      },
+      "Voice": "Matilda",
+      "Manner": "Blunt and quick, judges everybody by the plant they would be, and always comes back to her peonies.",
+      "Confession": "",
+      "Offended": "Eu? Eu nem sequer gosto de bolo. Gosto é de peónias."
+    }
+  ],
+  "Things": [
+    {
+      "Name": "Fotografia",
+      "Kind": "Photo",
+      "Text": "Uma fotografia da Dotty a fazer guarda ao bolo na despensa. O relógio atrás dela marca 2:30."
+    },
+    {
+      "Name": "Livro de visitas",
+      "Kind": "Book",
+      "Text": "O livro de visitas da estufa. A última linha é das 2:00: «Marvin. Disse olá a um limão.»"
+    },
+    {
+      "Name": "Bilhete da porta",
+      "Kind": "Note",
+      "Text": "Um bilhete da porta da estufa: «Chão acabado de lavar. Fechada às 3:00, e sem ninguém lá dentro!»"
+    }
+  ],
+  "Ending": "Desde os nove anos que a Dotty ouve a promessa de que terá a primeira fatia em todos os casamentos, e nunca a teve. Desta vez começou pelo miolo, para que ninguém reparasse."
+}

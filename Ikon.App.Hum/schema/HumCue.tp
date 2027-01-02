@@ -1,0 +1,29 @@
+# Server to browsers: everything the band plays from a moment on. The one before it plays until then.
+type    = "HumCue"
+version = 1
+
+[namespaces]
+csharp     = "Ikon.App.Hum.Protocol"
+typescript = ""
+
+[fields]
+Number   = "int32"
+Tempo    = "float64"
+Meter    = "int32"
+Bars     = "int32"
+Rounds   = "int32"
+# Milliseconds on the band's clock at which the bar FromBar begins
+StartsAt = "float64"
+FromBar  = "int32"
+# Beats that the drummer counts before it
+CountIn  = "int32"
+# Eight bytes for each note (Score.ToBytes)
+Notes    = "binary"
+# For each bar and player eight pads of three pitches (Pads.cs)
+Pads     = "binary"
+# The instrument of each player, in the order of Player in Tune.cs
+Sounds   = "string[]"
+# Who has the tune in each round
+Leads    = "int32[]"
+# Length of the singer's voice that is heard before the band, or 0
+VoiceMs  = "float64"

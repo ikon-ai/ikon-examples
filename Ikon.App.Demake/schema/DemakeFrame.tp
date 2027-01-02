@@ -1,0 +1,14 @@
+# One IRIS video frame: the complete display list for a single 60 Hz tick.
+# Every frame redraws everything (immediate mode), so a dropped datagram
+# self-heals on the next frame — no keyframe machinery needed.
+type       = "DemakeFrame"
+version    = 1
+unreliable = true
+
+[namespaces]
+csharp     = "Ikon.App.Demake.Protocol"
+typescript = ""
+
+[fields]
+Frame    = "uint32"
+Commands = "binary"

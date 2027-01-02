@@ -1,0 +1,24 @@
+{
+  "times": ["deuxième fois", "troisième fois", "quatrième fois", "cinquième fois", "sixième fois"],
+  "places": ["premier", "deuxième", "troisième", "quatrième", "cinquième", "sixième", "septième", "huitième"],
+  "lines": {
+    "start": ["Et c'est parti ! {laps} tours, et {a} part devant !", "Les feux s'éteignent, c'est parti ! {a} mène !", "Allez ! Huit voitures, {laps} tours !"],
+    "lead": ["{a} prend la tête !", "Changement de leader ! C'est {a} !", "{a} dépasse {b} et passe en tête !", "Ça y est ! {a} est devant !"],
+    "pass": ["{a} passe devant {b} !", "{a} trouve l'ouverture, et {b} perd la place !", "Superbe ! {a} dépasse {b} !", "{b} ne peut pas résister ! {a} passe !"],
+    "slingshot": ["Sortie d'aspiration ! {a} s'envole devant {b} !", "Quel élan ! {a} avale {b} !", "{a} a parfaitement utilisé l'aspiration !", "Dans l'aspiration, on déboîte, et ça passe ! {a} devant {b} !"],
+    "touch": ["Contact ! {a} et {b} !", "Oh, ça touche ! {a} et {b}, portière contre portière !", "{a} et {b} échangent de la peinture !"],
+    "feud": ["Et ça recommence ! {a} devant {b} !", "{a} et {b} ne se lâchent plus !", "Déjà {count} changements entre eux ! {a} devant {b} !"],
+    "crash": ["Oh non ! {a} est dans le mur au virage {turn} !", "Tête-à-queue pour {a} ! Le virage {turn} ne pardonne pas !", "Gros choc pour {a} au virage {turn} !", "{a} perd le contrôle !"],
+    "crashAgain": ["{a} dans le mur au virage {turn} ! {times} aujourd'hui !", "Encore le virage {turn} ! {times} aujourd'hui pour {a} !"],
+    "takeover": ["{a} entre dans la course !", "Et voilà {a}, directement dans l'action !"],
+    "lastLap": ["Dernier tour ! {a} mène, et {b} doit réagir !", "Plus qu'un tour ! {a} est devant !"],
+    "lastLapClose": ["Dernier tour ! {b} est dans les roues de {a} !", "Plus qu'un tour, et rien ne sépare {a} et {b} !"],
+    "record": ["{a} signe le meilleur tour de ce circuit !", "Nouveau record du circuit ! {a} !"],
+    "win": ["Victoire de {a} ! Quelle course !", "La ligne est franchie, et {a} l'emporte !", "C'est {a} ! {a} gagne la course !"],
+    "winAgain": ["{a} gagne encore ! {times} aujourd'hui !", "Victoire de {a}, pour la {times} aujourd'hui !"],
+    "photo": ["Photo-finish ! {a} l'emporte d'un souffle devant {b} !", "Côte à côte sur la ligne ! {a} bat {b} de justesse !"],
+    "finish": ["{a} est à l'arrivée, place numéro {count} !", "Et {a} franchit la ligne, place numéro {count} !"],
+    "chase": ["{a} est juste derrière {b} !", "{a} a {b} en ligne de mire !", "{b} doit surveiller ses rétros ! Voilà {a} !", "{a} va-t-il trouver l'ouverture sur {b} ?", "{a} chasse {b} !"],
+    "alone": ["{a} a la piste libre devant !", "Il faudra un exploit de {b} pour revenir sur {a} !", "{a} s'échappe devant {b} !"]
+  }
+}

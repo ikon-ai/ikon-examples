@@ -1,0 +1,187 @@
+{
+  "Id": "pt-llamas",
+  "Language": "pt",
+  "Title": "Quatro lhamas, nenhum portão",
+  "Happened": "Às 10:30, alguém abriu o cercado e deixou quatro lhamas premiadas fugir para a feira da aldeia.",
+  "Picture": "rooms/llamas.jpg",
+  "Plot": {
+    "Culprit": 3,
+    "Scene": 2,
+    "Time": 1,
+    "Places": 5,
+    "Paths": [
+      [
+        2,
+        3,
+        3,
+        4
+      ],
+      [
+        2,
+        1,
+        1,
+        0
+      ],
+      [
+        2,
+        1,
+        3,
+        0
+      ],
+      [
+        0,
+        2,
+        3,
+        2
+      ]
+    ],
+    "Lies": [
+      {
+        "Suspect": 3,
+        "Time": 1,
+        "Place": 3
+      },
+      {
+        "Suspect": 0,
+        "Time": 1,
+        "Place": 4
+      }
+    ],
+    "Proofs": [
+      {
+        "Time": 1,
+        "Place": 4,
+        "Who": null
+      },
+      {
+        "Time": 3,
+        "Place": 0,
+        "Who": 1
+      },
+      {
+        "Time": 2,
+        "Place": 3,
+        "Who": 0
+      }
+    ],
+    "Touchy": [
+      1,
+      2,
+      3,
+      1
+    ]
+  },
+  "Times": [
+    "10:00",
+    "10:30",
+    "11:00",
+    "11:30"
+  ],
+  "Places": [
+    "Padaria",
+    "Pomar",
+    "Cercado",
+    "Celeiro",
+    "Cafetaria"
+  ],
+  "Suspects": [
+    {
+      "Name": "Rufus",
+      "Role": "presidente da câmara",
+      "Look": {
+        "Body": "Round",
+        "Skin": "Peach",
+        "Hair": "None",
+        "HairColor": "Ginger",
+        "Hat": "Top",
+        "Glasses": "Monocle",
+        "FacialHair": "Moustache",
+        "Outfit": "Suit",
+        "Cloth": "Poppy",
+        "Trim": "Butter"
+      },
+      "Voice": "Daniel",
+      "Manner": "Pompous and booming, speaks as if to a crowd, and always comes back to the ribbon he is going to cut.",
+      "Confession": "Pronto, está bem! Às 10:30 estava no celeiro a experimentar a faixa do prémio. É feita para uma cabra, e fica-me melhor a mim!",
+      "Offended": "Eu? Um presidente da câmara abre feiras, meu amigo, não portões!"
+    },
+    {
+      "Name": "Ingrid",
+      "Role": "carteira",
+      "Look": {
+        "Body": "Tall",
+        "Skin": "Porcelain",
+        "Hair": "Bob",
+        "HairColor": "Blond",
+        "Hat": "Cap",
+        "Glasses": "Square",
+        "FacialHair": "None",
+        "Outfit": "Uniform",
+        "Cloth": "Sky",
+        "Trim": "Butter"
+      },
+      "Voice": "Alice",
+      "Manner": "Exact and brisk, counts everything, and always comes back to letters with too few stamps.",
+      "Confession": "",
+      "Offended": "Eu? Nunca abri nada que não viesse endereçado a mim."
+    },
+    {
+      "Name": "Tobias",
+      "Role": "apicultor",
+      "Look": {
+        "Body": "Sturdy",
+        "Skin": "Umber",
+        "Hair": "Short",
+        "HairColor": "Grey",
+        "Hat": "Straw",
+        "Glasses": "None",
+        "FacialHair": "Beard",
+        "Outfit": "Overalls",
+        "Cloth": "Leaf",
+        "Trim": "Butter"
+      },
+      "Voice": "Bill",
+      "Manner": "Slow and calm, long pauses, compares everything to bees, and asks what the bees would say.",
+      "Confession": "",
+      "Offended": "Eu? Não. As abelhas já vos tinham contado."
+    },
+    {
+      "Name": "Wilma",
+      "Role": "professora de tricô",
+      "Look": {
+        "Body": "Small",
+        "Skin": "Honey",
+        "Hair": "Afro",
+        "HairColor": "Brown",
+        "Hat": "None",
+        "Glasses": "Round",
+        "FacialHair": "None",
+        "Outfit": "Jumper",
+        "Cloth": "Pink",
+        "Trim": "Teal"
+      },
+      "Voice": "Jessica",
+      "Manner": "Chatty and warm, starts in the middle of a story, and always comes back to how soft something is.",
+      "Confession": "Ai, pronto, está bem! Às 10:30 estava no cercado! Pareciam tão quentinhas com aquela lã toda, e olharam para mim!",
+      "Offended": "Eu? Estava a contar pontos! Agora tenho de começar tudo outra vez."
+    }
+  ],
+  "Things": [
+    {
+      "Name": "Aviso",
+      "Kind": "Note",
+      "Text": "Um aviso da porta da cafetaria: «Emergência de bule. Volto já.» Foi pendurado às 10:30, sem ninguém lá dentro."
+    },
+    {
+      "Name": "Recibo",
+      "Kind": "Receipt",
+      "Text": "Um recibo da padaria, das 11:30: um pão doce, dois selos, pago pela Ingrid."
+    },
+    {
+      "Name": "Foto do prémio",
+      "Kind": "Camera",
+      "Text": "A fotografia desta máquina é das 11:00: o Rufus no celeiro, a apertar a mão a uma cabra."
+    }
+  ],
+  "Ending": "A Wilma tinha prometido às lhamas que iam ver o castelo insuflável, e ela cumpre o que promete. Estão as quatro bem, e uma delas ganhou um bolo."
+}

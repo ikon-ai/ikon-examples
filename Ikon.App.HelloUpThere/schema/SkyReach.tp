@@ -1,0 +1,16 @@
+# Client to server: what a god does with a hand
+type    = "SkyReach"
+version = 1
+
+[namespaces]
+csharp     = "Ikon.App.HelloUpThere.Protocol"
+typescript = ""
+
+[fields]
+# Reach in LiveWorld.cs
+Kind = "int32"
+# The person, thing or cloud it is about, or 0
+Id   = "int32"
+X    = "float32"
+Y    = "float32"
+Z    = "float32"

@@ -1,0 +1,10 @@
+# Browser to server: a photo for the signer's own signature, made small. Without data it takes the photo away.
+type    = "SignedPhoto"
+version = 1
+
+[namespaces]
+csharp     = "Ikon.App.Signed.Protocol"
+typescript = ""
+
+[fields]
+Data = "binary"

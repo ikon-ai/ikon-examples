@@ -1,0 +1,24 @@
+{
+  "times": ["andra gången", "tredje gången", "fjärde gången", "femte gången", "sjätte gången"],
+  "places": ["etta", "tvåa", "trea", "fyra", "femma", "sexa", "sjua", "åtta"],
+  "lines": {
+    "start": ["Och de är iväg! {laps} varv, och {a} startar längst fram!", "Ljusen släcks, nu kör vi! {a} leder!", "Nu går de! Åtta bilar, {laps} varv!"],
+    "lead": ["{a} tar ledningen!", "Ny ledare! Det är {a}!", "{a} går om {b} och är först!", "Där är det! {a} ligger etta!"],
+    "pass": ["{a} går om {b}! Nu {place}!", "{a} hittar en lucka, och {b} tappar platsen!", "Snyggt! {a} tar sig förbi {b}!", "{b} kan inte hålla emot! {a} är {place}!"],
+    "slingshot": ["Ur draget och förbi! {a} flyger om {b}!", "Vilken slunga! {a} tar {b}!", "{a} använde draget perfekt!", "In i draget, ut och borta! {a} är {place}!"],
+    "touch": ["Kontakt! {a} och {b}!", "Oj, de slår i! {a} och {b}, sida vid sida!", "{a} och {b} byter lack med varandra!"],
+    "feud": ["Nu är de igång igen! {a} före {b}!", "{a} och {b} kan inte lämna varandra ifred!", "De har bytt plats {count} gånger nu! {a} före {b}!"],
+    "crash": ["Åh nej! {a} är i väggen i kurva {turn}!", "{a} snurrar! Kurva {turn} biter!", "Hård smäll för {a} i kurva {turn}!", "{a} tappar bilen helt!"],
+    "crashAgain": ["{a} tappar den i kurva {turn}! {times} i dag!", "Kurva {turn} igen! {times} i dag för {a}!"],
+    "takeover": ["{a} är med i racet!", "Och här kommer {a}, rakt in i striden!"],
+    "lastLap": ["Sista varvet! {a} leder, och {b} jagar!", "Ett varv kvar! {a} är först!"],
+    "lastLapClose": ["Sista varvet! {b} ligger precis bakom {a}!", "Ett varv kvar, och ingenting skiljer {a} och {b}!"],
+    "record": ["{a} har just kört banans bästa varv!", "Nytt banrekord! {a}!"],
+    "win": ["{a} vinner! Vilken körning!", "Över linjen, och {a} tar segern!", "Det är {a}! {a} vinner racet!"],
+    "winAgain": ["{a} vinner igen! {times} i dag!", "{a} gör det för {times} i dag!"],
+    "photo": ["Målfoto! {a} tar det med en nos före {b}!", "Sida vid sida på linjen! {a} slår {b} precis!"],
+    "finish": ["{a} går i mål som {place}!", "Och {a} är över linjen, {place}!"],
+    "chase": ["{a} ligger precis bakom {b}!", "{a} har {b} i sikte!", "{b} får hålla koll i speglarna! Här är {a}!", "Hittar {a} en väg förbi {b}?", "{a} jagar {b}!"],
+    "alone": ["{a} är ensam i täten!", "{b} behöver något speciellt för att hinna ikapp {a}!", "{a} kör ifrån {b}!"]
+  }
+}

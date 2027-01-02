@@ -1,0 +1,12 @@
+type = "ChalkInk"
+version = 1
+doc = "A line that somebody draws on the board by hand."
+
+[namespaces]
+csharp = "Chalk.Protocol"
+
+[fields]
+Hand = "int32"
+Points = "float32[]" # x and y in turn, as shares of the board's width and height
+Parts = "string[]"   # The parts of the drawing that a ring goes round
+IsDone = "bool"

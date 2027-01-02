@@ -1,0 +1,303 @@
+.wall {
+  position: relative;
+  overflow: hidden auto;
+  overscroll-behavior: contain;
+}
+
+.wall[data-open='true'] {
+  overflow: hidden;
+}
+
+.wall-scroll {
+  position: relative;
+  overflow: hidden;
+}
+
+.wall-world {
+  position: absolute;
+  left: 0;
+  top: 0;
+  transform-origin: 0 0;
+  transition: transform 0.65s cubic-bezier(0.3, 0.9, 0.25, 1);
+}
+
+.wall-slot {
+  transition: opacity 0.4s;
+}
+
+.wall-slot[data-away='true'],
+.wall-idea[data-away='true'] {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.wall-empty,
+.wall-piece,
+.wall-lift,
+.wall-idea {
+  position: absolute;
+  margin: 0;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.wall-empty {
+  background: #fffaf8;
+  opacity: 0.4;
+}
+
+.wall-piece {
+  opacity: 0;
+  translate: 0 28px;
+  scale: 0.97;
+  transition:
+    opacity 0.6s,
+    translate 0.8s cubic-bezier(0.2, 1, 0.3, 1),
+    scale 0.8s cubic-bezier(0.2, 1, 0.3, 1);
+  transition-delay: calc(var(--turn) * 0.16s);
+}
+
+.wall-piece[data-in='true'] {
+  opacity: 1;
+  translate: none;
+  scale: none;
+  box-shadow: 0 10px 34px rgba(58, 13, 28, 0.13);
+}
+
+/* The product has just landed here, so the picture is there at once */
+.wall-slot:first-child .wall-piece {
+  translate: none;
+  scale: none;
+  transition-duration: 0.35s;
+}
+
+.wall-piece canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.wall-ghost {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.wall-open,
+.wall-words {
+  position: absolute;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+
+.wall-open {
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: inherit;
+}
+
+.wall-open:focus-visible {
+  outline: 8px solid #a3123a;
+  outline-offset: -8px;
+}
+
+.wall-words {
+  border-radius: 10px;
+  cursor: text;
+}
+
+@media (hover: hover) {
+  .wall-words:hover {
+    box-shadow: 0 0 0 4px rgba(255, 255, 255, 0.85), 0 0 0 7px rgba(58, 13, 28, 0.5);
+  }
+}
+
+.wall-words:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 4px #fff, 0 0 0 9px #a3123a;
+}
+
+.wall-field {
+  position: absolute;
+  z-index: 2;
+  padding: 10px 16px;
+  border: 0;
+  border-radius: 14px;
+  outline: 5px solid #a3123a;
+  resize: none;
+  overflow: hidden;
+  field-sizing: content;
+  box-sizing: border-box;
+}
+
+.wall-mark {
+  position: absolute;
+  right: 18px;
+  bottom: 18px;
+  display: flex;
+  gap: 10px;
+  pointer-events: none;
+}
+
+.wall-mark span {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  border-radius: 99px;
+  background: #fffaf8;
+  color: #3a0d1c;
+  font: 700 28px/1 'campaign-body', sans-serif;
+}
+
+.wall-mark svg {
+  width: 28px;
+  height: 28px;
+  fill: #a3123a;
+}
+
+.wall-lift {
+  background: #f9e9e6;
+  transition: opacity 0.3s 0.55s;
+}
+
+.wall-lift[data-step='placed'] {
+  opacity: 0;
+}
+
+.wall-photo {
+  position: absolute;
+  overflow: hidden;
+  transition: opacity 0.9s;
+}
+
+.wall-photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.wall-lift:not([data-step='photo']) .wall-photo {
+  opacity: 0;
+}
+
+.wall-photo[data-busy='true']::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(100deg, transparent 35%, rgba(255, 255, 255, 0.55) 50%, transparent 65%);
+  translate: -100% 0;
+  animation: wall-look 1.9s infinite ease-in-out;
+}
+
+@keyframes wall-look {
+  to {
+    translate: 100% 0;
+  }
+}
+
+.wall-cut {
+  position: absolute;
+  max-width: none;
+  transform-origin: 0 0;
+  transition: transform 0.85s cubic-bezier(0.5, 0, 0.15, 1);
+}
+
+.wall-idea {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  padding: 0 24px;
+  overflow: visible;
+  color: #3a0d1c;
+  transition: opacity 0.4s;
+}
+
+.wall-before {
+  flex: none;
+  width: 132px;
+  height: 158px;
+  border: 9px solid #fffaf8;
+  border-bottom-width: 24px;
+  border-radius: 6px;
+  object-fit: cover;
+  rotate: -5deg;
+  box-shadow: 0 8px 22px rgba(58, 13, 28, 0.2);
+}
+
+.wall-aa {
+  flex: none;
+  font-size: 118px;
+  line-height: 1;
+}
+
+.wall-idea div {
+  flex: 1;
+  min-width: 0;
+}
+
+.wall-idea p {
+  margin: 0;
+  font: 600 42px/1.18 'campaign-body', sans-serif;
+  letter-spacing: -0.015em;
+  text-wrap: balance;
+}
+
+.wall-idea small {
+  display: block;
+  margin-top: 8px;
+  color: #7c4a55;
+  font: 500 32px/1.2 'campaign-body', sans-serif;
+}
+
+.wall-colours {
+  display: flex;
+  flex: none;
+}
+
+.wall-colours i {
+  width: 84px;
+  height: 84px;
+  margin-left: -20px;
+  border: 5px solid #f3d9d6;
+  border-radius: 50%;
+}
+
+.wall-idea[data-tall='true'] {
+  gap: 30px;
+  padding: 0 14px;
+}
+
+.wall-idea[data-tall='true'] p {
+  font-size: 46px;
+}
+
+.wall-idea[data-tall='true'] small {
+  font-size: 40px;
+}
+
+.wall-idea[data-tall='true'] .wall-aa {
+  display: none;
+}
+
+.wall-idea[data-tall='true'] .wall-colours {
+  flex-direction: column;
+}
+
+.wall-idea[data-tall='true'] .wall-colours i {
+  width: 70px;
+  height: 70px;
+  margin: -14px 0 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .wall *,
+  .wall *::after {
+    transition-duration: 0s !important;
+    transition-delay: 0s !important;
+    animation: none !important;
+  }
+}

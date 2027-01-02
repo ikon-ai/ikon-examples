@@ -1,0 +1,17 @@
+# Server to everybody on a boat: something that is seen or heard once.
+type    = "DiveCue"
+version = 1
+
+[namespaces]
+csharp     = "Ikon.App.DeepSix.Protocol"
+typescript = ""
+
+[fields]
+Dive    = "int32"
+# What in World.cs, or 100 for a line of the captain
+Kind    = "int32"
+# A Space, a Kind, an Ending, a Station or the number of a leg, as the kind of cue has it
+Where   = "int32"
+Value   = "float32"
+Words   = "string"
+Seconds = "float32"

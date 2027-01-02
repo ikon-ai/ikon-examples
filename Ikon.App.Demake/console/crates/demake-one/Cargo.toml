@@ -1,0 +1,17 @@
+[package]
+name = "demake-one"
+version = "0.1.0"
+description = "DEMAKE ONE silicon: the VOX2 sound chip and IRIS raster, as portable no_std hardware"
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+libm.workspace = true
+
+[lints.rust]
+missing_docs = "warn"
+
+[lints.clippy]
+all = "warn"

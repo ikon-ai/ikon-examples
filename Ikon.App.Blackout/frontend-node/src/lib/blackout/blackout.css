@@ -1,0 +1,949 @@
+/* The colours of branding/brand.md */
+.bo-root {
+  --black: #06070a;
+  --night: #0e1420;
+  --line: #273042;
+  --bone: #e9e4d6;
+  --dim: #8e97a8;
+  --torch: #ffc46b;
+  --glow: #b8ff6a;
+  --red: #ff4b3a;
+  position: absolute;
+  inset: 0;
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) auto;
+  background: var(--black);
+  color: var(--bone);
+  font-family: var(--font-body, 'Barlow Semi Condensed'), system-ui, sans-serif;
+  overflow: hidden;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.bo-root button {
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+}
+
+.bo-root button:disabled {
+  cursor: default;
+}
+
+/* The stage: the room, the dark over it, and what glows in the dark */
+.bo-stage {
+  position: relative;
+  min-height: 0;
+  overflow: hidden;
+  background: #2c2840;
+  touch-action: none;
+}
+
+.bo-sheet {
+  transition: filter 1.6s ease-out;
+}
+
+/* The mains are back: the room as it is with the lights on */
+.bo-at-won .bo-sheet:not(.bo-marks),
+.bo-at-won .bo-video {
+  filter: brightness(1.42) saturate(1.05);
+}
+
+.bo-sheet,
+.bo-video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+.bo-video {
+  object-fit: cover;
+  background: var(--black);
+}
+
+.bo-hit {
+  cursor: pointer;
+}
+
+.bo-dark {
+  --x: 50%;
+  --y: 50%;
+  --r: 160px;
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(circle at var(--x) var(--y), rgba(255, 214, 150, 0.3) 0, rgba(255, 196, 107, 0.16) calc(var(--r) * 0.5), rgba(255, 196, 107, 0) calc(var(--r) * 0.95)),
+    radial-gradient(circle at var(--x) var(--y), rgba(6, 7, 10, 0) 0, rgba(6, 7, 10, 0.05) calc(var(--r) * 0.5), rgba(6, 7, 10, 0.62) calc(var(--r) * 0.82), rgba(6, 7, 10, 0.955) var(--r), rgba(6, 7, 10, 0.972) 100%);
+  transition: opacity 1.4s ease-out;
+}
+
+/* While the room is photographed and its things are listed, the lights are still on */
+.bo-lights .bo-dark {
+  opacity: 0;
+}
+
+/* The breaker is thrown */
+.bo-at-won .bo-dark {
+  opacity: 0;
+}
+
+/* The torch dies with the clock */
+.bo-at-lost .bo-dark {
+  background: rgba(6, 7, 10, 0.965);
+  transition: background 1.2s ease-in;
+}
+
+.bo-looking {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  background: rgba(6, 7, 10, 0.94);
+  z-index: 5;
+}
+
+.bo-looking p {
+  font-family: var(--font-heading, 'Saira Stencil One'), sans-serif;
+  font-size: clamp(22px, 4vw, 34px);
+  letter-spacing: 0.04em;
+  color: var(--glow);
+  text-shadow: 0 0 18px rgba(184, 255, 106, 0.5);
+  text-align: center;
+  padding: 0 24px;
+}
+
+.bo-sweep {
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: var(--glow);
+  box-shadow: 0 0 24px 6px rgba(184, 255, 106, 0.45);
+  animation: bo-sweep 2.4s ease-in-out infinite alternate;
+}
+
+@keyframes bo-sweep {
+  from {
+    top: 12%;
+  }
+  to {
+    top: 88%;
+  }
+}
+
+.bo-marks {
+  pointer-events: none;
+  transition: opacity 0.8s;
+}
+
+/* Glow paint shows in the dark only */
+.bo-at-won .bo-marks {
+  opacity: 0;
+}
+
+/* Glow-in-the-dark paint: what has been found stays seen */
+.bo-mark circle,
+.bo-mark path {
+  fill: none;
+  stroke: var(--glow);
+  stroke-width: 7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  filter: drop-shadow(0 0 10px rgba(184, 255, 106, 0.8));
+}
+
+.bo-mark {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: bo-pop 0.4s cubic-bezier(0.2, 1.6, 0.4, 1) both;
+}
+
+.bo-aim circle {
+  fill: none;
+  stroke: var(--torch);
+  stroke-width: 5;
+  stroke-dasharray: 22 16;
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: bo-turn 9s linear infinite;
+}
+
+.bo-aim text {
+  fill: var(--torch);
+  font-family: var(--font-heading, 'Saira Stencil One'), sans-serif;
+  font-size: 44px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  paint-order: stroke;
+  stroke: var(--black);
+  stroke-width: 10px;
+}
+
+@keyframes bo-turn {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes bo-pop {
+  from {
+    transform: scale(0.2);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.bo-reticle {
+  position: absolute;
+  left: 50%;
+  top: 46%;
+  width: 150px;
+  height: 150px;
+  margin: -75px 0 0 -75px;
+  border: 3px dashed var(--torch);
+  border-radius: 50%;
+  pointer-events: none;
+  animation: bo-turn 9s linear infinite;
+}
+
+.bo-reticle.bo-scanning {
+  border-style: solid;
+  border-color: var(--glow);
+  box-shadow: 0 0 30px rgba(184, 255, 106, 0.6);
+  animation: bo-pulse 0.7s ease-in-out infinite alternate;
+}
+
+@keyframes bo-pulse {
+  from {
+    transform: scale(0.86);
+  }
+  to {
+    transform: scale(1.08);
+  }
+}
+
+.bo-nocam {
+  position: absolute;
+  left: 16px;
+  right: 16px;
+  top: 40%;
+  text-align: center;
+  font-size: 18px;
+  color: var(--dim);
+}
+
+.bo-flash {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0;
+}
+
+.bo-flash-wrong {
+  box-shadow: inset 0 0 120px 30px rgba(255, 75, 58, 0.75);
+  animation: bo-fade 0.9s ease-out;
+}
+
+.bo-flash-right,
+.bo-flash-opened,
+.bo-flash-solved {
+  box-shadow: inset 0 0 120px 20px rgba(184, 255, 106, 0.55);
+  animation: bo-fade 0.9s ease-out;
+}
+
+@keyframes bo-fade {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
+}
+
+/* The first screen, and the last */
+.bo-lobby,
+.bo-result {
+  position: absolute;
+  inset: 0;
+  z-index: 6;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding: max(64px, 9vh) 20px max(28px, 6vh);
+  pointer-events: none;
+  text-align: center;
+}
+
+.bo-lobby > *,
+.bo-result > * {
+  pointer-events: auto;
+}
+
+.bo-title {
+  margin: 0;
+  font-family: var(--font-heading, 'Saira Stencil One'), sans-serif;
+  font-weight: 400;
+  font-size: clamp(54px, 16.5vw, 148px);
+  line-height: 0.9;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: var(--glow);
+  text-shadow:
+    0 0 28px rgba(184, 255, 106, 0.55),
+    0 0 4px rgba(184, 255, 106, 0.9);
+}
+
+.bo-pitch {
+  margin: 10px 0 auto;
+  max-width: 30ch;
+  font-size: clamp(18px, 2.4vw, 26px);
+  line-height: 1.2;
+  color: var(--bone);
+  text-shadow: 0 2px 12px var(--black);
+}
+
+.bo-at-won .bo-title {
+  color: var(--torch);
+  -webkit-text-stroke: 3px var(--black);
+  paint-order: stroke fill;
+  text-shadow:
+    0 6px 0 var(--black),
+    0 0 46px rgba(255, 196, 107, 0.7);
+  animation: bo-pop 0.6s cubic-bezier(0.2, 1.5, 0.4, 1) 0.5s both;
+}
+
+.bo-at-lost .bo-title {
+  color: var(--red);
+  text-shadow: 0 0 30px rgba(255, 75, 58, 0.5);
+}
+
+.bo-lobby-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  width: min(100%, 520px);
+}
+
+.bo-lobby-buttons .bo-button {
+  flex: 1 1 200px;
+}
+
+.bo-record {
+  margin: 14px 0 0;
+  font-size: 16px;
+  color: var(--glow);
+  letter-spacing: 0.03em;
+}
+
+.bo-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 52px;
+  padding: 0 20px;
+  border: 2px solid var(--line);
+  border-radius: 6px;
+  background: var(--night);
+  color: var(--bone);
+  font-family: var(--font-heading, 'Saira Stencil One'), sans-serif !important;
+  font-size: 19px !important;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  transition:
+    transform 0.08s,
+    background 0.15s;
+}
+
+.bo-button:active:not(:disabled) {
+  transform: translateY(2px) scale(0.98);
+}
+
+.bo-button:disabled {
+  opacity: 0.45;
+}
+
+/* The one thing to press: torch amber on a dark amber edge */
+.bo-main {
+  border-color: var(--torch);
+  background: var(--torch);
+  color: var(--black) !important;
+  box-shadow:
+    0 5px 0 #7a4a12,
+    0 0 34px rgba(255, 196, 107, 0.35);
+}
+
+.bo-main:disabled {
+  box-shadow: 0 5px 0 #3a2a14;
+}
+
+.bo-small {
+  min-height: 44px;
+  padding: 0 14px;
+  font-size: 15px !important;
+}
+
+.bo-card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 14px 16px;
+  border: 1px solid var(--line);
+  border-left: 5px solid var(--torch);
+  border-radius: 6px;
+  background: rgba(6, 7, 10, 0.86);
+  font-size: 16px;
+  line-height: 1.3;
+}
+
+.bo-card strong {
+  font-family: var(--font-heading, 'Saira Stencil One'), sans-serif;
+  font-weight: 400;
+  font-size: 21px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--torch);
+}
+
+/* Photographing the room */
+.bo-photos {
+  position: absolute;
+  inset: 0;
+  z-index: 6;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 64px 14px 18px;
+  pointer-events: none;
+}
+
+.bo-photos > * {
+  pointer-events: auto;
+  width: min(100%, 520px);
+  margin: 0 auto;
+}
+
+.bo-photos-bottom {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.bo-photos-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.bo-thumbs {
+  display: flex;
+  gap: 8px;
+  min-height: 62px;
+  justify-content: center;
+}
+
+.bo-thumb {
+  width: 84px;
+  height: 62px;
+  padding: 0;
+  border: 2px solid var(--bone);
+  border-radius: 4px;
+  overflow: hidden;
+  background: var(--black);
+}
+
+.bo-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.bo-shutter {
+  width: 76px;
+  height: 76px;
+  border-radius: 50%;
+  border: 5px solid var(--bone);
+  background: var(--torch);
+  box-shadow: 0 0 0 4px rgba(6, 7, 10, 0.6);
+  transition: transform 0.08s;
+}
+
+.bo-shutter:active:not(:disabled) {
+  transform: scale(0.9);
+}
+
+.bo-shutter:disabled {
+  opacity: 0.4;
+}
+
+.bo-found {
+  position: absolute;
+  inset: 0;
+  z-index: 6;
+  display: grid;
+  place-items: end center;
+  padding: 64px 14px 22px;
+}
+
+.bo-found .bo-card {
+  width: min(100%, 520px);
+}
+
+.bo-chips,
+.bo-things {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.bo-chip {
+  padding: 5px 10px;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  background: var(--night);
+  color: var(--bone);
+  font-size: 15px !important;
+  line-height: 1.2;
+  animation: bo-pop 0.35s cubic-bezier(0.2, 1.6, 0.4, 1) both;
+}
+
+button.bo-chip:disabled {
+  opacity: 1;
+  color: var(--dim);
+}
+
+.bo-chip-picked {
+  border-color: var(--torch);
+  color: var(--torch) !important;
+  box-shadow: 0 0 12px rgba(255, 196, 107, 0.4);
+}
+
+.bo-chip-marked {
+  border-color: var(--glow);
+  color: var(--glow) !important;
+}
+
+/* The clock, the locks and the voice */
+.bo-top {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 7;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  height: 60px;
+  padding: 0 14px;
+  pointer-events: none;
+}
+
+.bo-clock {
+  min-width: 3.2ch;
+  font-family: var(--font-heading, 'Saira Stencil One'), sans-serif;
+  font-size: 40px;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+  color: var(--red);
+  text-shadow: 0 0 16px rgba(255, 75, 58, 0.65);
+}
+
+.bo-low .bo-clock {
+  animation: bo-beat 1s ease-in-out infinite;
+}
+
+.bo-clock.bo-hit {
+  animation: bo-shake 0.5s;
+}
+
+@keyframes bo-beat {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  12% {
+    transform: scale(1.16);
+  }
+}
+
+@keyframes bo-shake {
+  20% {
+    transform: translateX(-7px) scale(1.2);
+  }
+  40% {
+    transform: translateX(6px) scale(1.2);
+  }
+  60% {
+    transform: translateX(-4px);
+  }
+  80% {
+    transform: translateX(3px);
+  }
+}
+
+.bo-pips {
+  display: flex;
+  gap: 6px;
+}
+
+.bo-pips i {
+  width: 14px;
+  height: 20px;
+  border: 2px solid var(--dim);
+  border-radius: 3px;
+  transition: all 0.3s;
+}
+
+.bo-pips .bo-pip-now {
+  border-color: var(--torch);
+  box-shadow: 0 0 10px rgba(255, 196, 107, 0.6);
+}
+
+.bo-pips .bo-pip-open {
+  border-color: var(--glow);
+  background: var(--glow);
+  box-shadow: 0 0 10px rgba(184, 255, 106, 0.7);
+}
+
+.bo-people {
+  font-size: 14px;
+  color: var(--dim);
+  letter-spacing: 0.03em;
+  white-space: nowrap;
+}
+
+.bo-line {
+  position: absolute;
+  top: 62px;
+  left: 12px;
+  right: 12px;
+  z-index: 7;
+  margin: 0 auto;
+  max-width: 560px;
+  padding: 10px 14px 10px 34px;
+  border: 1px solid #5a221c;
+  border-radius: 6px;
+  background: rgba(22, 9, 8, 0.92);
+  color: #ffd9d2;
+  font-size: 18px;
+  line-height: 1.25;
+  pointer-events: none;
+  animation: bo-drop 0.25s ease-out both;
+}
+
+.bo-line i {
+  position: absolute;
+  left: 13px;
+  top: 16px;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--red);
+  box-shadow: 0 0 10px var(--red);
+  animation: bo-blink 0.5s steps(2) infinite;
+}
+
+@keyframes bo-drop {
+  from {
+    transform: translateY(-10px);
+    opacity: 0;
+  }
+}
+
+@keyframes bo-blink {
+  50% {
+    opacity: 0.3;
+  }
+}
+
+/* The lock that is open now, with this page's clues */
+.bo-panel {
+  position: relative;
+  z-index: 4;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-height: 58dvh;
+  padding: 12px 14px 72px;
+  border-top: 2px solid var(--line);
+  background: var(--black);
+}
+
+.bo-panel-scroll {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-height: 0;
+  overflow-y: auto;
+}
+
+.bo-lock-title {
+  margin: 0;
+  font-family: var(--font-heading, 'Saira Stencil One'), sans-serif;
+  font-weight: 400;
+  font-size: 28px;
+  line-height: 1;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--torch);
+}
+
+.bo-lock-title small {
+  display: block;
+  margin-bottom: 4px;
+  font-family: var(--font-body, 'Barlow Semi Condensed'), sans-serif;
+  font-size: 13px;
+  letter-spacing: 0.12em;
+  color: var(--dim);
+}
+
+.bo-task {
+  margin: 0;
+  font-size: 17px;
+  line-height: 1.25;
+}
+
+.bo-clues {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.bo-clues li {
+  padding: 9px 12px;
+  border-left: 4px solid var(--glow);
+  border-radius: 3px;
+  background: #10170c;
+  color: var(--glow);
+  font-size: 19px;
+  font-weight: 600;
+  line-height: 1.2;
+  text-shadow: 0 0 10px rgba(184, 255, 106, 0.35);
+  animation: bo-pop 0.3s ease-out both;
+}
+
+.bo-clues .bo-none {
+  border-left-color: var(--line);
+  background: var(--night);
+  color: var(--dim);
+  font-weight: 400;
+  text-shadow: none;
+}
+
+.bo-elsewhere,
+.bo-nohint {
+  margin: 0;
+  font-size: 14px;
+  color: var(--dim);
+}
+
+.bo-wires {
+  display: flex;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.bo-wires li {
+  flex: 1;
+  min-width: 0;
+  padding: 8px 4px;
+  border: 2px dashed var(--line);
+  border-radius: 4px;
+  color: var(--dim);
+  font-size: 14px;
+  text-align: center;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.bo-wires .bo-wire-done {
+  border: 2px solid var(--glow);
+  color: var(--glow);
+  box-shadow: 0 0 10px rgba(184, 255, 106, 0.35);
+}
+
+.bo-keypad {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.bo-digits {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+}
+
+.bo-digits b {
+  display: grid;
+  place-items: center;
+  width: 54px;
+  height: 50px;
+  border: 2px solid #5a221c;
+  border-radius: 4px;
+  background: #160908;
+  color: var(--red);
+  font-family: var(--font-heading, 'Saira Stencil One'), sans-serif;
+  font-weight: 400;
+  font-size: 28px;
+  text-shadow: 0 0 10px rgba(255, 75, 58, 0.7);
+}
+
+.bo-keys {
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 6px;
+}
+
+.bo-keys button {
+  grid-column: span 2;
+  min-height: 44px;
+  border: 2px solid var(--line);
+  border-radius: 4px;
+  background: var(--night);
+  font-family: var(--font-heading, 'Saira Stencil One'), sans-serif !important;
+  font-size: 22px !important;
+}
+
+.bo-keys button:active:not(:disabled) {
+  background: var(--line);
+  transform: translateY(1px);
+}
+
+.bo-keys .bo-key-wide {
+  grid-column: span 3;
+  font-size: 16px !important;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.bo-keys .bo-key-enter:not(:disabled) {
+  border-color: var(--glow);
+  color: var(--glow);
+}
+
+.bo-keys button:disabled {
+  opacity: 0.4;
+}
+
+.bo-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.bo-scan {
+  flex: 1;
+  min-width: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.bo-hint small {
+  font-family: var(--font-body, 'Barlow Semi Condensed'), sans-serif;
+  font-size: 14px;
+  color: var(--red);
+}
+
+.bo-result {
+  padding-top: max(124px, 16vh);
+}
+
+.bo-result .bo-pitch {
+  max-width: none;
+  padding: 6px 14px;
+  border-radius: 6px;
+  background: rgba(6, 7, 10, 0.8);
+}
+
+.bo-at-lost .bo-result {
+  justify-content: center;
+  gap: 18px;
+}
+
+.bo-at-lost .bo-result .bo-pitch {
+  margin: 0;
+}
+
+/* A wide screen: the room on the left, the lock on the right */
+@media (min-width: 1024px) {
+  .bo-at-play {
+    grid-template-rows: minmax(0, 1fr);
+    grid-template-columns: minmax(0, 1fr) 400px;
+  }
+
+  .bo-panel {
+    max-height: none;
+    padding: 76px 20px 84px;
+    border-top: 0;
+    border-left: 2px solid var(--line);
+    gap: 14px;
+  }
+
+  .bo-panel-scroll {
+    flex: 1;
+    gap: 14px;
+  }
+
+  .bo-top {
+    height: 84px;
+    padding: 0 26px;
+    gap: 22px;
+  }
+
+  .bo-clock {
+    font-size: 64px;
+  }
+
+  .bo-pips i {
+    width: 18px;
+    height: 26px;
+  }
+
+  .bo-people {
+    font-size: 16px;
+  }
+
+  .bo-at-play .bo-line {
+    top: 92px;
+    left: 26px;
+    right: 426px;
+    margin: 0;
+    font-size: 21px;
+  }
+
+  .bo-lock-title {
+    font-size: 36px;
+  }
+
+  .bo-task {
+    font-size: 19px;
+  }
+
+  .bo-clues li {
+    font-size: 21px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bo-root *,
+  .bo-root *::before {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}

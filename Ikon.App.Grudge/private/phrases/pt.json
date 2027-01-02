@@ -1,0 +1,98 @@
+{
+  "facts": {
+    "dodgesLeft": [
+      "Você desvia para a esquerda, {name}. {n} vezes em {of}."
+    ],
+    "dodgesRight": [
+      "Você desvia para a direita, {name}. {n} vezes em {of}."
+    ],
+    "dodgesBack": [
+      "Você pula para trás, {name}. {n} vezes em {of}."
+    ],
+    "hidesBehindPillar": [
+      "Atrás do batom de novo, {name}? {n} ataques em {of}!"
+    ],
+    "throwsFromFar": [
+      "Você joga de longe, {name}. {n} arremessos em {of}."
+    ],
+    "staysClose": [
+      "Você fica bem debaixo do meu nariz, {name}. {n} arremessos em {of}."
+    ],
+    "helpsSameFriend": [
+      "Você sempre corre para {friend}, {name}. {n} vezes em {of}."
+    ],
+    "fallsForAttack": [
+      "O mesmo truque pegou você {n} vezes, {name}. {n} vezes!"
+    ]
+  },
+  "factsAboutAll": {
+    "dodgesLeft": [
+      "Vocês todos desviam para a esquerda. {n} vezes em {of}!"
+    ],
+    "dodgesRight": [
+      "Vocês todos desviam para a direita. {n} vezes em {of}!"
+    ],
+    "dodgesBack": [
+      "Vocês todos pulam para trás. {n} vezes em {of}!"
+    ],
+    "hidesBehindPillar": [
+      "Vocês todos se escondem atrás do meu batom. {n} vezes em {of}!"
+    ],
+    "throwsFromFar": [
+      "Vocês todos jogam de longe. {n} arremessos em {of}!"
+    ],
+    "staysClose": [
+      "Vocês todos ficam debaixo do meu nariz. {n} arremessos em {of}!"
+    ],
+    "fallsForAttack": [
+      "O mesmo truque pegou vocês {n} vezes!"
+    ]
+  },
+  "threats": {
+    "dodgesLeft": [
+      "Minha outra mão está esperando ali."
+    ],
+    "dodgesRight": [
+      "Minha outra mão está esperando ali."
+    ],
+    "dodgesBack": [
+      "Cuidado com o que está atrás de você."
+    ],
+    "hidesBehindPillar": [
+      "Você gosta de perfume?"
+    ],
+    "throwsFromFar": [
+      "Olha o que eu achei. Um espelho!"
+    ],
+    "staysClose": [
+      "Meu braço precisa de exercício."
+    ],
+    "helpsSameFriend": [
+      "Eu também vou estar lá."
+    ],
+    "fallsForAttack": [
+      "Então lá vem ele de novo."
+    ]
+  },
+  "began": [
+    "Quem... tocou... no meu cabelo?",
+    "Meu cabelo! Você vai pagar por isso!"
+  ],
+  "nothing": [
+    "Você é difícil de ler. Que irritante.",
+    "Estou de olho em vocês. Em todos."
+  ],
+  "won": [
+    "Olhem só. Nenhum fio fora do lugar.",
+    "Eu ganhei, e estou lindo. De novo!"
+  ],
+  "beaten": [
+    "Meu cabelo! Vou me lembrar disso. Eu me lembro de tudo!"
+  ],
+  "deaf": [
+    "Não ouvi. Eu estava escutando o meu cabelo."
+  ],
+  "hello": [
+    "Pode olhar, mas não toque no cabelo."
+  ]
+}

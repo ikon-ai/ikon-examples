@@ -1,0 +1,150 @@
+.crop-player {
+  color: #f6f0e8;
+}
+
+.crop-player-stages {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+}
+
+.crop-player-source,
+.crop-player-result {
+  position: relative;
+  overflow: hidden;
+  border-radius: 12px;
+  background: #000;
+}
+
+.crop-player-source {
+  flex: 1 1 0;
+  min-width: 0;
+  max-width: calc(60vh * var(--source-ratio));
+  aspect-ratio: var(--source-ratio);
+}
+
+.crop-player-result {
+  flex: 0 0 auto;
+  width: min(calc(60vh * var(--result-ratio)), 44%);
+  aspect-ratio: var(--result-ratio);
+}
+
+.crop-player-source video,
+.crop-player-result canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+/* The shadow darkens what is cropped away, so it can never drift from the window */
+.crop-player-window {
+  position: absolute;
+  border-radius: 4px;
+  outline: 2px solid #f6f0e8;
+  box-shadow: 0 0 0 200vmax rgb(0 0 0 / 0.6);
+  cursor: grab;
+  touch-action: none;
+}
+
+.crop-player-window:active {
+  cursor: grabbing;
+}
+
+.crop-player-window:focus-visible {
+  outline-width: 4px;
+}
+
+.crop-player-corner {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 32px;
+  height: 32px;
+  cursor: nwse-resize;
+  touch-action: none;
+}
+
+.crop-player-corner::after {
+  content: '';
+  position: absolute;
+  right: 6px;
+  bottom: 6px;
+  width: 12px;
+  height: 12px;
+  border: solid #f6f0e8;
+  border-width: 0 3px 3px 0;
+  border-radius: 0 0 3px 0;
+}
+
+.crop-player-bar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.crop-player-button {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 44px;
+  height: 44px;
+  border: 0;
+  border-radius: 999px;
+  background: #2a2622;
+  color: inherit;
+  cursor: pointer;
+}
+
+.crop-player-button:hover {
+  background: #38322c;
+}
+
+.crop-player-timeline {
+  position: relative;
+  flex: 1;
+  height: 44px;
+  cursor: pointer;
+  touch-action: none;
+}
+
+.crop-player-scene {
+  position: absolute;
+  top: 12px;
+  bottom: 12px;
+  border-radius: 4px;
+  background: #2a2622;
+}
+
+.crop-player-scene-now {
+  background: #4a4139;
+}
+
+.crop-player-head {
+  position: absolute;
+  top: 6px;
+  bottom: 6px;
+  width: 3px;
+  margin-left: -1.5px;
+  border-radius: 2px;
+  background: #f6f0e8;
+  pointer-events: none;
+}
+
+@media (max-width: 700px) {
+  .crop-player-stages {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .crop-player-source {
+    flex: none;
+    width: 100%;
+    max-width: calc(34vh * var(--source-ratio));
+  }
+
+  .crop-player-result {
+    width: min(calc(34vh * var(--result-ratio)), 100%);
+  }
+}

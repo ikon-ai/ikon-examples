@@ -1,0 +1,139 @@
+.parley-table {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  background: #ddd3c8 url('/table/cloth.webp') center / cover;
+}
+
+.parley-plate {
+  position: absolute;
+  left: 0;
+  top: 0;
+  margin: 0;
+  transition: transform 0.7s cubic-bezier(0.2, 0.8, 0.2, 1), width 0.7s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.parley-dish {
+  position: relative;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  box-shadow: 0 2px 3px rgb(60 40 25 / 0.28), 0 14px 26px -6px rgb(60 40 25 / 0.34);
+  transition: transform 0.45s cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 0.45s;
+}
+
+.parley-plate[data-talking='true'] .parley-dish {
+  transform: scale(1.07);
+  box-shadow: 0 6px 8px rgb(60 40 25 / 0.2), 0 34px 44px -10px rgb(60 40 25 / 0.42);
+}
+
+.parley-dish img,
+.parley-dish svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.parley-dish text {
+  fill: #25211e;
+  font-weight: 600;
+}
+
+.parley-plate figcaption {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  column-gap: 8px;
+  margin: 10px -12px 0;
+  font-size: 14px;
+  line-height: 1.25;
+  color: #5e554d;
+}
+
+.parley-plate figcaption b {
+  font-weight: 600;
+  color: #25211e;
+}
+
+.parley-words {
+  position: absolute;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  overflow-y: auto;
+  scrollbar-width: none;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  text-align: center;
+  mask-image: linear-gradient(transparent, #000 36px);
+}
+
+.parley-words::before {
+  content: '';
+  flex: 1 0 28px;
+}
+
+.parley-line p {
+  margin: 0;
+  font-size: 17px;
+  line-height: 1.35;
+  color: #5e554d;
+  text-wrap: balance;
+}
+
+.parley-line button {
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  text-align: inherit;
+  cursor: pointer;
+}
+
+.parley-line button:focus-visible {
+  outline: 2px solid #1e2c5c;
+  outline-offset: 4px;
+  border-radius: 8px;
+}
+
+.parley-line[data-last='true'] p {
+  font-size: clamp(22px, 2.3vw, 32px);
+  line-height: 1.22;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  color: #25211e;
+}
+
+.parley-who {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  color: #5e554d;
+}
+
+.parley-line small {
+  display: block;
+  margin-top: 6px;
+  font-size: 14px;
+  line-height: 1.35;
+  color: #1e2c5c;
+}
+
+.parley-line[data-last='false'] small {
+  display: none;
+}
+
+@media (max-height: 480px) {
+  .parley-line[data-last='true'] p {
+    font-size: 19px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .parley-plate,
+  .parley-dish {
+    transition: none;
+  }
+}

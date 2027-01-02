@@ -1,0 +1,187 @@
+{
+  "Id": "de-llamas",
+  "Language": "de",
+  "Title": "Vier Lamas, kein Tor",
+  "Happened": "Um 10:30 hat jemand die Koppel aufgemacht und vier preisgekrönte Lamas aufs Dorffest hinausgelassen.",
+  "Picture": "rooms/llamas.jpg",
+  "Plot": {
+    "Culprit": 3,
+    "Scene": 2,
+    "Time": 1,
+    "Places": 5,
+    "Paths": [
+      [
+        2,
+        3,
+        3,
+        4
+      ],
+      [
+        2,
+        1,
+        1,
+        0
+      ],
+      [
+        2,
+        1,
+        3,
+        0
+      ],
+      [
+        0,
+        2,
+        3,
+        2
+      ]
+    ],
+    "Lies": [
+      {
+        "Suspect": 3,
+        "Time": 1,
+        "Place": 3
+      },
+      {
+        "Suspect": 0,
+        "Time": 1,
+        "Place": 4
+      }
+    ],
+    "Proofs": [
+      {
+        "Time": 1,
+        "Place": 4,
+        "Who": null
+      },
+      {
+        "Time": 3,
+        "Place": 0,
+        "Who": 1
+      },
+      {
+        "Time": 2,
+        "Place": 3,
+        "Who": 0
+      }
+    ],
+    "Touchy": [
+      1,
+      2,
+      3,
+      1
+    ]
+  },
+  "Times": [
+    "10:00",
+    "10:30",
+    "11:00",
+    "11:30"
+  ],
+  "Places": [
+    "Bäckerei",
+    "Obstgarten",
+    "Koppel",
+    "Scheune",
+    "Teestube"
+  ],
+  "Suspects": [
+    {
+      "Name": "Rufus",
+      "Role": "Bürgermeister",
+      "Look": {
+        "Body": "Round",
+        "Skin": "Peach",
+        "Hair": "None",
+        "HairColor": "Ginger",
+        "Hat": "Top",
+        "Glasses": "Monocle",
+        "FacialHair": "Moustache",
+        "Outfit": "Suit",
+        "Cloth": "Poppy",
+        "Trim": "Butter"
+      },
+      "Voice": "Daniel",
+      "Manner": "Pompous and booming, speaks as if to a crowd, and always comes back to the ribbon he is going to cut.",
+      "Confession": "Na gut! Um 10:30 war ich in der Scheune und habe die Preisschärpe anprobiert. Sie ist für eine Ziege gemacht, und mir steht sie besser!",
+      "Offended": "Ich? Ein Bürgermeister eröffnet Feste, mein Lieber, und keine Gatter!"
+    },
+    {
+      "Name": "Ingrid",
+      "Role": "Postbotin",
+      "Look": {
+        "Body": "Tall",
+        "Skin": "Porcelain",
+        "Hair": "Bob",
+        "HairColor": "Blond",
+        "Hat": "Cap",
+        "Glasses": "Square",
+        "FacialHair": "None",
+        "Outfit": "Uniform",
+        "Cloth": "Sky",
+        "Trim": "Butter"
+      },
+      "Voice": "Alice",
+      "Manner": "Exact and brisk, counts everything, and always comes back to letters with too few stamps.",
+      "Confession": "",
+      "Offended": "Ich? Ich habe noch nie etwas aufgemacht, das nicht an mich adressiert war."
+    },
+    {
+      "Name": "Tobias",
+      "Role": "Imker",
+      "Look": {
+        "Body": "Sturdy",
+        "Skin": "Umber",
+        "Hair": "Short",
+        "HairColor": "Grey",
+        "Hat": "Straw",
+        "Glasses": "None",
+        "FacialHair": "Beard",
+        "Outfit": "Overalls",
+        "Cloth": "Leaf",
+        "Trim": "Butter"
+      },
+      "Voice": "Bill",
+      "Manner": "Slow and calm, long pauses, compares everything to bees, and asks what the bees would say.",
+      "Confession": "",
+      "Offended": "Ich? Nein. Das hätten euch die Bienen verraten."
+    },
+    {
+      "Name": "Wilma",
+      "Role": "Stricklehrerin",
+      "Look": {
+        "Body": "Small",
+        "Skin": "Honey",
+        "Hair": "Afro",
+        "HairColor": "Brown",
+        "Hat": "None",
+        "Glasses": "Round",
+        "FacialHair": "None",
+        "Outfit": "Jumper",
+        "Cloth": "Pink",
+        "Trim": "Teal"
+      },
+      "Voice": "Jessica",
+      "Manner": "Chatty and warm, starts in the middle of a story, and always comes back to how soft something is.",
+      "Confession": "Ach, na gut! Um 10:30 war ich bei der Koppel! Sie sahen in der ganzen Wolle so warm aus, und sie haben mich angeschaut!",
+      "Offended": "Ich? Ich habe Maschen gezählt! Jetzt muss ich wieder von vorn anfangen."
+    }
+  ],
+  "Things": [
+    {
+      "Name": "Schildchen",
+      "Kind": "Note",
+      "Text": "Ein Schild von der Tür der Teestube: «Teekannen-Notfall. Bin gleich zurück.» Es wurde um 10:30 aufgehängt, und drinnen war niemand mehr."
+    },
+    {
+      "Name": "Kassenzettel",
+      "Kind": "Receipt",
+      "Text": "Ein Kassenzettel aus der Bäckerei, 11:30: ein Brötchen, zwei Briefmarken, bezahlt von Ingrid."
+    },
+    {
+      "Name": "Preisfoto",
+      "Kind": "Camera",
+      "Text": "Das Bild in dieser Kamera ist von 11:00: Rufus in der Scheune, wie er einer Ziege die Hand schüttelt."
+    }
+  ],
+  "Ending": "Wilma hatte den Lamas versprochen, ihnen die Hüpfburg zu zeigen, und sie hält ihre Versprechen. Alle vier sind wohlauf, und eins von ihnen hat einen Kuchen gewonnen."
+}

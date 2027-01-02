@@ -1,0 +1,22 @@
+# Phone to server, at most three times a second while a round is played: what its person does. Each one is
+# complete, so the next makes up for a lost one. The server counts at most three from one person in any second,
+# and never sends them on to other phones.
+type       = "HerdInput"
+version    = 1
+unreliable = true
+
+[namespaces]
+csharp     = "Ikon.App.Stampede.Protocol"
+typescript = ""
+
+[fields]
+# The round the input is for (HerdState.Round). Input for another round is dropped
+Round = "int32"
+# -100 (up the screen) to 100 (down)
+Steer = "int32"
+# Taps since the round began
+Taps  = "int32"
+Hold  = "bool"
+# The last few taps of the beat round, two bytes each: the number of the beat, and how far from it the tap
+# was, as a signed byte in steps of 2 ms
+Beats = "binary"

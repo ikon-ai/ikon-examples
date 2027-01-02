@@ -1,0 +1,159 @@
+{
+  "Id": "nl-cake",
+  "Language": "nl",
+  "Title": "De uitgeholde taart",
+  "Happened": "Om 3:00 heeft iemand in de bijkeuken het hele midden uit de bruidstaart opgegeten.",
+  "Picture": "rooms/cake.jpg",
+  "Plot": {
+    "Culprit": 0,
+    "Scene": 1,
+    "Time": 2,
+    "Places": 4,
+    "Paths": [
+      [
+        2,
+        1,
+        1,
+        2
+      ],
+      [
+        0,
+        2,
+        3,
+        0
+      ],
+      [
+        3,
+        3,
+        2,
+        0
+      ]
+    ],
+    "Lies": [
+      {
+        "Suspect": 0,
+        "Time": 2,
+        "Place": 3
+      },
+      {
+        "Suspect": 1,
+        "Time": 2,
+        "Place": 0
+      }
+    ],
+    "Proofs": [
+      {
+        "Time": 1,
+        "Place": 1,
+        "Who": 0
+      },
+      {
+        "Time": 0,
+        "Place": 0,
+        "Who": 1
+      },
+      {
+        "Time": 2,
+        "Place": 0,
+        "Who": null
+      }
+    ],
+    "Touchy": [
+      2,
+      2,
+      2
+    ]
+  },
+  "Times": [
+    "2:00",
+    "2:30",
+    "3:00",
+    "3:30"
+  ],
+  "Places": [
+    "Kas",
+    "Bijkeuken",
+    "Terras",
+    "Kelder"
+  ],
+  "Suspects": [
+    {
+      "Name": "Dotty",
+      "Role": "groottante",
+      "Look": {
+        "Body": "Small",
+        "Skin": "Porcelain",
+        "Hair": "Bun",
+        "HairColor": "White",
+        "Hat": "Flowers",
+        "Glasses": "Round",
+        "FacialHair": "None",
+        "Outfit": "Dress",
+        "Cloth": "Plum",
+        "Trim": "Butter"
+      },
+      "Voice": "Lily",
+      "Manner": "Sweet and grand, calls everybody dear, and always comes back to how long she has waited for a slice of cake.",
+      "Confession": "Ach, vooruit dan, lieverd! Ik was om 3:00 in de bijkeuken. Ik wilde alleen maar kijken of het midden zo sappig was als ze zeiden!",
+      "Offended": "Ik? Op mijn leeftijd? Dat doet me echt pijn, lieverd."
+    },
+    {
+      "Name": "Marvin",
+      "Role": "getuige",
+      "Look": {
+        "Body": "Tall",
+        "Skin": "Bronze",
+        "Hair": "Curly",
+        "HairColor": "Black",
+        "Hat": "None",
+        "Glasses": "None",
+        "FacialHair": "Moustache",
+        "Outfit": "Suit",
+        "Cloth": "Teal",
+        "Trim": "Butter"
+      },
+      "Voice": "Will",
+      "Manner": "Nervous and terribly polite, apologises to furniture, and always comes back to the speech he has to give.",
+      "Confession": "Goed, goed! Om 3:00 stond ik in de kelder mijn bruiloftstoespraak te oefenen voor de augurken. Het was een prachtig publiek!",
+      "Offended": "Ik? Het spijt me heel erg, maar nee. Sorry. Nee."
+    },
+    {
+      "Name": "Pilar",
+      "Role": "bloemiste",
+      "Look": {
+        "Body": "Round",
+        "Skin": "Honey",
+        "Hair": "Long",
+        "HairColor": "Brown",
+        "Hat": "None",
+        "Glasses": "None",
+        "FacialHair": "None",
+        "Outfit": "Apron",
+        "Cloth": "Poppy",
+        "Trim": "Cream"
+      },
+      "Voice": "Matilda",
+      "Manner": "Blunt and quick, judges everybody by the plant they would be, and always comes back to her peonies.",
+      "Confession": "",
+      "Offended": "Ik? Ik hou niet eens van taart. Ik hou van pioenrozen."
+    }
+  ],
+  "Things": [
+    {
+      "Name": "Kiekje",
+      "Kind": "Photo",
+      "Text": "Een kiekje van Dotty die in de bijkeuken de wacht houdt bij de taart. De klok achter haar wijst 2:30 aan."
+    },
+    {
+      "Name": "Gastenboek",
+      "Kind": "Book",
+      "Text": "Het gastenboek van de kas. De laatste regel is van 2:00: «Marvin. Zei gedag tegen een citroen.»"
+    },
+    {
+      "Name": "Briefje op de deur",
+      "Kind": "Note",
+      "Text": "Een briefje van de deur van de kas: «Vloer net gedaan. Om 3:00 op slot, en niemand binnen!»"
+    }
+  ],
+  "Ending": "Dotty heeft sinds haar negende bij elke bruiloft het eerste stuk taart beloofd gekregen, en ze heeft het nooit gekregen. Nu begon ze in het midden, zodat niemand het zou merken."
+}

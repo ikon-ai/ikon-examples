@@ -1,0 +1,9 @@
+.coffee-machine { touch-action: pan-y; user-select: none; -webkit-user-select: none; overflow: hidden; }
+.coffee-machine canvas { display: block; }
+.coffee-machine .helping-hand { position: absolute; left: 0; top: 0; pointer-events: none; opacity: 0; transition: opacity 0.3s; will-change: transform; }
+.coffee-machine .helping-hand.here { opacity: 1; }
+.coffee-machine .helping-hand svg { display: block; width: 34px; height: 34px; filter: drop-shadow(0 3px 5px rgb(60 20 5 / 0.35)); transform-origin: 4px 4px; transition: transform 0.13s; }
+.coffee-machine .helping-hand.pressing svg { transform: scale(0.76); }
+.coffee-machine .helping-hand span { position: absolute; left: 25px; top: 27px; padding: 3px 10px 4px; border-radius: 4px 14px 14px 14px; background: #c43a20; color: #fff7ee; font-weight: 600; font-size: 15px; white-space: nowrap; }
+.coffee-machine .part-name { position: absolute; left: 0; top: 0; pointer-events: none; padding: 3px 10px 4px; border-radius: 999px; background: #2b1c16; color: #fff7ee; font-size: 14px; white-space: nowrap; opacity: 0; transition: opacity 0.15s; }
+.coffee-machine .part-name.here { opacity: 1; }

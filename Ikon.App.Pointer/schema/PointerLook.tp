@@ -1,0 +1,15 @@
+# Browser -> server: one picture of the screen, with everything covered that has to be. It is held in memory for one answer and then dropped.
+type    = "PointerLook"
+version = 1
+
+[namespaces]
+csharp     = "Ikon.App.Pointer.Protocol"
+typescript = ""
+
+[fields]
+Run = "int32"
+# ask, say, next, lost, or changed when the browser has noticed that the screen is another one
+Why = "string"
+# screen, picture or practice
+Source = "string"
+Picture = "binary"

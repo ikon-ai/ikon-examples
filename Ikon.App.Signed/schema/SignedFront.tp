@@ -1,0 +1,20 @@
+# Server to browsers: the front of the card.
+type    = "SignedFront"
+version = 1
+
+[namespaces]
+csharp     = "Ikon.App.Signed.Protocol"
+typescript = ""
+
+[fields]
+Title     = "string"
+# Whom it is for, for the envelope
+Name      = "string"
+Paper     = "string"
+# The color of the pages
+Inside    = "string"
+Foil      = "string"
+# Which of the title fonts
+Lettering = "int32"
+# The address of the picture, or empty while it is being painted
+Art       = "string"

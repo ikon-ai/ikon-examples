@@ -1,0 +1,13 @@
+# Server -> the browser of the person who is helped: one picture is needed.
+type    = "PointerWant"
+version = 1
+
+[namespaces]
+csharp     = "Ikon.App.Pointer.Protocol"
+typescript = ""
+
+[fields]
+# The number of this request. A picture for an earlier request is ignored
+Run = "int32"
+# The name of a Why in Help/Help.cs in small letters
+Why = "string"

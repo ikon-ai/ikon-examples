@@ -1,0 +1,48 @@
+{
+  "headline": "Dec 2025 brings in {b.times} a typical month",
+  "standfirst": "Revenue rose {a.change} between Jan 2024 and Dec 2025. Shop floor still takes {h.share} of it, the largest share of any channel.",
+  "parts": [
+    {
+      "finding": "b",
+      "heading": "December stands apart",
+      "sentences": [
+        "Dec 2025 brought in {b.odd}.",
+        "A typical month brings {b.typical}, which puts Dec 2025 at {b.times} the usual."
+      ]
+    },
+    {
+      "finding": "a",
+      "heading": "Revenue climbs",
+      "sentences": [
+        "Revenue rose {a.change} between Jan 2024 and Dec 2025.",
+        "It came to {a.first} in Jan 2024 and {a.last} in Dec 2025.",
+        "Feb 2024 was the lowest month, at {a.low}."
+      ]
+    },
+    {
+      "finding": "c",
+      "heading": "The January drop",
+      "sentences": [
+        "Revenue fell {c.jump} from Dec 2024 to Jan 2025, the biggest move from one month to the next.",
+        "That took it from {c.before} in Dec 2024 to {c.after} in Jan 2025, a fall of {c.rate}."
+      ]
+    },
+    {
+      "finding": "h",
+      "heading": "Shop floor still leads",
+      "sentences": [
+        "Shop floor took {h.top}, the largest sum of any channel and {h.share} of the whole.",
+        "Trade took the least, {h.bottom}.",
+        "Shop floor took {h.times} what Trade did."
+      ]
+    },
+    {
+      "finding": "d",
+      "heading": "Online sends the most back",
+      "sentences": [
+        "Online had {d.top} returns, {d.share} of all returns.",
+        "That is {d.times} the returns of Trade, which had {d.bottom}."
+      ]
+    }
+  ]
+}

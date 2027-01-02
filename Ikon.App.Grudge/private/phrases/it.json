@@ -1,0 +1,98 @@
+{
+  "facts": {
+    "dodgesLeft": [
+      "Schivi a sinistra, {name}. {n} volte su {of}."
+    ],
+    "dodgesRight": [
+      "Schivi a destra, {name}. {n} volte su {of}."
+    ],
+    "dodgesBack": [
+      "Salti all'indietro, {name}. {n} volte su {of}."
+    ],
+    "hidesBehindPillar": [
+      "Ancora dietro il rossetto, {name}? {n} attacchi su {of}!"
+    ],
+    "throwsFromFar": [
+      "Tiri da lontano, {name}. {n} tiri su {of}."
+    ],
+    "staysClose": [
+      "Stai proprio sotto il mio naso, {name}. {n} tiri su {of}."
+    ],
+    "helpsSameFriend": [
+      "Corri sempre da {friend}, {name}. {n} volte su {of}."
+    ],
+    "fallsForAttack": [
+      "Lo stesso trucco ti ha colpito {n} volte, {name}. {n} volte!"
+    ]
+  },
+  "factsAboutAll": {
+    "dodgesLeft": [
+      "Schivate tutti a sinistra. {n} volte su {of}!"
+    ],
+    "dodgesRight": [
+      "Schivate tutti a destra. {n} volte su {of}!"
+    ],
+    "dodgesBack": [
+      "Saltate tutti all'indietro. {n} volte su {of}!"
+    ],
+    "hidesBehindPillar": [
+      "Vi nascondete tutti dietro il mio rossetto. {n} volte su {of}!"
+    ],
+    "throwsFromFar": [
+      "Tirate tutti da lontano. {n} tiri su {of}!"
+    ],
+    "staysClose": [
+      "State tutti sotto il mio naso. {n} tiri su {of}!"
+    ],
+    "fallsForAttack": [
+      "Lo stesso trucco vi ha colpito {n} volte!"
+    ]
+  },
+  "threats": {
+    "dodgesLeft": [
+      "L'altra mia mano ti aspetta lì."
+    ],
+    "dodgesRight": [
+      "L'altra mia mano ti aspetta lì."
+    ],
+    "dodgesBack": [
+      "Attento a cosa hai dietro."
+    ],
+    "hidesBehindPillar": [
+      "Ti piace il profumo?"
+    ],
+    "throwsFromFar": [
+      "Guarda cosa ho trovato. Uno specchio!"
+    ],
+    "staysClose": [
+      "Il mio braccio ha bisogno di esercizio."
+    ],
+    "helpsSameFriend": [
+      "Ci sarò anch'io."
+    ],
+    "fallsForAttack": [
+      "Allora, eccolo di nuovo."
+    ]
+  },
+  "began": [
+    "Chi... ha toccato... i miei capelli?",
+    "I miei capelli! Questa me la paghi!"
+  ],
+  "nothing": [
+    "Non ti si capisce. Che fastidio.",
+    "Vi tengo d'occhio. Tutti."
+  ],
+  "won": [
+    "Guardate qui. Nemmeno un capello fuori posto.",
+    "Ho vinto, e sono splendido. Di nuovo!"
+  ],
+  "beaten": [
+    "I miei capelli! Me ne ricorderò. Mi ricordo tutto!"
+  ],
+  "deaf": [
+    "Non ho sentito. Stavo ascoltando i miei capelli."
+  ],
+  "hello": [
+    "Guardare sì, toccare i capelli no."
+  ]
+}

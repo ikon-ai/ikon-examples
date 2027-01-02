@@ -1,0 +1,13 @@
+# Server to browsers: where every signature lies.
+type    = "SignedSpots"
+version = 1
+
+[namespaces]
+csharp     = "Ikon.App.Signed.Protocol"
+typescript = ""
+
+[fields]
+Ids    = "string[]"
+Pages  = "int32[]"
+# Four numbers for each: x, y, width and turn
+Places = "float64[]"

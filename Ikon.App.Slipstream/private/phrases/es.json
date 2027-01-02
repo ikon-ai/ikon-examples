@@ -1,0 +1,24 @@
+{
+  "times": ["segunda vez", "tercera vez", "cuarta vez", "quinta vez", "sexta vez"],
+  "places": ["primer", "segundo", "tercer", "cuarto", "quinto", "sexto", "séptimo", "octavo"],
+  "lines": {
+    "start": ["¡Y arrancan! {laps} vueltas, ¡y {a} sale en cabeza!", "¡Se apagan las luces y allá vamos! ¡{a} manda!", "¡Vamos, vamos! ¡Ocho coches, {laps} vueltas!"],
+    "lead": ["¡{a} se pone en cabeza!", "¡Nuevo líder! ¡Es {a}!", "¡{a} pasa a {b} y va primero!", "¡Ahí está! ¡{a} va delante!"],
+    "pass": ["¡{a} pasa a {b}!", "¡{a} encuentra el hueco y {b} pierde el puesto!", "¡Qué maniobra! ¡{a} supera a {b}!", "¡{b} no puede aguantar! ¡{a} ya está en el {place} puesto!"],
+    "slingshot": ["¡Sale del rebufo! ¡{a} vuela y deja atrás a {b}!", "¡Qué impulso! ¡{a} caza a {b}!", "¡{a} aprovecha el rebufo a la perfección!", "¡Rebufo, afuera y adiós! ¡{a} pasa a {b}!"],
+    "touch": ["¡Contacto! ¡{a} y {b}!", "¡Uy, se tocan! ¡{a} y {b}, puerta con puerta!", "¡{a} y {b} intercambian pintura!"],
+    "feud": ["¡Otra vez los dos! ¡{a} delante de {b}!", "¡{a} y {b} no se dejan en paz!", "¡Ya van {count} cambios entre ellos! ¡{a} delante de {b}!"],
+    "crash": ["¡Oh, no! ¡{a} contra el muro en la curva {turn}!", "¡Trompo de {a}! ¡La curva {turn} muerde!", "¡Golpe fuerte de {a} en la curva {turn}!", "¡{a} pierde el control!"],
+    "crashAgain": ["¡{a} se va en la curva {turn}! ¡{times} hoy!", "¡Otra vez la curva {turn}! ¡{times} hoy para {a}!"],
+    "takeover": ["¡{a} entra en la carrera!", "¡Y aquí llega {a}, directo a la acción!"],
+    "lastLap": ["¡Última vuelta! ¡{a} manda y {b} tiene trabajo!", "¡Queda una vuelta! ¡{a} va delante!"],
+    "lastLapClose": ["¡Última vuelta! ¡{b} va pegado a {a}!", "¡Queda una vuelta y nada separa a {a} y {b}!"],
+    "record": ["¡{a} acaba de hacer la mejor vuelta de este circuito!", "¡Nuevo récord de la pista! ¡{a}!"],
+    "win": ["¡Gana {a}! ¡Qué carrera!", "¡Cruza la meta y {a} se lleva la victoria!", "¡Es {a}! ¡{a} gana la carrera!"],
+    "winAgain": ["¡Gana {a} otra vez! ¡{times} hoy!", "¡{a} lo consigue por {times} hoy!"],
+    "photo": ["¡Foto de llegada! ¡{a} gana por un suspiro a {b}!", "¡Codo con codo en la meta! ¡{a} supera a {b} por nada!"],
+    "finish": ["¡{a} llega a la meta en {place} lugar!", "¡Y {a} cruza la línea en {place} lugar!"],
+    "chase": ["¡{a} está justo detrás de {b}!", "¡{a} tiene a {b} a la vista!", "¡{b}, ojo a los espejos! ¡Ahí viene {a}!", "¿Encontrará {a} un hueco para pasar a {b}?", "¡{a} va a la caza de {b}!"],
+    "alone": ["¡{a} va delante con la pista libre!", "¡{b} necesita algo especial para alcanzar a {a}!", "¡{a} se escapa de {b}!"]
+  }
+}

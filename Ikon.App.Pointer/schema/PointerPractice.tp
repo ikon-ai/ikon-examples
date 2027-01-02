@@ -1,0 +1,15 @@
+# Browser -> server: how the practice program looks after a press.
+type    = "PointerPractice"
+version = 1
+
+[namespaces]
+csharp     = "Ikon.App.Pointer.Protocol"
+typescript = ""
+
+[fields]
+Tool = "string"
+# Degrees from level
+Tilt = "float32"
+IsKept = "bool"
+IsAsking = "bool"
+IsGone = "bool"

@@ -1,0 +1,27 @@
+# Server to page, for each frame it has judged: what the rules make of the body right now.
+# Each one is complete, so the next makes up for a lost one.
+type    = "FormState"
+version = 1
+unreliable = true
+
+[namespaces]
+csharp     = "Ikon.App.GoodForm.Protocol"
+typescript = ""
+
+[fields]
+# The set it is about
+Set    = "int32"
+# The number of the last JointFrame that was judged
+Heard  = "int32"
+# Reps counted so far, or pieces of a hold
+Reps   = "int32"
+# How far into the rep the body is, in tenths of a degree. -1 while the body is not seen or not in position
+Travel = "int32"
+# Bit 0: a rep or a hold is going on. Bit 1: the body has been seen at rest, so reps count. It stays set during a rep
+Flags  = "int32"
+# The faults that are happening in this frame, one bit for each value of Fault (Rules/Movements.cs)
+Faults = "int32"
+# For each angle the movement shows, the left and the right one as 16-bit tenths of a degree. -1 where it is not seen
+Angles = "binary"
+# Milliseconds a hold has lasted
+HeldMs = "int32"

@@ -1,0 +1,18 @@
+# Server to browsers: the song, and when each of its words is heard.
+type    = "SignedSong"
+version = 1
+
+[namespaces]
+csharp     = "Ikon.App.Signed.Protocol"
+typescript = ""
+
+[fields]
+Url     = "string"
+Seconds = "float64"
+Words   = "string[]"
+# Seconds from the beginning, two for each word: start and end
+Times   = "float64[]"
+# For each word the number of its line
+Lines   = "int32[]"
+# For each line the signatures it comes from, with commas between them. Empty for a chorus
+From    = "string[]"

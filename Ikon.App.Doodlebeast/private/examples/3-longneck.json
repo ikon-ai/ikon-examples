@@ -1,0 +1,215 @@
+{
+ "Id": "3-longneck",
+ "Owner": "",
+ "Picture": "examples/3-longneck.png",
+ "Url": "",
+ "Parts": "examples/3-longneck-parts.png",
+ "PartsUrl": "",
+ "Width": 332,
+ "Height": 374,
+ "Facing": 1,
+ "Rig": {
+  "Gait": 1,
+  "Body": {
+   "X": 0,
+   "Y": 0,
+   "Width": 332,
+   "Height": 374,
+   "Left": 0,
+   "Top": 0
+  },
+  "Limbs": [
+   {
+    "Kind": 2,
+    "Piece": {
+     "X": 334,
+     "Y": 0,
+     "Width": 47,
+     "Height": 79,
+     "Left": 167,
+     "Top": 291
+    },
+    "Joint": {
+     "X": 0.5587349397590361,
+     "Y": 0.8144257703081232
+    },
+    "Tip": {
+     "X": 0.6099397590361446,
+     "Y": 0.9852941176470589
+    },
+    "Reach": 0.03342908588124078,
+    "Parent": -1
+   },
+   {
+    "Kind": 2,
+    "Piece": {
+     "X": 334,
+     "Y": 81,
+     "Width": 44,
+     "Height": 80,
+     "Left": 210,
+     "Top": 292
+    },
+    "Joint": {
+     "X": 0.6731927710843374,
+     "Y": 0.8141711229946524
+    },
+    "Tip": {
+     "X": 0.7304216867469879,
+     "Y": 0.9933155080213903
+    },
+    "Reach": 0.031947595535536874,
+    "Parent": -1
+   },
+   {
+    "Kind": 2,
+    "Piece": {
+     "X": 334,
+     "Y": 163,
+     "Width": 37,
+     "Height": 81,
+     "Left": 130,
+     "Top": 280
+    },
+    "Joint": {
+     "X": 0.44909638554216863,
+     "Y": 0.7847593582887701
+    },
+    "Tip": {
+     "X": 0.4894578313253012,
+     "Y": 0.963903743315508
+    },
+    "Reach": 0.0336838037564922,
+    "Parent": -1
+   },
+   {
+    "Kind": 5,
+    "Piece": {
+     "X": 334,
+     "Y": 246,
+     "Width": 98,
+     "Height": 61,
+     "Left": 2,
+     "Top": 151
+    },
+    "Joint": {
+     "X": 0.2581849135673127,
+     "Y": 0.528191118344571
+    },
+    "Tip": {
+     "X": 0.010542168674698794,
+     "Y": 0.43716577540106955
+    },
+    "Reach": 0.03552057855443806,
+    "Parent": -1
+   },
+   {
+    "Kind": 2,
+    "Piece": {
+     "X": 434,
+     "Y": 0,
+     "Width": 47,
+     "Height": 83,
+     "Left": 247,
+     "Top": 283
+    },
+    "Joint": {
+     "X": 0.7829956188389923,
+     "Y": 0.791079241614001
+    },
+    "Tip": {
+     "X": 0.8478915662650602,
+     "Y": 0.9772727272727273
+    },
+    "Reach": 0.03309800143372325,
+    "Parent": -1
+   },
+   {
+    "Kind": 1,
+    "Piece": {
+     "X": 434,
+     "Y": 85,
+     "Width": 120,
+     "Height": 143,
+     "Left": 199,
+     "Top": 2
+    },
+    "Joint": {
+     "X": 0.7469879518072289,
+     "Y": 0.3178475935828877
+    },
+    "Tip": {
+     "X": 0.8569277108433735,
+     "Y": 0.017379679144385027
+    },
+    "Reach": 0.06474261664917544,
+    "Parent": -1
+   }
+  ],
+  "Features": [
+   {
+    "Kind": 6,
+    "Box": {
+     "Left": 0.718,
+     "Top": 0.099,
+     "Right": 0.769,
+     "Bottom": 0.154
+    },
+    "Lid": "#D2872D",
+    "Line": "#2C1400",
+    "Parent": 5
+   },
+   {
+    "Kind": 6,
+    "Box": {
+     "Left": 0.774,
+     "Top": 0.094,
+     "Right": 0.822,
+     "Bottom": 0.15
+    },
+    "Lid": "#B9813F",
+    "Line": "#361800",
+    "Parent": 5
+   },
+   {
+    "Kind": 7,
+    "Box": {
+     "Left": 0.707,
+     "Top": 0.182,
+     "Right": 0.813,
+     "Bottom": 0.218
+    },
+    "Lid": "#B5752B",
+    "Line": "#2B1701",
+    "Parent": 5
+   }
+  ],
+  "IsFallback": false,
+  "Refused": []
+ },
+ "Nature": {
+  "Name": "Nuggie Pip",
+  "Voice": 0,
+  "Traits": [
+   1,
+   5,
+   8
+  ],
+  "Because": [
+   "wide round eyes",
+   "soft round body",
+   "funny long neck"
+  ],
+  "Lines": {
+   "Hello": "Hello there friend!",
+   "Play": "Let us hop around!",
+   "Chase": "You cannot catch me!",
+   "Flee": "Oof, too fast!",
+   "Hide": "You will never find me here.",
+   "Share": "Here is a sweet treat.",
+   "Thanks": "Oh thank you so much!",
+   "Touched": "Teehee, that tickles!"
+  }
+ },
+ "MadeAt": "2026-12-25T19:15:03.41958+00:00"
+}

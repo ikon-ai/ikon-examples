@@ -1,0 +1,128 @@
+{
+  "Id": "1-boots",
+  "Campaign": {
+    "Product": {
+      "Photo": {
+        "Path": "examples/1-boots/photo.jpg",
+        "Url": "/examples/1-boots/photo.jpg",
+        "Width": 1050,
+        "Height": 1400
+      },
+      "Cutout": {
+        "Path": "examples/1-boots/cutout.png",
+        "Url": "/examples/1-boots/cutout.png",
+        "Width": 409,
+        "Height": 862
+      },
+      "Box": {
+        "Left": 0.31047619047619046,
+        "Top": 0.2835714285714286,
+        "Right": 0.7,
+        "Bottom": 0.8992857142857142,
+        "Size": 0.23983537414965983
+      },
+      "Foot": {
+        "From": 0.05867970660146699,
+        "To": 0.9095354523227384
+      },
+      "Light": 0,
+      "Angle": 0,
+      "Truth": 0,
+      "Noun": "rain boots",
+      "Seen": [
+        "Bright yellow color",
+        "Tall calf-high design",
+        "Smooth and shiny surface",
+        "Rounded toes and low heels"
+      ],
+      "Label": ""
+    },
+    "Idea": {
+      "Line": "Yellow boots by the door, ready for the first grey morning that needs them.",
+      "Tone": "warm and playful",
+      "Place": "A flat, wet dark slate pavement in front, shining softly. Far behind, a blurred row of rain-soaked stone houses and bare trees. Early autumn morning, soft grey light from the left, with a cool blue-grey sky and small touches of rust red."
+    },
+    "Look": {
+      "Typeface": 0,
+      "Setting": 1,
+      "Shape": 0,
+      "Palette": {
+        "Paper": "#FFF3C4",
+        "Ink": "#1B2A5C",
+        "Accent": "#1B2A5C",
+        "Pop": "#BFE3F5"
+      }
+    },
+    "Copies": [
+      {
+        "Language": "en",
+        "Words": {
+          "Headline": "Ready for grey mornings",
+          "Subline": "Bright yellow boots, waiting by the door for the first wet day.",
+          "Post": "Yellow by the door",
+          "Story": "Waiting for a grey morning",
+          "Banner": "Calf-high and bright yellow",
+          "Call": "See them closer",
+          "FilmOne": "Grey morning?",
+          "FilmTwo": "Boots are waiting",
+          "Name": "Yellow rain boots",
+          "About": "Bright yellow, calf-high boots with a smooth, shiny surface. Rounded toes and low heels. Leave them by the door and they are ready when the first grey morning turns up.",
+          "PointOne": "Bright yellow color",
+          "PointTwo": "Tall, calf-high design",
+          "PointThree": "Rounded toes and low heels"
+        }
+      }
+    ],
+    "Scenes": {
+      "Hero": "733926c505423c5f8c3f6b16",
+      "Post": "c8625db4159ac66ce12e3a29",
+      "Story": "ac6c8ca065479397fbe95098"
+    },
+    "Told": [],
+    "Price": "€48"
+  },
+  "Scenes": [
+    {
+      "Id": "733926c505423c5f8c3f6b16",
+      "Piece": 0,
+      "FarEdge": 0.556,
+      "NearEdge": 1,
+      "Small": {
+        "Path": "examples/1-boots/733926c505423c5f8c3f6b16.jpg",
+        "Url": "/examples/1-boots/733926c505423c5f8c3f6b16.jpg",
+        "Width": 1216,
+        "Height": 768
+      },
+      "Large": null,
+      "IsLost": false
+    },
+    {
+      "Id": "c8625db4159ac66ce12e3a29",
+      "Piece": 1,
+      "FarEdge": 0.465,
+      "NearEdge": 1,
+      "Small": {
+        "Path": "examples/1-boots/c8625db4159ac66ce12e3a29.jpg",
+        "Url": "/examples/1-boots/c8625db4159ac66ce12e3a29.jpg",
+        "Width": 896,
+        "Height": 896
+      },
+      "Large": null,
+      "IsLost": false
+    },
+    {
+      "Id": "ac6c8ca065479397fbe95098",
+      "Piece": 2,
+      "FarEdge": 0.605,
+      "NearEdge": 1,
+      "Small": {
+        "Path": "examples/1-boots/ac6c8ca065479397fbe95098.jpg",
+        "Url": "/examples/1-boots/ac6c8ca065479397fbe95098.jpg",
+        "Width": 720,
+        "Height": 1280
+      },
+      "Large": null,
+      "IsLost": false
+    }
+  ]
+}

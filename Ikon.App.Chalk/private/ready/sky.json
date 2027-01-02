@@ -1,0 +1,15 @@
+{
+  "Id": "sky", "Folder": "ready/sky", "Title": "Why is the sky blue?", "Language": "en", "Level": "9 to 12",
+  "Simplified": "Violet light is scattered even more than blue, but the Sun sends less of it and our eyes hardly see it.",
+  "Later": "Remember why the sky is blue, and the sunset red? Show me again.",
+  "Steps": [
+    { "Board": "light sun=60 later=beam,blue,eye\ntitle \"Why is the sky blue?\"",
+      "Say": "Light from [sun] the Sun looks white, but it's all the colours of the rainbow, mixed. On its way to you [beam] it goes through [air] the air, and the air is made of tiny molecules." },
+    { "Board": "", "Say": "Red light goes almost straight past them. But [blue] blue light bounces off, in every direction. So when [eye] you look up, away from the Sun, blue light reaches you from everywhere. That is the blue sky." },
+    { "Board": "", "Say": "Now watch what happens when the Sun [sun=20] goes down. Its light has to go through {air} times as much air as from straight above. More and more of the blue is bounced away before it gets to you.",
+      "Ask": "Drag the Sun down and make a red sunset.", "Goal": "blue_left < 5",
+      "Hint": "Put the Sun right on the horizon. That's where its light goes through the most air.",
+      "Praise": "There's your sunset. Hardly any blue is left in the light that comes straight from the Sun, but the red still gets through." },
+    { "Board": "", "Say": "And [sun=90] with the Sun straight above, {blue_left} percent of the blue comes straight through, and the rest lights up the sky. So the blue sky and the red sunset are the same story. The blue that is missing from somebody's sunset is somebody else's blue sky." }
+  ]
+}

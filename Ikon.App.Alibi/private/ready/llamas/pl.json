@@ -1,0 +1,187 @@
+{
+  "Id": "pl-llamas",
+  "Language": "pl",
+  "Title": "Cztery lamy, żadnej bramy",
+  "Happened": "O 10:30 ktoś otworzył zagrodę i wypuścił cztery nagrodzone lamy na wiejski festyn.",
+  "Picture": "rooms/llamas.jpg",
+  "Plot": {
+    "Culprit": 3,
+    "Scene": 2,
+    "Time": 1,
+    "Places": 5,
+    "Paths": [
+      [
+        2,
+        3,
+        3,
+        4
+      ],
+      [
+        2,
+        1,
+        1,
+        0
+      ],
+      [
+        2,
+        1,
+        3,
+        0
+      ],
+      [
+        0,
+        2,
+        3,
+        2
+      ]
+    ],
+    "Lies": [
+      {
+        "Suspect": 3,
+        "Time": 1,
+        "Place": 3
+      },
+      {
+        "Suspect": 0,
+        "Time": 1,
+        "Place": 4
+      }
+    ],
+    "Proofs": [
+      {
+        "Time": 1,
+        "Place": 4,
+        "Who": null
+      },
+      {
+        "Time": 3,
+        "Place": 0,
+        "Who": 1
+      },
+      {
+        "Time": 2,
+        "Place": 3,
+        "Who": 0
+      }
+    ],
+    "Touchy": [
+      1,
+      2,
+      3,
+      1
+    ]
+  },
+  "Times": [
+    "10:00",
+    "10:30",
+    "11:00",
+    "11:30"
+  ],
+  "Places": [
+    "Piekarnia",
+    "Sad",
+    "Zagroda",
+    "Stodoła",
+    "Herbaciarnia"
+  ],
+  "Suspects": [
+    {
+      "Name": "Rufus",
+      "Role": "burmistrz",
+      "Look": {
+        "Body": "Round",
+        "Skin": "Peach",
+        "Hair": "None",
+        "HairColor": "Ginger",
+        "Hat": "Top",
+        "Glasses": "Monocle",
+        "FacialHair": "Moustache",
+        "Outfit": "Suit",
+        "Cloth": "Poppy",
+        "Trim": "Butter"
+      },
+      "Voice": "Daniel",
+      "Manner": "Pompous and booming, speaks as if to a crowd, and always comes back to the ribbon he is going to cut.",
+      "Confession": "No dobra! O 10:30 byłem w stodole i przymierzałem szarfę dla zwycięzcy. Jest zrobiona na kozę, a na mnie leży lepiej!",
+      "Offended": "Ja? Burmistrz otwiera festyny, przyjacielu, a nie bramy!"
+    },
+    {
+      "Name": "Ingrid",
+      "Role": "listonoszka",
+      "Look": {
+        "Body": "Tall",
+        "Skin": "Porcelain",
+        "Hair": "Bob",
+        "HairColor": "Blond",
+        "Hat": "Cap",
+        "Glasses": "Square",
+        "FacialHair": "None",
+        "Outfit": "Uniform",
+        "Cloth": "Sky",
+        "Trim": "Butter"
+      },
+      "Voice": "Alice",
+      "Manner": "Exact and brisk, counts everything, and always comes back to letters with too few stamps.",
+      "Confession": "",
+      "Offended": "Ja? Nigdy nie otworzyłam niczego, co nie było zaadresowane do mnie."
+    },
+    {
+      "Name": "Tobias",
+      "Role": "pszczelarz",
+      "Look": {
+        "Body": "Sturdy",
+        "Skin": "Umber",
+        "Hair": "Short",
+        "HairColor": "Grey",
+        "Hat": "Straw",
+        "Glasses": "None",
+        "FacialHair": "Beard",
+        "Outfit": "Overalls",
+        "Cloth": "Leaf",
+        "Trim": "Butter"
+      },
+      "Voice": "Bill",
+      "Manner": "Slow and calm, long pauses, compares everything to bees, and asks what the bees would say.",
+      "Confession": "",
+      "Offended": "Ja? Nie. Pszczoły by wam o tym powiedziały."
+    },
+    {
+      "Name": "Wilma",
+      "Role": "nauczycielka dziergania",
+      "Look": {
+        "Body": "Small",
+        "Skin": "Honey",
+        "Hair": "Afro",
+        "HairColor": "Brown",
+        "Hat": "None",
+        "Glasses": "Round",
+        "FacialHair": "None",
+        "Outfit": "Jumper",
+        "Cloth": "Pink",
+        "Trim": "Teal"
+      },
+      "Voice": "Jessica",
+      "Manner": "Chatty and warm, starts in the middle of a story, and always comes back to how soft something is.",
+      "Confession": "Oj, no dobrze! O 10:30 byłam w zagrodzie! Wyglądały tak ciepło w tej całej wełnie, a do tego tak na mnie patrzyły!",
+      "Offended": "Ja? Liczyłam oczka! A teraz muszę zaczynać od nowa."
+    }
+  ],
+  "Things": [
+    {
+      "Name": "Tabliczka",
+      "Kind": "Note",
+      "Text": "Tabliczka z drzwi herbaciarni: «Awaria czajniczka. Zaraz wracam.» Powieszono ją o 10:30, kiedy w środku nie było już nikogo."
+    },
+    {
+      "Name": "Paragon",
+      "Kind": "Receipt",
+      "Text": "Paragon z piekarni, 11:30: jedna bułka, dwa znaczki, zapłaciła Ingrid."
+    },
+    {
+      "Name": "Zdjęcie z nagrodą",
+      "Kind": "Camera",
+      "Text": "Zdjęcie w tym aparacie jest z 11:00: Rufus w stodole ściska kozie kopyto."
+    }
+  ],
+  "Ending": "Wilma obiecała lamom, że pokaże im dmuchany zamek, a ona zawsze dotrzymuje obietnic. Wszystkie cztery są całe i zdrowe, a jedna z nich wygrała ciasto."
+}

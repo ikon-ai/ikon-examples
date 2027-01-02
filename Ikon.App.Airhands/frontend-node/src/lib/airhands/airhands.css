@@ -1,0 +1,339 @@
+.airhands {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  color: #fff4e0;
+  font-family: Outfit, sans-serif;
+}
+
+.airhands-room {
+  display: block;
+  width: 100%;
+  height: 100%;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  outline: none;
+  cursor: grab;
+}
+
+.airhands-room:active {
+  cursor: grabbing;
+}
+
+.airhands-blank {
+  display: none;
+}
+
+.airhands-room[data-failed] ~ .airhands-blank {
+  position: absolute;
+  inset: 40% 24px auto;
+  display: block;
+  font-size: 20px;
+  text-align: center;
+}
+
+.airhands button {
+  min-height: 44px;
+  padding: 0 20px;
+  border: 0;
+  border-radius: 999px;
+  font: 500 16px/1 Outfit, sans-serif;
+  cursor: pointer;
+  transition: transform 0.15s, background-color 0.15s;
+}
+
+.airhands button:active {
+  transform: scale(0.97);
+}
+
+.airhands button:focus-visible {
+  outline: 3px solid #fff4e0;
+  outline-offset: 3px;
+}
+
+.airhands .airhands-main {
+  min-height: 56px;
+  padding: 0 32px;
+  background: #ff7a1a;
+  color: #1b1030;
+  font: 600 18px/1 Unbounded, sans-serif;
+  box-shadow: 0 0 44px rgba(255, 122, 26, 0.55);
+}
+
+.airhands .airhands-quiet {
+  background: rgba(36, 30, 71, 0.82);
+  color: #fff4e0;
+}
+
+.airhands .airhands-small {
+  min-height: 36px;
+  padding: 0 14px;
+  font-size: 14px;
+}
+
+.airhands-start {
+  position: absolute;
+  inset: auto 16px 136px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  text-align: center;
+  pointer-events: none;
+}
+
+.airhands-start > div {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  pointer-events: auto;
+}
+
+.airhands-start p,
+.airhands-hands small,
+.airhands-tools small {
+  margin: 0;
+  color: #c3bae6;
+  font-size: 14px;
+  text-shadow: 0 1px 10px #15132e;
+}
+
+.airhands-hands,
+.airhands-tools {
+  position: absolute;
+  inset: auto 16px 136px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  text-align: center;
+  pointer-events: none;
+}
+
+.airhands-hands b {
+  font: 500 17px/1.3 Outfit, sans-serif;
+  text-shadow: 0 1px 12px #15132e;
+}
+
+.airhands-hands button,
+.airhands-tools button {
+  pointer-events: auto;
+}
+
+.airhands-tools > div {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px;
+}
+
+.airhands-tools p {
+  margin: 0;
+  max-width: 420px;
+  padding: 8px 14px;
+  border-radius: 16px;
+  background: rgba(36, 30, 71, 0.9);
+  font-size: 15px;
+}
+
+.airhands .airhands-chip {
+  min-height: 40px;
+  padding: 0 18px;
+  background: rgba(36, 30, 71, 0.82);
+  color: #fff4e0;
+}
+
+.airhands .airhands-chip-on {
+  background: #fff4e0;
+  color: #1b1030;
+}
+
+.airhands .airhands-chip-hands {
+  margin-left: 10px;
+  background: transparent;
+  color: #ffb37a;
+  box-shadow: inset 0 0 0 1.5px rgba(255, 122, 26, 0.7);
+}
+
+.airhands-task {
+  position: absolute;
+  inset: 68px 12px auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  text-align: center;
+  pointer-events: none;
+}
+
+.airhands-task span {
+  color: #c3bae6;
+  font-size: 15px;
+}
+
+.airhands-task b {
+  font: 600 clamp(22px, 3.2vw, 34px) / 1.1 Unbounded, sans-serif;
+  text-shadow: 0 2px 18px #15132e, 0 0 34px rgba(255, 122, 26, 0.6);
+}
+
+.airhands-task i {
+  margin-top: 6px;
+  font: 500 clamp(22px, 3.4vw, 30px) / 1 Unbounded, sans-serif;
+  font-style: normal;
+  font-variant-numeric: tabular-nums;
+  color: #ffd166;
+}
+
+.airhands-task .airhands-late {
+  color: #ff7a1a;
+  animation: airhands-beat 1s ease-in-out infinite;
+}
+
+@keyframes airhands-beat {
+  50% {
+    transform: scale(1.18);
+  }
+}
+
+.airhands-labels {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.airhands-label {
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  width: max-content;
+  max-width: min(300px, 44vw);
+  text-align: center;
+}
+
+.airhands-label b {
+  font: 500 clamp(17px, 2.2vw, 24px) / 1.2 Unbounded, sans-serif;
+  text-shadow: 0 2px 14px #15132e;
+  text-wrap: balance;
+}
+
+.airhands-label-small b {
+  font-size: 13px;
+}
+
+.airhands-label span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #c3bae6;
+  font-size: 14px;
+}
+
+.airhands-label span i {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+.airhands-label em {
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: #ffd166;
+  color: #1b1030;
+  font: 600 12px/1.2 Outfit, sans-serif;
+  font-style: normal;
+}
+
+.airhands-wick {
+  position: absolute;
+  left: 14px;
+  top: 70px;
+  display: flex;
+  align-items: flex-end;
+  gap: 10px;
+  max-width: min(340px, calc(100vw - 36px));
+  pointer-events: none;
+  animation: airhands-say 9s ease-out forwards;
+}
+
+.airhands-wick svg {
+  flex: none;
+  width: 46px;
+  height: 58px;
+  overflow: visible;
+  filter: drop-shadow(0 0 16px rgba(255, 122, 26, 0.9));
+  transform-origin: 50% 100%;
+  animation: airhands-flicker 0.9s ease-in-out infinite alternate;
+}
+
+.airhands-flame {
+  fill: #ff7a1a;
+}
+
+.airhands-core {
+  fill: #ffd166;
+}
+
+.airhands-wick circle {
+  fill: #1b1030;
+}
+
+.airhands-wick p {
+  margin: 0 0 8px;
+  padding: 10px 14px;
+  border-radius: 18px 18px 18px 4px;
+  background: #fff4e0;
+  color: #1b1030;
+  font-size: 15px;
+  line-height: 1.3;
+}
+
+@keyframes airhands-flicker {
+  from {
+    transform: scale(1, 1) rotate(-2deg);
+  }
+  to {
+    transform: scale(0.94, 1.07) rotate(2deg);
+  }
+}
+
+@keyframes airhands-say {
+  0% {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  4%,
+  88% {
+    opacity: 1;
+    transform: none;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+@media (min-width: 768px) {
+  .airhands-start,
+  .airhands-hands,
+  .airhands-tools {
+    bottom: 164px;
+  }
+
+  .airhands-wick {
+    top: auto;
+    left: 28px;
+    bottom: 44px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .airhands-wick svg,
+  .airhands-task .airhands-late {
+    animation: none;
+  }
+}

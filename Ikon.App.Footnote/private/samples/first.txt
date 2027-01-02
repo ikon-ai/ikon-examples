@@ -1,0 +1,15 @@
+S: The Supplier pays a penalty of 0.5% of the value of the late goods for each working day of delay, up to a maximum of 10%.
+P: 1
+Q: the Supplier pays a penalty of 0.5% of the value of the late goods for each working day of delay, up to a maximum of 10% of that value
+S: If a delivery is more than 20 working days late, the Buyer may cancel the order without cost and buy the goods elsewhere.
+P: 1
+Q: If a delivery is more than 20 working days late, the Buyer may cancel the order concerned without cost and buy the goods elsewhere
+S: The Supplier then bears the difference in price.
+P: 1
+Q: The Supplier then bears the difference in price
+S: No penalty is due when the delay is caused by force majeure or by the Buyer changing the order after it was confirmed.
+P: 1
+Q: No penalty is due when the delay is caused by force majeure under clause 12, or by the Buyer changing the order after it was confirmed
+S: The Buyer may end the agreement on three months' notice if the Supplier delivers late three times within any period of six months.
+P: 2
+Q: The Buyer may also end this agreement on three months' notice if the Supplier delivers late three times within any period of six months

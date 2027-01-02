@@ -1,0 +1,159 @@
+{
+  "Id": "fr-cake",
+  "Language": "fr",
+  "Title": "Le gâteau creux",
+  "Happened": "À 3:00, dans le cellier, quelqu'un a mangé tout le milieu du gâteau de mariage.",
+  "Picture": "rooms/cake.jpg",
+  "Plot": {
+    "Culprit": 0,
+    "Scene": 1,
+    "Time": 2,
+    "Places": 4,
+    "Paths": [
+      [
+        2,
+        1,
+        1,
+        2
+      ],
+      [
+        0,
+        2,
+        3,
+        0
+      ],
+      [
+        3,
+        3,
+        2,
+        0
+      ]
+    ],
+    "Lies": [
+      {
+        "Suspect": 0,
+        "Time": 2,
+        "Place": 3
+      },
+      {
+        "Suspect": 1,
+        "Time": 2,
+        "Place": 0
+      }
+    ],
+    "Proofs": [
+      {
+        "Time": 1,
+        "Place": 1,
+        "Who": 0
+      },
+      {
+        "Time": 0,
+        "Place": 0,
+        "Who": 1
+      },
+      {
+        "Time": 2,
+        "Place": 0,
+        "Who": null
+      }
+    ],
+    "Touchy": [
+      2,
+      2,
+      2
+    ]
+  },
+  "Times": [
+    "2:00",
+    "2:30",
+    "3:00",
+    "3:30"
+  ],
+  "Places": [
+    "Serre",
+    "Cellier",
+    "Terrasse",
+    "Cave"
+  ],
+  "Suspects": [
+    {
+      "Name": "Dotty",
+      "Role": "grand-tante",
+      "Look": {
+        "Body": "Small",
+        "Skin": "Porcelain",
+        "Hair": "Bun",
+        "HairColor": "White",
+        "Hat": "Flowers",
+        "Glasses": "Round",
+        "FacialHair": "None",
+        "Outfit": "Dress",
+        "Cloth": "Plum",
+        "Trim": "Butter"
+      },
+      "Voice": "Lily",
+      "Manner": "Sweet and grand, calls everybody dear, and always comes back to how long she has waited for a slice of cake.",
+      "Confession": "Bon, d'accord, mon chou ! J'étais dans le cellier à 3:00. Je voulais juste voir si le milieu était aussi moelleux qu'on le disait !",
+      "Offended": "Moi ? À mon âge ? Ça me fait beaucoup de peine, mon chou."
+    },
+    {
+      "Name": "Marvin",
+      "Role": "témoin du marié",
+      "Look": {
+        "Body": "Tall",
+        "Skin": "Bronze",
+        "Hair": "Curly",
+        "HairColor": "Black",
+        "Hat": "None",
+        "Glasses": "None",
+        "FacialHair": "Moustache",
+        "Outfit": "Suit",
+        "Cloth": "Teal",
+        "Trim": "Butter"
+      },
+      "Voice": "Will",
+      "Manner": "Nervous and terribly polite, apologises to furniture, and always comes back to the speech he has to give.",
+      "Confession": "Bon, bon, d'accord ! À 3:00, j'étais dans la cave, en train de répéter mon discours de mariage devant les cornichons. Ils étaient un public formidable !",
+      "Offended": "Moi ? Je suis désolé, mais non. Désolé. Non."
+    },
+    {
+      "Name": "Pilar",
+      "Role": "fleuriste",
+      "Look": {
+        "Body": "Round",
+        "Skin": "Honey",
+        "Hair": "Long",
+        "HairColor": "Brown",
+        "Hat": "None",
+        "Glasses": "None",
+        "FacialHair": "None",
+        "Outfit": "Apron",
+        "Cloth": "Poppy",
+        "Trim": "Cream"
+      },
+      "Voice": "Matilda",
+      "Manner": "Blunt and quick, judges everybody by the plant they would be, and always comes back to her peonies.",
+      "Confession": "",
+      "Offended": "Moi ? Je n'aime même pas le gâteau. Moi, j'aime les pivoines."
+    }
+  ],
+  "Things": [
+    {
+      "Name": "Photo",
+      "Kind": "Photo",
+      "Text": "Une photo de Dotty qui monte la garde près du gâteau, dans le cellier. L'horloge derrière elle indique 2:30."
+    },
+    {
+      "Name": "Livre d'or",
+      "Kind": "Book",
+      "Text": "Le livre d'or de la serre. La dernière ligne date de 2:00 : « Marvin. A dit bonjour à un citron. »"
+    },
+    {
+      "Name": "Mot sur la porte",
+      "Kind": "Note",
+      "Text": "Un mot accroché à la porte de la serre : « Sol tout juste lavé. Fermé à clé à 3:00, et personne à l'intérieur ! »"
+    }
+  ],
+  "Ending": "On promet à Dotty la première part à chaque mariage depuis qu'elle a neuf ans, et elle ne l'a jamais eue. Cette fois, elle a commencé par le milieu, pour que personne ne s'en aperçoive."
+}

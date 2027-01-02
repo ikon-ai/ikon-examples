@@ -1,0 +1,16 @@
+# Client → server: the full held-button state of this client's pad.
+# Sent on every change plus a periodic heartbeat. Deliberately RELIABLE: pad
+# packets are ~10 bytes at ~10 Hz, and a lost press is a lost jump — the
+# unreliable channel black-holes sends while its datachannel is still
+# establishing. Seq + the server's edge latch stay as armor against any
+# reordering across reconnects.
+type    = "DemakePad"
+version = 1
+
+[namespaces]
+csharp     = "Ikon.App.Demake.Protocol"
+typescript = ""
+
+[fields]
+Buttons = "uint32"
+Seq     = "uint32"

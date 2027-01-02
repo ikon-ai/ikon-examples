@@ -1,0 +1,21 @@
+# Server -> one page, twice a second: what the instruments show that only the server knows.
+type    = "Cockpit"
+version = 1
+
+[namespaces]
+csharp     = "Ikon.App.Contrail.Protocol"
+typescript = ""
+
+[fields]
+# 0 to 1
+Fuel = "float32"
+# The hour of this pilot's day, 0 to 24
+Hour = "float32"
+# Where the pilot is on their way to. The name is empty when they are not
+Target  = "string"
+TargetX = "float32"
+TargetY = "float32"
+TargetZ = "float32"
+# The airfield the pilot may land at, and the way they should land there, in degrees
+Runway    = "string"
+RunwayYaw = "float32"

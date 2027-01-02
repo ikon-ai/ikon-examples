@@ -1,0 +1,15 @@
+# Rider to server: what the rider did, a few inputs at a time. Sent reliably and in order, because
+# the server rides with every one of them to decide the race.
+type    = "SlopeInput"
+version = 1
+
+[namespaces]
+csharp     = "Ikon.App.Powder.Protocol"
+typescript = ""
+
+[fields]
+Ride   = "int32"
+# How many inputs of this ride were sent before these
+At     = "int32"
+# Five bytes each (Hands in Rules/Snow.cs): lean, crouch, flags, left arm, right arm. Each lasts one step
+Inputs = "binary"

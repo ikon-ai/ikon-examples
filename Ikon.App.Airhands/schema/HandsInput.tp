@@ -1,0 +1,16 @@
+# Person to server: what their hands did to the glass since the last message, and where the hands are.
+# Sent reliably and in order, because the server shapes its own lump with every one of them.
+type    = "HandsInput"
+version = 1
+
+[namespaces]
+csharp     = "Ikon.App.Airhands.Protocol"
+typescript = ""
+
+[fields]
+# The page's number for this message, counting up from 1. The server answers with the last number it has dealt with
+No    = "int32"
+# Tools as 16-bit numbers, little-endian, as packTools in rules/lump.js writes them
+Tools = "binary"
+# For each of the two hands one byte (0 gone, 1 open, 2 holding) and 21 points of three 16-bit numbers. Empty when nothing changed
+Pose  = "binary"

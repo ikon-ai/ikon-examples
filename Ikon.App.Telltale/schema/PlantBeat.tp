@@ -1,0 +1,15 @@
+# Server -> every page of a plant, four times a second: one reading of every sensor.
+type    = "PlantBeat"
+version = 1
+
+[namespaces]
+csharp     = "Ikon.App.Telltale.Protocol"
+typescript = ""
+
+[fields]
+# Which shift of the plant this is. A page that sees another shift than the one it draws asks for the past again
+Shift = "int32"
+# Counts the quarters of a second since the shift's simulation began
+Tick = "int32"
+# One float32 for each sensor of each line, little-endian, in the order of Plants.Index. NaN where a recording has no such sensor
+Readings = "binary"

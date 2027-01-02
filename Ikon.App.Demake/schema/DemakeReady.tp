@@ -1,0 +1,12 @@
+# Client → server (reliable): the console node has mounted and subscribed —
+# send me the current DemakeCart. Exists because the join-time push can race
+# the node's subscription; an explicit request cannot.
+type    = "DemakeReady"
+version = 1
+
+[namespaces]
+csharp     = "Ikon.App.Demake.Protocol"
+typescript = ""
+
+[fields]
+Protocol = "uint32"

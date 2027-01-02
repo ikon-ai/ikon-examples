@@ -1,0 +1,29 @@
+# Server -> every page, once a second: the weather and what moves in the world.
+type    = "SkyWorld"
+version = 1
+
+[namespaces]
+csharp     = "Ikon.App.Contrail.Protocol"
+typescript = ""
+
+[fields]
+# Where the wind comes from, in degrees, and how fast it is, in metres a second
+WindFrom  = "float32"
+WindSpeed = "float32"
+# 0 is a clear sky and 1 is full of clouds
+Clouds = "float32"
+# How far the clouds have drifted, in metres
+DriftX = "float32"
+DriftZ = "float32"
+# The middle of the one shower, and how hard it rains there, 0 to 1
+ShowerX = "float32"
+ShowerZ = "float32"
+Rain    = "float32"
+BalloonX = "float32"
+BalloonY = "float32"
+BalloonZ = "float32"
+WhalesX  = "float32"
+WhalesZ  = "float32"
+# Which way the whales swim, in degrees, and seconds since they came up last
+WhalesYaw = "float32"
+WhalesUp  = "float32"

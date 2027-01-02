@@ -1,0 +1,24 @@
+{
+  "times": ["zum zweiten Mal", "zum dritten Mal", "zum vierten Mal", "zum fünften Mal", "zum sechsten Mal"],
+  "places": ["Erster", "Zweiter", "Dritter", "Vierter", "Fünfter", "Sechster", "Siebter", "Achter"],
+  "lines": {
+    "start": ["Und los! {laps} Runden, und {a} startet ganz vorn!", "Die Lichter sind aus, das Rennen läuft! {a} führt!", "Los geht's! Acht Autos, {laps} Runden!"],
+    "lead": ["{a} übernimmt die Führung!", "Führungswechsel! {a} ist vorn!", "{a} zieht an {b} vorbei auf Platz eins!", "Da ist es! {a} führt!"],
+    "pass": ["{a} ist an {b} vorbei!", "{a} findet die Lücke, und {b} verliert den Platz!", "Schönes Manöver! {a} geht an {b} vorbei!", "{b} kann es nicht halten! {a} zieht durch!"],
+    "slingshot": ["Raus aus dem Windschatten! {a} fliegt an {b} vorbei!", "Was für ein Schwung! {a} schnappt sich {b}!", "{a} nutzt den Windschatten perfekt!", "Ansaugen, ausscheren, vorbei! {a} gegen {b}!"],
+    "touch": ["Kontakt! {a} und {b}!", "Oh, sie berühren sich! {a} und {b}, Tür an Tür!", "{a} und {b} tauschen Lack!"],
+    "feud": ["Schon wieder die beiden! {a} vor {b}!", "{a} und {b} lassen einander nicht in Ruhe!", "{count} Mal haben sie schon getauscht! {a} vor {b}!"],
+    "crash": ["Oh nein! {a} ist in Kurve {turn} in der Mauer!", "{a} dreht sich! Kurve {turn} beißt zu!", "Harter Einschlag für {a} in Kurve {turn}!", "{a} verliert das Auto!"],
+    "crashAgain": ["{a} verliert es in Kurve {turn}, heute {times}!", "Wieder Kurve {turn}! {a}, heute {times}!"],
+    "takeover": ["{a} ist jetzt im Rennen!", "Und da kommt {a}, mitten ins Geschehen!"],
+    "lastLap": ["Letzte Runde! {a} führt, und {b} muss was tun!", "Noch eine Runde! {a} ist vorn!"],
+    "lastLapClose": ["Letzte Runde! {b} klebt {a} am Heck!", "Noch eine Runde, und nichts trennt {a} und {b}!"],
+    "record": ["{a} ist gerade die beste Runde dieser Strecke gefahren!", "Neuer Streckenrekord! {a}!"],
+    "win": ["{a} gewinnt! Was für eine Fahrt!", "Über die Linie, und {a} holt den Sieg!", "Es ist {a}! {a} gewinnt das Rennen!"],
+    "winAgain": ["{a} gewinnt wieder, heute {times}!", "{a} holt den Sieg, heute {times}!"],
+    "photo": ["Fotofinish! {a} liegt um eine Nase vor {b}!", "Seite an Seite über die Linie! {a} schlägt {b} ganz knapp!"],
+    "finish": ["{a} kommt ins Ziel, Platz {count}!", "Und {a} ist über der Linie, Platz {count}!"],
+    "chase": ["{a} ist direkt hinter {b}!", "{a} hat {b} im Visier!", "{b} muss in den Spiegel schauen! Da ist {a}!", "Findet {a} einen Weg an {b} vorbei?", "{a} jagt {b}!"],
+    "alone": ["{a} ist vorn ganz allein!", "{b} braucht jetzt etwas Besonderes, um {a} zu holen!", "{a} fährt {b} davon!"]
+  }
+}

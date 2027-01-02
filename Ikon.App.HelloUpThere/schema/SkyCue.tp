@@ -1,0 +1,22 @@
+# Server to client: something to see or hear at once, such as words over somebody's head
+type    = "SkyCue"
+version = 1
+
+[namespaces]
+csharp     = "Ikon.App.HelloUpThere.Protocol"
+typescript = ""
+
+[fields]
+# CueKind in Rules/World.cs
+Kind    = "int32"
+Who     = "int32"
+Other   = "int32"
+X       = "float32"
+Y       = "float32"
+Z       = "float32"
+Color   = "int32"
+Words   = "string"
+# How long the words take to say
+Seconds = "float32"
+# The words ask the sky for something
+Asks    = "bool"

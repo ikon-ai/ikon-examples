@@ -1,0 +1,34 @@
+{
+  "airfields": [
+    { "id": "linnet", "name": "Linnet", "x": 500, "z": 1500, "height": 14, "heading": 70, "length": 900, "width": 34, "surface": "asphalt" },
+    { "id": "kite", "name": "Kite", "x": -2550, "z": -2150, "height": 72, "heading": 50, "length": 700, "width": 30, "surface": "grass" },
+    { "id": "tern", "name": "Tern", "x": 5450, "z": -700, "height": 9, "heading": 10, "length": 620, "width": 28, "surface": "gravel" }
+  ],
+  "places": [
+    { "id": "marrow", "name": "Marrow", "kind": "town", "x": -620, "z": 500, "height": 10, "size": 340 },
+    { "id": "fennel", "name": "Fennel", "kind": "town", "x": 3560, "z": -2960, "height": 12, "size": 260 },
+    { "id": "pell", "name": "Pell", "kind": "town", "x": -3050, "z": 3050, "height": 9, "size": 230 },
+    { "id": "lighthouse", "name": "", "kind": "lighthouse", "x": 2750, "z": 3050, "height": 20, "size": 60 },
+    { "id": "mountain", "name": "", "kind": "mountain", "x": -4300, "z": -3700, "height": 1240, "size": 900 },
+    { "id": "windmills", "name": "", "kind": "windmills", "x": 4450, "z": -4150, "height": 46, "size": 220 },
+    { "id": "castle", "name": "", "kind": "castle", "x": 1250, "z": -1750, "height": 88, "size": 90 },
+    { "id": "sisters", "name": "", "kind": "stacks", "x": -1300, "z": 4700, "height": 0, "size": 150 }
+  ],
+  "islands": [
+    { "x": 0, "z": 1000, "rx": 2500, "rz": 1350, "turn": -12, "height": 150 },
+    { "x": 1350, "z": 1900, "rx": 1200, "rz": 800, "turn": 25, "height": 90 },
+    { "x": -4050, "z": -3500, "rx": 2700, "rz": 2300, "turn": 30, "height": 260 },
+    { "x": -2500, "z": -2050, "rx": 1500, "rz": 950, "turn": 40, "height": 120 },
+    { "x": 3700, "z": -3600, "rx": 1700, "rz": 1050, "turn": -20, "height": 130 },
+    { "x": 5450, "z": -700, "rx": 700, "rz": 820, "turn": 10, "height": 34 },
+    { "x": 1250, "z": -1750, "rx": 620, "rz": 480, "turn": 0, "height": 130 },
+    { "x": -3850, "z": 3250, "rx": 1150, "rz": 850, "turn": 15, "height": 95 },
+    { "x": 2750, "z": 3050, "rx": 230, "rz": 170, "turn": 30, "height": 34 },
+    { "x": 3600, "z": 1500, "rx": 420, "rz": 300, "turn": 50, "height": 60 },
+    { "x": 4600, "z": 2700, "rx": 600, "rz": 330, "turn": -35, "height": 80 },
+    { "x": -1700, "z": -5200, "rx": 700, "rz": 420, "turn": 12, "height": 90 },
+    { "x": 700, "z": -4700, "rx": 520, "rz": 360, "turn": -40, "height": 70 },
+    { "x": -5800, "z": 900, "rx": 620, "rz": 420, "turn": 60, "height": 85 },
+    { "x": 900, "z": 5600, "rx": 560, "rz": 340, "turn": 5, "height": 60 }
+  ]
+}

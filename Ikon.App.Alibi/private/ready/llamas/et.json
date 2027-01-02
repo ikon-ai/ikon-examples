@@ -1,0 +1,187 @@
+{
+  "Id": "et-llamas",
+  "Language": "et",
+  "Title": "Neli laamat ja väravata",
+  "Happened": "Kell 10:30 avas keegi karjaaia värava ja lasi neli auhinnalaamat külalaadale lahti.",
+  "Picture": "rooms/llamas.jpg",
+  "Plot": {
+    "Culprit": 3,
+    "Scene": 2,
+    "Time": 1,
+    "Places": 5,
+    "Paths": [
+      [
+        2,
+        3,
+        3,
+        4
+      ],
+      [
+        2,
+        1,
+        1,
+        0
+      ],
+      [
+        2,
+        1,
+        3,
+        0
+      ],
+      [
+        0,
+        2,
+        3,
+        2
+      ]
+    ],
+    "Lies": [
+      {
+        "Suspect": 3,
+        "Time": 1,
+        "Place": 3
+      },
+      {
+        "Suspect": 0,
+        "Time": 1,
+        "Place": 4
+      }
+    ],
+    "Proofs": [
+      {
+        "Time": 1,
+        "Place": 4,
+        "Who": null
+      },
+      {
+        "Time": 3,
+        "Place": 0,
+        "Who": 1
+      },
+      {
+        "Time": 2,
+        "Place": 3,
+        "Who": 0
+      }
+    ],
+    "Touchy": [
+      1,
+      2,
+      3,
+      1
+    ]
+  },
+  "Times": [
+    "10:00",
+    "10:30",
+    "11:00",
+    "11:30"
+  ],
+  "Places": [
+    "Pagaripood",
+    "Õunaaed",
+    "Karjaaed",
+    "Küün",
+    "Teemaja"
+  ],
+  "Suspects": [
+    {
+      "Name": "Rufus",
+      "Role": "linnapea",
+      "Look": {
+        "Body": "Round",
+        "Skin": "Peach",
+        "Hair": "None",
+        "HairColor": "Ginger",
+        "Hat": "Top",
+        "Glasses": "Monocle",
+        "FacialHair": "Moustache",
+        "Outfit": "Suit",
+        "Cloth": "Poppy",
+        "Trim": "Butter"
+      },
+      "Voice": "Daniel",
+      "Manner": "Pompous and booming, speaks as if to a crowd, and always comes back to the ribbon he is going to cut.",
+      "Confession": "Hea küll! Kell 10:30 olin küünis ja proovisin auhinnalinti selga. See on tehtud kitsele, aga mulle sobib hoopis paremini!",
+      "Offended": "Mina? Linnapea avab laatu, sõbrake, mitte väravaid!"
+    },
+    {
+      "Name": "Ingrid",
+      "Role": "postiljon",
+      "Look": {
+        "Body": "Tall",
+        "Skin": "Porcelain",
+        "Hair": "Bob",
+        "HairColor": "Blond",
+        "Hat": "Cap",
+        "Glasses": "Square",
+        "FacialHair": "None",
+        "Outfit": "Uniform",
+        "Cloth": "Sky",
+        "Trim": "Butter"
+      },
+      "Voice": "Alice",
+      "Manner": "Exact and brisk, counts everything, and always comes back to letters with too few stamps.",
+      "Confession": "",
+      "Offended": "Mina? Ma pole kunagi avanud midagi, mis pole mulle adresseeritud."
+    },
+    {
+      "Name": "Tobias",
+      "Role": "mesinik",
+      "Look": {
+        "Body": "Sturdy",
+        "Skin": "Umber",
+        "Hair": "Short",
+        "HairColor": "Grey",
+        "Hat": "Straw",
+        "Glasses": "None",
+        "FacialHair": "Beard",
+        "Outfit": "Overalls",
+        "Cloth": "Leaf",
+        "Trim": "Butter"
+      },
+      "Voice": "Bill",
+      "Manner": "Slow and calm, long pauses, compares everything to bees, and asks what the bees would say.",
+      "Confession": "",
+      "Offended": "Mina? Ei. Mesilased oleksid sulle seda öelnud."
+    },
+    {
+      "Name": "Wilma",
+      "Role": "kudumisõpetaja",
+      "Look": {
+        "Body": "Small",
+        "Skin": "Honey",
+        "Hair": "Afro",
+        "HairColor": "Brown",
+        "Hat": "None",
+        "Glasses": "Round",
+        "FacialHair": "None",
+        "Outfit": "Jumper",
+        "Cloth": "Pink",
+        "Trim": "Teal"
+      },
+      "Voice": "Jessica",
+      "Manner": "Chatty and warm, starts in the middle of a story, and always comes back to how soft something is.",
+      "Confession": "Ah, olgu pealegi! Kell 10:30 olin karjaaias! Neil oli kogu selle villa sees nii soe ja nad vaatasid mind!",
+      "Offended": "Mina? Ma lugesin silmuseid! Nüüd pean otsast peale hakkama."
+    }
+  ],
+  "Things": [
+    {
+      "Name": "Väike silt",
+      "Kind": "Note",
+      "Text": "Silt teemaja ukselt: «Teekannuhäda. Tulen varsti tagasi.» See pandi üles kell 10:30, kui sisse polnud enam kedagi jäänud."
+    },
+    {
+      "Name": "Tšekk",
+      "Kind": "Receipt",
+      "Text": "Pagaripoe tšekk kell 11:30: üks saiake, kaks templit, maksis Ingrid."
+    },
+    {
+      "Name": "Auhinnafoto",
+      "Kind": "Camera",
+      "Text": "Selle kaamera pilt on tehtud kell 11:00: Rufus küünis kitsega kätt surumas."
+    }
+  ],
+  "Ending": "Wilma oli laamadele lubanud hüppelossi näidata ja oma lubadusi ta peab. Kõik neli on terved ja üks neist võitis koogi."
+}

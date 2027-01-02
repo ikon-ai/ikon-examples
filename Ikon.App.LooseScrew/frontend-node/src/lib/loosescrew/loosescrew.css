@@ -1,0 +1,1520 @@
+/* The colours of branding/brand.md */
+.ls-root {
+  --mat: #17403a;
+  --mat-line: #25564e;
+  --mat-dark: #0f2e2a;
+  --card: #efd9a7;
+  --paper: #f6e7c3;
+  --edge: #b89c5e;
+  --ink: #1e1b16;
+  --dim: #5c5140;
+  --chalk: #f6f1e4;
+  --go: #f2541b;
+  --go-dark: #a83409;
+  --stop: #c22b1e;
+  --ok: #2f7d4f;
+  --steel: #8fa3ad;
+  --head: var(--font-heading, 'Big Shoulders Display'), 'Arial Narrow', sans-serif;
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  color: var(--chalk);
+  font-family: var(--font-body, 'Barlow'), system-ui, sans-serif;
+  font-size: 18px;
+  line-height: 1.35;
+  background-color: var(--mat);
+  /* A cutting mat: a fine grid, and a heavier line every fifth */
+  background-image:
+    linear-gradient(var(--mat-line) 2px, transparent 2px), linear-gradient(90deg, var(--mat-line) 2px, transparent 2px), linear-gradient(rgba(37, 86, 78, 0.55) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(37, 86, 78, 0.55) 1px, transparent 1px);
+  background-size:
+    120px 120px,
+    120px 120px,
+    24px 24px,
+    24px 24px;
+  background-position: -1px -1px;
+  overflow: hidden;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  user-select: none;
+}
+
+:where(.ls-root) button,
+:where(.ls-root) input {
+  font: inherit;
+  color: inherit;
+}
+
+.ls-root button {
+  cursor: pointer;
+}
+
+.ls-root button:disabled {
+  cursor: default;
+  opacity: 0.5;
+}
+
+:where(.ls-root) p,
+:where(.ls-root) h1,
+:where(.ls-root) h2,
+:where(.ls-root) h3,
+:where(.ls-root) ul,
+:where(.ls-root) ol {
+  margin: 0;
+  padding: 0;
+}
+
+.ls-icon {
+  width: 26px;
+  height: 26px;
+  flex: none;
+}
+
+/* The bar at the top */
+.ls-top {
+  order: 0;
+  flex: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 14px;
+}
+
+.ls-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--head);
+  font-weight: 800;
+  font-size: 26px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--chalk);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.ls-mark {
+  width: 34px;
+  height: 34px;
+}
+
+.ls-top-buttons {
+  display: flex;
+  gap: 8px;
+}
+
+.ls-round {
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  border: 2px solid var(--mat-line);
+  background: var(--mat-dark);
+  color: var(--chalk);
+}
+
+.ls-round:hover {
+  border-color: var(--chalk);
+}
+
+.ls-round[aria-pressed='true'] {
+  color: var(--go);
+}
+
+.ls-strip {
+  order: 1;
+  flex: none;
+  padding: 8px 16px;
+  background: var(--stop);
+  color: #fff;
+  font-weight: 600;
+  text-align: center;
+}
+
+/* The page under the bar */
+.ls-main {
+  order: 2;
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.ls-scroll {
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+.ls-column {
+  width: 100%;
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 8px 14px 110px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.ls-center {
+  align-items: center;
+  text-align: center;
+  padding-top: 5vh;
+}
+
+.ls-row {
+  display: flex;
+  gap: 10px;
+  align-items: stretch;
+}
+
+.ls-wrap {
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.ls-grow {
+  flex: 1;
+  min-width: 0;
+}
+
+.ls-chalk {
+  color: var(--chalk);
+  max-width: 34em;
+}
+
+.ls-small {
+  font-size: 15px;
+  opacity: 0.8;
+}
+
+.ls-shout {
+  font-family: var(--head);
+  font-weight: 800;
+  font-size: clamp(38px, 5.4vw, 68px);
+  line-height: 0.98;
+  letter-spacing: 0.01em;
+  text-transform: uppercase;
+  color: var(--chalk);
+  text-wrap: balance;
+}
+
+.ls-tag {
+  display: inline-block;
+  margin-right: 10px;
+  padding: 1px 8px 2px;
+  border: 2px solid currentColor;
+  border-radius: 4px;
+  font-family: var(--head);
+  font-weight: 700;
+  font-size: 0.78em;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  vertical-align: 0.08em;
+  white-space: nowrap;
+}
+
+/* Buttons: a slab with a dark edge under it, which goes down when pressed */
+.ls-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 58px;
+  padding: 8px 18px;
+  border: 3px solid var(--ink);
+  border-radius: 10px;
+  background: var(--paper);
+  color: var(--ink) !important;
+  font-family: var(--head) !important;
+  font-weight: 800;
+  font-size: 24px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  text-decoration: none;
+  box-shadow: 0 5px 0 var(--ink);
+  transition:
+    transform 0.06s,
+    box-shadow 0.06s;
+  cursor: pointer;
+}
+
+.ls-button:active:not(:disabled) {
+  transform: translateY(4px);
+  box-shadow: 0 1px 0 var(--ink);
+}
+
+.ls-go {
+  background: var(--go);
+  box-shadow: 0 5px 0 var(--go-dark);
+  border-color: var(--ink);
+}
+
+.ls-go:active:not(:disabled) {
+  box-shadow: 0 1px 0 var(--go-dark);
+}
+
+.ls-stop {
+  background: var(--stop);
+  color: #fff !important;
+}
+
+.ls-huge {
+  min-height: 84px;
+  font-size: 34px;
+  padding: 10px 28px;
+}
+
+.ls-huge .ls-icon {
+  width: 38px;
+  height: 38px;
+}
+
+.ls-field {
+  min-height: 58px;
+  min-width: 0;
+  padding: 8px 14px;
+  border: 3px solid var(--ink);
+  border-radius: 10px;
+  background: var(--chalk);
+  color: var(--ink) !important;
+  font-size: 19px !important;
+  user-select: text;
+}
+
+.ls-field::placeholder {
+  color: var(--dim);
+}
+
+/* The workbench: the first screen */
+.ls-bench {
+  width: 100%;
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 6px 16px 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 26px;
+}
+
+.ls-hero {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+  padding-top: 2vh;
+}
+
+.ls-hero .ls-chalk {
+  font-size: 21px;
+}
+
+.ls-hero .ls-small {
+  font-size: 15px;
+}
+
+.ls-section {
+  font-family: var(--head);
+  font-weight: 700;
+  font-size: 19px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--dim);
+}
+
+.ls-section.ls-chalk {
+  color: var(--chalk);
+  opacity: 0.85;
+}
+
+.ls-samples {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.ls-sample-row {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.ls-sample {
+  display: flex;
+  flex-direction: column;
+  padding: 0;
+  border: 3px solid var(--ink);
+  border-radius: 10px;
+  background: var(--card);
+  color: var(--ink);
+  text-align: left;
+  overflow: hidden;
+  box-shadow: 0 6px 0 rgba(0, 0, 0, 0.35);
+  transition: transform 0.12s;
+}
+
+.ls-sample:nth-child(1) {
+  transform: rotate(-1.2deg);
+}
+
+.ls-sample:nth-child(3) {
+  transform: rotate(1deg);
+}
+
+.ls-sample:hover {
+  transform: translateY(-4px);
+}
+
+.ls-sample-picture {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  border-bottom: 3px solid var(--ink);
+}
+
+.ls-sample-name {
+  padding: 10px 14px 0;
+  font-family: var(--head);
+  font-weight: 800;
+  font-size: 28px;
+  line-height: 1;
+  text-transform: uppercase;
+  color: var(--ink);
+}
+
+.ls-sample-facts {
+  padding: 4px 14px 12px;
+  font-size: 16px;
+  color: var(--dim);
+}
+
+/* Looking, asking, and not being sure */
+.ls-look {
+  width: 100%;
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 6px 16px 110px;
+  display: flex;
+  gap: 28px;
+  align-items: flex-start;
+}
+
+.ls-look-picture {
+  flex: 5 1 0;
+}
+
+.ls-look-words {
+  flex: 6 1 0;
+  min-width: 0;
+}
+
+.ls-look-picture {
+  position: relative;
+  border: 3px solid var(--ink);
+  border-radius: 10px;
+  overflow: hidden;
+  background: var(--paper);
+  box-shadow: 0 6px 0 rgba(0, 0, 0, 0.35);
+  transform: rotate(-0.8deg);
+}
+
+.ls-look-picture .ls-sample-picture {
+  border-bottom: 0;
+}
+
+.ls-photo {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.ls-scanning::after {
+  content: '';
+  position: absolute;
+  inset-inline: 0;
+  top: 0;
+  height: 22%;
+  background: linear-gradient(rgba(242, 84, 27, 0), rgba(242, 84, 27, 0.55));
+  border-bottom: 3px solid var(--go);
+  animation: ls-scan 1.6s ease-in-out infinite alternate;
+}
+
+@keyframes ls-scan {
+  from {
+    transform: translateY(-100%);
+  }
+  to {
+    transform: translateY(455%);
+  }
+}
+
+.ls-look-words {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.ls-seen {
+  font-size: 20px;
+  color: var(--chalk);
+}
+
+.ls-ask {
+  font-family: var(--head);
+  font-weight: 800;
+  font-size: clamp(34px, 5vw, 58px);
+  line-height: 1;
+  text-transform: uppercase;
+  color: var(--chalk);
+  text-wrap: balance;
+}
+
+.ls-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  width: 100%;
+}
+
+.ls-option {
+  flex: 1 1 180px;
+  min-height: 76px;
+  font-size: 28px;
+}
+
+.ls-look-words form {
+  width: 100%;
+}
+
+/* The job card */
+.ls-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 18px 18px 22px;
+  border: 3px solid var(--ink);
+  border-radius: 10px;
+  background: var(--card);
+  color: var(--ink);
+  box-shadow: 0 6px 0 rgba(0, 0, 0, 0.35);
+  user-select: text;
+}
+
+.ls-card-head {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding-bottom: 12px;
+  border-bottom: 3px solid var(--ink);
+  font-size: 18px;
+  color: var(--dim);
+}
+
+.ls-card-head .ls-tag {
+  color: var(--stop);
+  font-size: 18px;
+}
+
+.ls-card-thing {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.ls-hole {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: var(--mat);
+  border: 3px solid var(--ink);
+}
+
+.ls-fault {
+  font-family: var(--head);
+  font-weight: 800;
+  font-size: clamp(30px, 4.4vw, 44px);
+  line-height: 1.02;
+  text-transform: uppercase;
+  color: var(--ink);
+  text-wrap: balance;
+}
+
+.ls-facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.ls-facts b {
+  padding: 2px 12px 3px;
+  border: 2px solid var(--ink);
+  border-radius: 999px;
+  font-family: var(--head);
+  font-weight: 700;
+  font-size: 20px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.ls-facts .ls-warn {
+  background: var(--go);
+}
+
+.ls-facts .ls-ok {
+  background: var(--ok);
+  color: #fff;
+}
+
+.ls-items {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.ls-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  min-height: 56px;
+  padding: 6px 12px;
+  border: 2px solid var(--edge);
+  border-radius: 8px;
+  background: var(--paper);
+  color: var(--ink) !important;
+  font-size: 19px !important;
+  font-weight: 600;
+  text-align: left;
+}
+
+.ls-item-plain {
+  min-height: 44px;
+}
+
+.ls-has {
+  border-color: var(--ok);
+}
+
+.ls-has .ls-item-name {
+  text-decoration: line-through;
+  text-decoration-thickness: 2px;
+  opacity: 0.6;
+}
+
+.ls-box {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border: 3px solid var(--ink);
+  border-radius: 6px;
+  background: var(--chalk);
+  color: var(--ok);
+}
+
+.ls-box .ls-icon {
+  width: 28px;
+  height: 28px;
+  stroke-width: 3.4;
+  animation: ls-pop 0.18s ease-out;
+}
+
+@keyframes ls-pop {
+  from {
+    transform: scale(0.3);
+  }
+  60% {
+    transform: scale(1.25);
+  }
+}
+
+.ls-item-name {
+  flex: 1;
+  min-width: 0;
+}
+
+.ls-part {
+  flex: none;
+  padding: 0 7px 1px;
+  border-radius: 4px;
+  background: var(--ink);
+  color: var(--card);
+  font-family: var(--head);
+  font-weight: 700;
+  font-size: 15px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.ls-steps {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  margin-top: 8px;
+}
+
+.ls-steps li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 0;
+  border-top: 2px dashed var(--edge);
+}
+
+.ls-step-done {
+  opacity: 0.5;
+}
+
+.ls-step-n {
+  flex: none;
+  width: 34px;
+  font-family: var(--head);
+  font-weight: 800;
+  font-size: 34px;
+  line-height: 1;
+  text-align: center;
+}
+
+.ls-step-thumb {
+  flex: none;
+  width: 76px;
+  border: 2px solid var(--ink);
+  border-radius: 6px;
+  overflow: hidden;
+  line-height: 0;
+}
+
+.ls-step-text {
+  flex: 1;
+  min-width: 0;
+  font-size: 19px;
+  font-weight: 500;
+}
+
+.ls-step-text em {
+  display: block;
+  font-style: normal;
+  font-size: 16px;
+  color: var(--stop);
+}
+
+/* The foot of the page: the one thing to press */
+.ls-foot {
+  order: 4;
+  flex: none;
+  display: flex;
+  gap: 10px;
+  padding: 10px 14px calc(14px + env(safe-area-inset-bottom));
+  background: linear-gradient(rgba(15, 46, 42, 0), var(--mat-dark) 30%);
+  width: 100%;
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+.ls-foot-steps {
+  flex-direction: column;
+  max-width: 1180px;
+}
+
+.ls-next {
+  min-height: 104px;
+  font-size: 54px;
+  letter-spacing: 0.06em;
+}
+
+/* One step */
+.ls-step {
+  flex: 1;
+  min-height: 0;
+  width: 100%;
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 0 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.ls-progress {
+  flex: none;
+  display: flex;
+  gap: 5px;
+}
+
+.ls-progress span {
+  flex: 1;
+  height: 8px;
+  border-radius: 4px;
+  background: var(--mat-dark);
+  border: 1px solid var(--mat-line);
+}
+
+.ls-progress .ls-past {
+  background: var(--chalk);
+}
+
+.ls-progress .ls-now {
+  background: var(--go);
+  border-color: var(--go);
+}
+
+.ls-step-body {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  overflow-y: auto;
+  padding-bottom: 60px;
+}
+
+.ls-step-drawing {
+  position: relative;
+  flex: none;
+  align-self: center;
+  width: 100%;
+  max-width: min(100%, 46vh);
+  border: 3px solid var(--ink);
+  border-radius: 10px;
+  overflow: hidden;
+  line-height: 0;
+  box-shadow: 0 6px 0 rgba(0, 0, 0, 0.35);
+  animation: ls-arrive 0.28s cubic-bezier(0.2, 1.3, 0.4, 1);
+}
+
+@keyframes ls-arrive {
+  from {
+    transform: translateX(40px) rotate(2deg);
+    opacity: 0;
+  }
+}
+
+.ls-step-number {
+  position: absolute;
+  right: 0;
+  top: 0;
+  padding: 4px 12px 6px;
+  border-left: 3px solid var(--ink);
+  border-bottom: 3px solid var(--ink);
+  border-bottom-left-radius: 10px;
+  background: var(--ink);
+  color: var(--card);
+  font-family: var(--head);
+  font-weight: 800;
+  font-size: 40px;
+  line-height: 1;
+}
+
+.ls-step-number small {
+  font-size: 20px;
+  opacity: 0.7;
+}
+
+.ls-step-words {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.ls-do {
+  font-family: var(--head);
+  font-weight: 800;
+  font-size: clamp(34px, 8.4vw, 64px);
+  line-height: 1;
+  text-transform: uppercase;
+  color: var(--chalk);
+  text-wrap: balance;
+  animation: ls-arrive 0.28s cubic-bezier(0.2, 1.3, 0.4, 1);
+}
+
+.ls-with {
+  align-self: flex-start;
+  padding: 1px 12px 3px;
+  border-radius: 999px;
+  background: var(--chalk);
+  color: var(--ink);
+  font-family: var(--head);
+  font-weight: 700;
+  font-size: 20px;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.ls-caution {
+  padding: 8px 12px;
+  border-left: 8px solid var(--stop);
+  border-radius: 4px;
+  background: #fff3d6;
+  color: var(--ink);
+  font-size: 19px;
+  font-weight: 600;
+}
+
+.ls-result {
+  font-size: 19px;
+  color: var(--chalk);
+  opacity: 0.92;
+}
+
+.ls-verdict {
+  padding: 10px 14px;
+  border: 3px solid var(--ink);
+  border-radius: 10px;
+  background: var(--paper);
+  color: var(--ink);
+  font-size: 19px;
+  font-weight: 500;
+  animation: ls-arrive 0.25s ease-out;
+}
+
+.ls-verdict b {
+  display: block;
+  font-family: var(--head);
+  font-weight: 800;
+  font-size: 28px;
+  line-height: 1.05;
+  text-transform: uppercase;
+}
+
+.ls-right {
+  background: #cfe8c4;
+}
+
+.ls-right b {
+  color: var(--ok);
+}
+
+.ls-notyet b {
+  color: var(--stop);
+}
+
+.ls-checking {
+  font-family: var(--head);
+  font-weight: 800;
+  font-size: 24px;
+  text-transform: uppercase;
+  animation: ls-breathe 1s ease-in-out infinite alternate;
+}
+
+@keyframes ls-breathe {
+  to {
+    opacity: 0.55;
+  }
+}
+
+/* Done, and a job for somebody else */
+.ls-stamp {
+  padding: 6px 22px 10px;
+  border: 6px double var(--stop);
+  border-radius: 12px;
+  background: var(--paper);
+  color: var(--stop);
+  font-family: var(--head);
+  font-weight: 900;
+  font-size: clamp(40px, 9vw, 72px);
+  line-height: 1;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  transform: rotate(-5deg);
+  animation: ls-stamp 0.32s cubic-bezier(0.3, 1.6, 0.5, 1);
+  box-shadow: 0 6px 0 rgba(0, 0, 0, 0.35);
+  margin-bottom: 22px;
+}
+
+.ls-stamp-ok {
+  border-color: var(--ok);
+  color: var(--ok);
+}
+
+@keyframes ls-stamp {
+  from {
+    transform: rotate(-5deg) scale(2.2);
+    opacity: 0;
+  }
+}
+
+.ls-refusal {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 16px 18px;
+  border: 3px solid var(--ink);
+  border-radius: 10px;
+  background: var(--card);
+  color: var(--ink);
+  font-size: 20px;
+  font-weight: 500;
+  text-align: left;
+}
+
+.ls-refusal .ls-tag {
+  color: var(--stop);
+}
+
+/* Hands-free: a strip above the buttons while the page listens */
+.ls-ear {
+  order: 3;
+  flex: none;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 40px;
+  padding: 4px 14px 8px;
+  background: var(--mat-dark);
+  border-top: 2px solid var(--go);
+  color: var(--chalk);
+  font-family: var(--head);
+  font-weight: 700;
+  font-size: 19px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+.ls-ear .ls-icon {
+  color: var(--go);
+}
+
+.ls-ear i {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 5px;
+  background: var(--steel);
+  transform-origin: left;
+  transition: transform 0.09s linear;
+}
+
+.ls-ear .ls-ear-hearing {
+  background: var(--go);
+}
+
+.ls-ear-heard {
+  color: var(--go);
+}
+
+.ls-round.ls-on {
+  border-color: var(--go);
+  background: var(--go);
+  color: var(--ink);
+}
+
+/* What went wrong or was dropped */
+.ls-problem {
+  position: absolute;
+  top: 66px;
+  left: 50%;
+  z-index: 30;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: min(94vw, 560px);
+  padding: 10px 10px 10px 16px;
+  border: 3px solid var(--ink);
+  border-left: 12px solid var(--stop);
+  border-radius: 10px;
+  background: var(--chalk);
+  color: var(--ink);
+  font-weight: 600;
+  box-shadow: 0 6px 0 rgba(0, 0, 0, 0.35);
+  animation: ls-drop 0.2s ease-out;
+}
+
+.ls-problem span {
+  flex: 1;
+}
+
+.ls-problem .ls-round {
+  width: 40px;
+  height: 40px;
+  background: var(--ink);
+  border-color: var(--ink);
+}
+
+@keyframes ls-drop {
+  from {
+    transform: translate(-50%, -20px);
+    opacity: 0;
+  }
+}
+
+.ls-sheet {
+  position: absolute;
+  inset: 0;
+  z-index: 25;
+  display: grid;
+  place-items: center;
+  padding: 16px;
+  background: rgba(8, 26, 23, 0.78);
+}
+
+.ls-sheet-card {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  width: min(100%, 440px);
+  padding: 20px;
+  border: 3px solid var(--ink);
+  border-radius: 10px;
+  background: var(--card);
+  color: var(--ink);
+}
+
+/* The camera */
+.ls-camera {
+  position: absolute;
+  inset: 0;
+  z-index: 20;
+  display: flex;
+  flex-direction: column;
+  background: #0a1513;
+}
+
+.ls-camera-frame {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  overflow: hidden;
+}
+
+.ls-camera-picture {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.ls-camera-aim {
+  position: absolute;
+  inset: 12% 10%;
+  border: 3px dashed rgba(246, 241, 228, 0.7);
+  border-radius: 16px;
+  pointer-events: none;
+}
+
+.ls-camera-title {
+  position: absolute;
+  left: 14px;
+  right: 70px;
+  top: 14px;
+  font-family: var(--head);
+  font-weight: 800;
+  font-size: 26px;
+  line-height: 1.05;
+  text-transform: uppercase;
+  color: var(--chalk);
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.8);
+}
+
+.ls-camera-close {
+  position: absolute;
+  right: 12px;
+  top: 10px;
+}
+
+.ls-camera-none {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  text-align: center;
+  font-size: 22px;
+  color: var(--chalk);
+}
+
+.ls-camera-count {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  font-family: var(--head);
+  font-weight: 900;
+  font-size: 220px;
+  color: var(--go);
+  text-shadow: 0 6px 0 var(--ink);
+  animation: ls-breathe 0.5s ease-in-out infinite alternate;
+}
+
+.ls-camera-bar {
+  flex: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+  max-width: 620px;
+  margin: 0 auto;
+  padding: 12px 14px calc(14px + env(safe-area-inset-bottom));
+}
+
+.ls-camera-controls {
+  align-items: center;
+  justify-content: space-between;
+}
+
+.ls-shutter {
+  width: 92px;
+  height: 92px;
+  border-radius: 50%;
+  border: 6px solid var(--chalk);
+  background: var(--go);
+  box-shadow: 0 0 0 4px var(--ink) inset;
+}
+
+.ls-shutter:active:not(:disabled) {
+  transform: scale(0.93);
+}
+
+/* The drawings */
+.ls-diagram {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.ls-d-label {
+  font-family: var(--head);
+  font-weight: 800;
+  font-size: 28px;
+  letter-spacing: 0.06em;
+  fill: #1e1b16;
+}
+
+/* No origin is set for the groups of a drawing: each part is drawn around 0,0, and an arrow is placed by turning it around that point.
+   An origin at a group's own centre would turn the arrow on the spot and leave it on the wrong side of the part. */
+
+.ls-diagram:not(.ls-still) .ls-d-spin {
+  animation: ls-spin 2.2s cubic-bezier(0.5, 0, 0.3, 1) infinite;
+}
+
+.ls-diagram:not(.ls-still) .ls-d-spin-back {
+  animation: ls-spin 2.2s cubic-bezier(0.5, 0, 0.3, 1) infinite reverse;
+}
+
+.ls-diagram:not(.ls-still) .ls-d-part {
+  animation: ls-turn 2.2s cubic-bezier(0.5, 0, 0.3, 1) infinite;
+}
+
+.ls-diagram:not(.ls-still) .ls-d-part-back {
+  animation: ls-turn 2.2s cubic-bezier(0.5, 0, 0.3, 1) infinite reverse;
+}
+
+@keyframes ls-spin {
+  0%,
+  15% {
+    transform: rotate(-50deg);
+  }
+  70%,
+  100% {
+    transform: rotate(50deg);
+  }
+}
+
+@keyframes ls-turn {
+  0%,
+  15% {
+    transform: rotate(-30deg);
+  }
+  70%,
+  100% {
+    transform: rotate(30deg);
+  }
+}
+
+.ls-diagram:not(.ls-still) .ls-d-nudge {
+  animation: ls-nudge 1.1s ease-in-out infinite alternate;
+}
+
+@keyframes ls-nudge {
+  to {
+    transform: translate(var(--ls-dx, 0), var(--ls-dy, 0));
+  }
+}
+
+.ls-diagram:not(.ls-still) .ls-d-pulse {
+  animation: ls-pulse 1s ease-in-out infinite alternate;
+}
+
+@keyframes ls-pulse {
+  to {
+    transform: scale(0.9);
+  }
+}
+
+.ls-diagram:not(.ls-still) .ls-d-wipe {
+  animation: ls-wipe 1.2s ease-in-out infinite alternate;
+}
+
+@keyframes ls-wipe {
+  from {
+    transform: translateX(-26px);
+  }
+  to {
+    transform: translateX(26px);
+  }
+}
+
+.ls-diagram:not(.ls-still) .ls-d-hand {
+  transform-box: view-box;
+  transform-origin: 0 0;
+  animation: ls-clock 4s linear infinite;
+}
+
+@keyframes ls-clock {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.ls-sample-picture g {
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+.ls-s-drop {
+  animation: ls-drip 1.5s cubic-bezier(0.6, 0, 1, 0.6) infinite;
+}
+
+@keyframes ls-drip {
+  0%,
+  35% {
+    transform: translateY(0) scale(0.6);
+    opacity: 0;
+  }
+  45% {
+    transform: translateY(0) scale(1);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(52px) scale(1);
+    opacity: 1;
+  }
+}
+
+.ls-s-ring {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: ls-ring 1.5s ease-out infinite;
+}
+
+@keyframes ls-ring {
+  0% {
+    transform: scale(0.2);
+    opacity: 0.9;
+  }
+  60%,
+  100% {
+    transform: scale(1.6);
+    opacity: 0;
+  }
+}
+
+.ls-s-wobble {
+  transform-origin: 30% 100% !important;
+  animation: ls-wobble 1.3s ease-in-out infinite;
+}
+
+@keyframes ls-wobble {
+  0%,
+  100% {
+    transform: rotate(0);
+  }
+  25% {
+    transform: rotate(3.4deg);
+  }
+  50% {
+    transform: rotate(0);
+  }
+  62% {
+    transform: rotate(1.6deg);
+  }
+}
+
+.ls-s-shake {
+  animation: ls-breathe 0.65s ease-in-out infinite alternate;
+}
+
+.ls-s-roll {
+  animation: ls-clock 5s linear infinite;
+}
+
+.ls-s-rub {
+  animation: ls-rub 0.16s linear infinite alternate;
+}
+
+@keyframes ls-rub {
+  to {
+    transform: translate(1.6px, 1px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ls-root *,
+  .ls-root *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+/* A phone */
+@media (max-width: 760px) {
+  .ls-brand {
+    font-size: 22px;
+  }
+
+  .ls-round {
+    width: 42px;
+    height: 42px;
+  }
+
+  .ls-top {
+    padding: 8px 10px;
+  }
+
+  .ls-top-buttons {
+    gap: 6px;
+  }
+
+  .ls-sample-row {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .ls-sample {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    transform: none !important;
+  }
+
+  .ls-sample .ls-sample-picture {
+    border-bottom: 0;
+    border-right: 3px solid var(--ink);
+    grid-row: span 2;
+  }
+
+  .ls-in-job .ls-brand span {
+    display: none;
+  }
+
+  .ls-sample {
+    display: grid;
+    grid-template-columns: 38% 1fr;
+    grid-template-rows: auto auto;
+    align-content: center;
+  }
+
+  .ls-sample .ls-sample-picture {
+    width: 100%;
+    height: 100%;
+  }
+
+  .ls-sample-name {
+    align-self: end;
+    font-size: 26px;
+  }
+
+  .ls-sample-facts {
+    align-self: start;
+  }
+
+  .ls-hero .ls-button {
+    align-self: stretch;
+  }
+
+  .ls-look {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 16px;
+  }
+
+  .ls-look-picture {
+    flex: none;
+    max-width: 320px;
+    align-self: center;
+    width: 78%;
+  }
+
+  .ls-look-words {
+    flex: none;
+  }
+
+  .ls-look-words .ls-button.ls-huge {
+    align-self: stretch;
+  }
+
+  .ls-step-thumb {
+    width: 60px;
+  }
+
+  /* A verdict takes the room, so the drawing gives some up */
+  .ls-has-verdict .ls-step-drawing {
+    max-width: 58%;
+  }
+
+  .ls-next {
+    min-height: 92px;
+  }
+}
+
+/* A wide screen: the drawing beside the words */
+@media (min-width: 900px) {
+  .ls-step-body {
+    flex-direction: row;
+    align-items: center;
+    gap: 36px;
+    padding-bottom: 10px;
+  }
+
+  .ls-step-drawing {
+    flex: 1 1 0;
+    max-width: min(54%, 78vh);
+  }
+
+  .ls-step-words {
+    flex: 1 1 0;
+    min-width: 0;
+    gap: 14px;
+  }
+
+  .ls-do {
+    font-size: clamp(44px, 4.6vw, 72px);
+  }
+
+  .ls-foot-steps {
+    flex-direction: row;
+    align-items: stretch;
+  }
+
+  .ls-foot-steps .ls-row {
+    flex: 1;
+  }
+
+  .ls-foot-steps .ls-row .ls-button {
+    min-height: 104px;
+  }
+
+  .ls-next {
+    flex: 1.2;
+  }
+
+  .ls-hero {
+    padding-top: 4vh;
+  }
+}

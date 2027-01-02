@@ -1,0 +1,47 @@
+{
+  "headline": "Regular customers rate {a.times} as high as trade accounts",
+  "standfirst": "Satisfaction averages {c.mean} across {c.rows} answers. Delivery days and satisfaction pull in opposite directions, with a link of {b.link}.",
+  "parts": [
+    {
+      "finding": "a",
+      "heading": "Regulars are happiest",
+      "sentences": [
+        "Regular customers gave an average of {a.top}, the highest of any segment.",
+        "Trade account came lowest, at {a.bottom}.",
+        "The average across everyone was {a.total}."
+      ]
+    },
+    {
+      "finding": "b",
+      "heading": "Slow delivery, low scores",
+      "sentences": [
+        "Delivery days and satisfaction pull in opposite directions, with a link of {b.link}.",
+        "Across {b.rows} answers, a longer wait tended to come with a lower score."
+      ]
+    },
+    {
+      "finding": "e",
+      "heading": "Trade accounts wait longest",
+      "sentences": [
+        "Trade account orders took {e.top} days on average, the longest of any segment.",
+        "New customer orders took {e.bottom} days.",
+        "The average wait was {e.total} days."
+      ]
+    },
+    {
+      "finding": "c",
+      "heading": "The spread of scores",
+      "sentences": [
+        "{c.best} of customers gave the top score.",
+        "Only {c.worst} gave the lowest."
+      ]
+    },
+    {
+      "finding": "i",
+      "heading": "Would they recommend",
+      "sentences": [
+        "Regular customers scored {i.top} on whether they would recommend, against {i.bottom} for Trade account."
+      ]
+    }
+  ]
+}

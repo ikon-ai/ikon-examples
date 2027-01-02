@@ -1,0 +1,10 @@
+/* The campaign typefaces, all under the SIL Open Font License, cut down to the Latin letters. A new one also needs a name in Look.cs */
+@font-face { font-family: 'campaign-bricolage'; src: url('./fonts/bricolage.woff2') format('woff2'); font-display: swap; }
+@font-face { font-family: 'campaign-fraunces'; src: url('./fonts/fraunces.woff2') format('woff2'); font-display: swap; }
+@font-face { font-family: 'campaign-anton'; src: url('./fonts/anton.woff2') format('woff2'); font-display: swap; }
+@font-face { font-family: 'campaign-unbounded'; src: url('./fonts/unbounded.woff2') format('woff2'); font-display: swap; }
+@font-face { font-family: 'campaign-instrument'; src: url('./fonts/instrument.woff2') format('woff2'); font-display: swap; }
+@font-face { font-family: 'campaign-brush'; src: url('./fonts/brush.woff2') format('woff2'); font-display: swap; }
+@font-face { font-family: 'campaign-baloo'; src: url('./fonts/baloo.woff2') format('woff2'); font-display: swap; }
+@font-face { font-family: 'campaign-space'; src: url('./fonts/space.woff2') format('woff2'); font-display: swap; }
+@font-face { font-family: 'campaign-body'; src: url('./fonts/body.woff2') format('woff2'); font-weight: 300 900; font-display: swap; }

@@ -1,0 +1,17 @@
+# Server to everybody on a boat, 20 times a second. Each one is complete, so the next makes up for a lost one.
+type       = "DiveState"
+version    = 1
+unreliable = true
+
+[namespaces]
+csharp     = "Ikon.App.DeepSix.Protocol"
+typescript = ""
+
+[fields]
+# Counts the dives of a boat, so that a late message of the last one is not drawn
+Dive   = "int32"
+Time   = "float32"
+# Ending in World.cs
+Ending = "int32"
+# float32 little-endian: the fields of FIELDS in state.ts, as Picture.cs writes them
+Values = "binary"

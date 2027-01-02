@@ -1,0 +1,158 @@
+.town {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  font-family: Overpass, sans-serif;
+  color: #10312f;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.town canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.town-name {
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  max-width: 11rem;
+  padding: 0.2rem 0.55rem 0.1rem;
+  overflow: hidden;
+  border: 0;
+  border-radius: 0.35rem;
+  background: #fffdf6;
+  color: #10312f;
+  font-size: 0.75rem;
+  font-weight: 700;
+  line-height: 1.35;
+  white-space: nowrap;
+  cursor: pointer;
+  box-shadow: 0 2px 6px #0c3a3626;
+  opacity: 0.86;
+  transition: opacity 0.3s;
+}
+
+.town-name span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.town-name[hidden],
+.town-says[hidden] {
+  display: none;
+}
+
+.town-name[data-state='thrown'],
+.town-name[data-state='closed'] {
+  opacity: 0.5;
+}
+
+.town-name[data-near],
+.town-name:hover,
+.town-name:focus-visible {
+  z-index: 3;
+  opacity: 1;
+}
+
+.town-name:focus-visible {
+  outline: 3px solid #10312f;
+  outline-offset: 2px;
+}
+
+/* In the end only the choices matter */
+.town[data-over] .town-name:not([data-place], :hover, :focus-visible) {
+  opacity: 0;
+}
+
+.town-name[data-place] {
+  z-index: 4;
+  max-width: 15rem;
+  padding: 0.3rem 0.75rem 0.3rem 0.3rem;
+  border-radius: 1.25rem;
+  font-size: 0.95rem;
+  opacity: 1;
+}
+
+.town-name b {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 1.5rem;
+  height: 1.5rem;
+  padding-top: 0.12rem;
+  border-radius: 50%;
+  color: #fff;
+  font-size: 0.9rem;
+  line-height: 1;
+}
+
+.town-words {
+  position: absolute;
+  inset: 0;
+  z-index: 5;
+  pointer-events: none;
+}
+
+.town-says {
+  --scarf: #10312f;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: max-content;
+  max-width: min(15rem, 56vw);
+  padding: 0.5rem 0.8rem 0.4rem;
+  border-radius: 0.3rem;
+  background: #fff;
+  color: #10312f;
+  font-size: 0.95rem;
+  font-weight: 600;
+  line-height: 1.25;
+  box-shadow: 0 6px 18px #0c3a3640;
+}
+
+/* A slip of paper that goes into the satchel */
+.town-says[data-tone='good'] {
+  border-top: 5px solid var(--scarf);
+}
+
+/* One that is thrown away */
+.town-says[data-tone='bad'] {
+  background: #f3ece0;
+  color: #8a2a1b;
+}
+
+.town-says[data-tone='search'] {
+  border-radius: 1.4rem;
+  background: var(--scarf);
+  color: #fff;
+}
+
+.town-says[data-tone='home'] {
+  border-radius: 1.4rem 1.4rem 1.4rem 0.2rem;
+  background: #10312f;
+  color: #fff;
+  font-size: 1.05rem;
+}
+
+@media (max-width: 767px) {
+  .town-name {
+    max-width: 7.5rem;
+    font-size: 0.66rem;
+  }
+
+  .town-name[data-place] {
+    max-width: 10rem;
+    font-size: 0.8rem;
+  }
+
+  .town-says {
+    font-size: 0.82rem;
+  }
+}

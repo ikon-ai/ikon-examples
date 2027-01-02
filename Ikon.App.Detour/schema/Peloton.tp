@@ -1,0 +1,15 @@
+# Server -> every client, 15 times a second: all riders. Each message is complete, so a lost one does not matter.
+type       = "Peloton"
+version    = 1
+unreliable = true
+
+[namespaces]
+csharp     = "Ikon.App.Detour.Protocol"
+typescript = ""
+
+[fields]
+# The server's clock in milliseconds
+Time = "int32"
+# 22 bytes for each rider, little-endian: i32 rider, i32 time of the pose, u16 x and u16 y in twentieths of a metre,
+# i16 heading in thousandths, i8 lean in hundredths, u8 hop in twentieths, u8 speed in tenths, u8 flags (1 = pedalling), i32 placing
+Riders = "binary"

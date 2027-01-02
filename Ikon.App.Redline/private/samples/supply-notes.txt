@@ -1,0 +1,77 @@
+C: 1
+E: A new term sets a floor of 40,000 units of the Goods in each calendar year.
+K: definitions
+F: Supplier
+W: medium
+
+C: 2
+E: Notice to stop the yearly renewal now has to be given 30 days before the term ends, down from 90 days. Either party can decide later, and gets less warning from the other.
+K: dates
+F: neither
+W: medium
+
+C: 3
+E: The forecast used to bind the Buyer to nothing. Now the Buyer has to order at least the Minimum Volume in each calendar year.
+K: dates
+F: Supplier
+W: high
+
+C: 4
+E: The Supplier gets 45 days to deliver after confirming an Order, up from 30 days.
+K: dates
+F: Supplier
+W: medium
+
+C: 5
+E: Liquidated damages for a late delivery now stop at 5% of the price of the late Goods, down from 10%.
+K: money
+F: Supplier
+W: medium
+
+C: 6
+E: Prices are now fixed only for the first year. After that the Supplier may raise them once a year by up to 4%.
+K: money
+F: Supplier
+W: high
+
+C: 7
+E: The Buyer has to pay each invoice within 14 days, where it had 30 days.
+K: money
+F: Supplier
+W: medium
+
+C: 8
+E: One word is gone: the Supplier may now suspend deliveries while an invoice is disputed in good faith, which it could not do before.
+K: money
+F: Supplier
+W: high
+
+C: 9
+E: The warranty on the Goods runs for 12 months from delivery, down from 24 months.
+K: liability
+F: Supplier
+W: high
+
+C: 10
+E: The Supplier no longer has to repair or replace Goods that do not conform at its own cost. It may choose to repair, replace or credit their price.
+K: liability
+F: Supplier
+W: high
+
+C: 11
+E: The promise that no other customer gets a lower price than the Buyer is gone.
+K: money
+F: Supplier
+W: medium
+
+C: 12
+E: The Supplier's total liability in any calendar year is now limited to EUR 500,000, down from EUR 2,000,000.
+K: liability
+F: Supplier
+W: high
+
+C: 13
+E: Only the Supplier gets a new way out: it may terminate for any reason on 60 days' written notice.
+K: termination
+F: Supplier
+W: high

@@ -1,0 +1,179 @@
+{
+ "Id": "houseplant",
+ "Idea": "A houseplant has survived three weeks without water",
+ "Script": {
+  "Title": "The Last Leaf Standing",
+  "Tagline": "Life finds a way to the window.",
+  "Release": "THIS SUMMER",
+  "Look": "Fine-grained 35mm film with anamorphic lenses, fierce natural sunlight and a palette of bleached linen, terracotta and deep botanical green, set in the late 1990s.",
+  "Cast": "The survivor is a four-year-old pothos with seven heart-shaped green leaves flecked with gold, one long trailing vine and a chipped terracotta pot on a white saucer. Its owner is a 38-year-old woman of slight build with a long freckled face, dark brown eyes and a blunt black bob, wearing a pale blue linen shirt, cream trousers and brown leather sandals.",
+  "Music": "A solitary felt piano plays at 54 beats per minute over a low sustained cello; ticking woodblocks gather speed beneath climbing strings until a great swell of brass cuts to absolute silence.",
+  "Delivery": "Hushed, measured, with immense gravity",
+  "Narrator": "deep",
+  "Letters": "epic",
+  "Scenes": [
+   {
+    "Picture": "A wide 40mm view across a modest apartment in soft morning light. A slight 38-year-old woman with a long freckled face and blunt black bob, in a pale blue linen shirt, cream trousers and brown leather sandals, stands by the open door with a suitcase. In the foreground, a seven-leaf gold-flecked pothos trails from a chipped terracotta pot on a white saucer beside a full glass of water.",
+    "Motion": "The camera creeps toward the glass as the woman wheels her suitcase out and quietly pulls the door shut.",
+    "Line": "She remembered everything.",
+    "Card": ""
+   },
+   {
+    "Picture": "An intimate 85mm close-up of the seven heart-shaped gold-flecked leaves of a pothos in a chipped terracotta pot on a white saucer, the full glass of water just beyond the tip of its trailing vine, a bright crescent of refracted sunlight on the wood between them.",
+    "Motion": "The camera slides sideways until the curved glass magnifies a single leaf to fill the frame.",
+    "Line": "Except the one thing that needed her.",
+    "Card": ""
+   },
+   {
+    "Picture": "A stark overhead 50mm view of the chipped terracotta pot and white saucer beneath the seven-leaf gold-flecked pothos, its dry soil contracted into a dark island with a clean gap all the way around the rim.",
+    "Motion": "In a locked time-lapse, bars of sunlight sweep rapidly across the soil as the gap widens.",
+    "Line": "",
+    "Card": "DAY SEVEN"
+   },
+   {
+    "Picture": "A floor-level 28mm wide shot down the empty apartment, blazing afternoon sun pouring through the window onto the seven drooping gold-flecked leaves of the pothos in its chipped terracotta pot on a white saucer; a small electric fan lies toppled on the floor, its blades still spinning.",
+    "Motion": "The camera rushes along the floor toward the windowsill as the fan blades slow to a stop.",
+    "Line": "For twenty-one days, the sun never relented.",
+    "Card": ""
+   },
+   {
+    "Picture": "A 100mm macro view in hard amber light of the long trailing vine of the seven-leaf gold-flecked pothos in its chipped terracotta pot on a white saucer, a tiny ivory aerial root hooked over the lip of the nearly empty water glass.",
+    "Motion": "The camera races along the vine and tips over the glass rim to reveal the last bead of water far below.",
+    "Line": "Neither did she.",
+    "Card": "DAY TWENTY-ONE"
+   },
+   {
+    "Picture": "A still 65mm portrait in cool dawn light of a slight 38-year-old woman with a long freckled face and blunt black bob, wearing a pale blue linen shirt, cream trousers and brown leather sandals, kneeling eye to eye with the wilted seven-leaf gold-flecked pothos in its chipped terracotta pot on a white saucer; between two drooping stems stands a tightly rolled, luminous green eighth leaf.",
+    "Motion": "The camera holds perfectly still as the woman lowers her face and the tiny new leaf begins to uncurl.",
+    "Line": "",
+    "Card": ""
+   }
+  ]
+ },
+ "Shots": [
+  {
+   "Scene": {
+    "Picture": "A wide 40mm view across a modest apartment in soft morning light. A slight 38-year-old woman with a long freckled face and blunt black bob, in a pale blue linen shirt, cream trousers and brown leather sandals, stands by the open door with a suitcase. In the foreground, a seven-leaf gold-flecked pothos trails from a chipped terracotta pot on a white saucer beside a full glass of water.",
+    "Motion": "The camera creeps toward the glass as the woman wheels her suitcase out and quietly pulls the door shut.",
+    "Line": "She remembered everything.",
+    "Card": ""
+   },
+   "Picture": {
+    "Name": "0.jpg",
+    "Url": "/samples/houseplant/0.jpg"
+   },
+   "Clip": {
+    "Name": "0.mp4",
+    "Url": "/samples/houseplant/0.mp4"
+   },
+   "Voice": {
+    "Name": "0.wav",
+    "Url": "/samples/houseplant/0.wav"
+   },
+   "VoiceSeconds": 1.76
+  },
+  {
+   "Scene": {
+    "Picture": "An intimate 85mm close-up of the seven heart-shaped gold-flecked leaves of a pothos in a chipped terracotta pot on a white saucer, the full glass of water just beyond the tip of its trailing vine, a bright crescent of refracted sunlight on the wood between them.",
+    "Motion": "The camera slides sideways until the curved glass magnifies a single leaf to fill the frame.",
+    "Line": "Except the one thing that needed her.",
+    "Card": ""
+   },
+   "Picture": {
+    "Name": "1.jpg",
+    "Url": "/samples/houseplant/1.jpg"
+   },
+   "Clip": {
+    "Name": "1.mp4",
+    "Url": "/samples/houseplant/1.mp4"
+   },
+   "Voice": {
+    "Name": "1.wav",
+    "Url": "/samples/houseplant/1.wav"
+   },
+   "VoiceSeconds": 5.12
+  },
+  {
+   "Scene": {
+    "Picture": "A stark overhead 50mm view of the chipped terracotta pot and white saucer beneath the seven-leaf gold-flecked pothos, its dry soil contracted into a dark island with a clean gap all the way around the rim.",
+    "Motion": "In a locked time-lapse, bars of sunlight sweep rapidly across the soil as the gap widens.",
+    "Line": "",
+    "Card": "DAY SEVEN"
+   },
+   "Picture": {
+    "Name": "2.jpg",
+    "Url": "/samples/houseplant/2.jpg"
+   },
+   "Clip": {
+    "Name": "2.mp4",
+    "Url": "/samples/houseplant/2.mp4"
+   },
+   "Voice": null,
+   "VoiceSeconds": 0
+  },
+  {
+   "Scene": {
+    "Picture": "A floor-level 28mm wide shot down the empty apartment, blazing afternoon sun pouring through the window onto the seven drooping gold-flecked leaves of the pothos in its chipped terracotta pot on a white saucer; a small electric fan lies toppled on the floor, its blades still spinning.",
+    "Motion": "The camera rushes along the floor toward the windowsill as the fan blades slow to a stop.",
+    "Line": "For twenty-one days, the sun never relented.",
+    "Card": ""
+   },
+   "Picture": {
+    "Name": "3.jpg",
+    "Url": "/samples/houseplant/3.jpg"
+   },
+   "Clip": {
+    "Name": "3.mp4",
+    "Url": "/samples/houseplant/3.mp4"
+   },
+   "Voice": {
+    "Name": "3.wav",
+    "Url": "/samples/houseplant/3.wav"
+   },
+   "VoiceSeconds": 3.84
+  },
+  {
+   "Scene": {
+    "Picture": "A 100mm macro view in hard amber light of the long trailing vine of the seven-leaf gold-flecked pothos in its chipped terracotta pot on a white saucer, a tiny ivory aerial root hooked over the lip of the nearly empty water glass.",
+    "Motion": "The camera races along the vine and tips over the glass rim to reveal the last bead of water far below.",
+    "Line": "Neither did she.",
+    "Card": "DAY TWENTY-ONE"
+   },
+   "Picture": {
+    "Name": "4.jpg",
+    "Url": "/samples/houseplant/4.jpg"
+   },
+   "Clip": {
+    "Name": "4.mp4",
+    "Url": "/samples/houseplant/4.mp4"
+   },
+   "Voice": {
+    "Name": "4.wav",
+    "Url": "/samples/houseplant/4.wav"
+   },
+   "VoiceSeconds": 4.08
+  },
+  {
+   "Scene": {
+    "Picture": "A still 65mm portrait in cool dawn light of a slight 38-year-old woman with a long freckled face and blunt black bob, wearing a pale blue linen shirt, cream trousers and brown leather sandals, kneeling eye to eye with the wilted seven-leaf gold-flecked pothos in its chipped terracotta pot on a white saucer; between two drooping stems stands a tightly rolled, luminous green eighth leaf.",
+    "Motion": "The camera holds perfectly still as the woman lowers her face and the tiny new leaf begins to uncurl.",
+    "Line": "",
+    "Card": ""
+   },
+   "Picture": {
+    "Name": "5.jpg",
+    "Url": "/samples/houseplant/5.jpg"
+   },
+   "Clip": {
+    "Name": "5.mp4",
+    "Url": "/samples/houseplant/5.mp4"
+   },
+   "Voice": null,
+   "VoiceSeconds": 0
+  }
+ ],
+ "Music": {
+  "Name": "music.mp3",
+  "Url": "/samples/houseplant/music.mp3"
+ }
+}

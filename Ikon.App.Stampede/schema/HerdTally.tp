@@ -1,0 +1,15 @@
+# Server to every page when a round ends: each animal's points, four bytes for each place in the herd, so one
+# message serves everybody and each phone reads its own place.
+type    = "HerdTally"
+version = 1
+
+[namespaces]
+csharp     = "Ikon.App.Stampede.Protocol"
+typescript = ""
+
+[fields]
+Round  = "int32"
+# Little-endian uint16 pairs for each place: points of the round, points in all
+Points = "binary"
+# The places of the three best animals, uint16 each
+Best   = "binary"

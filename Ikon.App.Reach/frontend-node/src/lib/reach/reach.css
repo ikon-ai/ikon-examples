@@ -1,0 +1,26 @@
+.reach-pin {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: #1b1340;
+  border: 8px solid #b2ec2e;
+  box-shadow: 0 0 0 3px #1b1340, 0 4px 14px rgb(27 19 64 / 0.4);
+  cursor: grab;
+}
+
+.reach-pin:active {
+  cursor: grabbing;
+}
+
+.reach-tip {
+  position: absolute;
+  top: 0;
+  left: 0;
+  padding: 4px 9px;
+  border-radius: 999px;
+  background: #1b1340;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 600;
+  pointer-events: none;
+}

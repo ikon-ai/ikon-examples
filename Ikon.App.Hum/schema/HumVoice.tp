@@ -1,0 +1,12 @@
+# The singer's voice, only when the singer chose to keep it: to the server with the song, and to whoever opens the song.
+type    = "HumVoice"
+version = 1
+
+[namespaces]
+csharp     = "Ikon.App.Hum.Protocol"
+typescript = ""
+
+[fields]
+Song  = "string"
+# 8-bit mu-law, 16000 samples a second
+Sound = "binary"

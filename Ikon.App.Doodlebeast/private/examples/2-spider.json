@@ -1,0 +1,239 @@
+{
+ "Id": "2-spider",
+ "Owner": "",
+ "Picture": "examples/2-spider.png",
+ "Url": "",
+ "Parts": "examples/2-spider-parts.png",
+ "PartsUrl": "",
+ "Width": 264,
+ "Height": 288,
+ "Facing": 2,
+ "Rig": {
+  "Gait": 1,
+  "Body": {
+   "X": 0,
+   "Y": 0,
+   "Width": 264,
+   "Height": 288,
+   "Left": 0,
+   "Top": 0
+  },
+  "Limbs": [
+   {
+    "Kind": 2,
+    "Piece": {
+     "X": 266,
+     "Y": 0,
+     "Width": 32,
+     "Height": 90,
+     "Left": 97,
+     "Top": 193
+    },
+    "Joint": {
+     "X": 0.42803030303030304,
+     "Y": 0.7164930555555555
+    },
+    "Tip": {
+     "X": 0.4602272727272727,
+     "Y": 0.9809027777777778
+    },
+    "Reach": 0.041307421702342216,
+    "Parent": -1
+   },
+   {
+    "Kind": 2,
+    "Piece": {
+     "X": 266,
+     "Y": 92,
+     "Width": 39,
+     "Height": 93,
+     "Left": 128,
+     "Top": 193
+    },
+    "Joint": {
+     "X": 0.5303030303030303,
+     "Y": 0.7135416666666666
+    },
+    "Tip": {
+     "X": 0.6193181818181818,
+     "Y": 0.9913194444444444
+    },
+    "Reach": 0.03811479507101914,
+    "Parent": -1
+   },
+   {
+    "Kind": 2,
+    "Piece": {
+     "X": 266,
+     "Y": 187,
+     "Width": 32,
+     "Height": 93,
+     "Left": 65,
+     "Top": 184
+    },
+    "Joint": {
+     "X": 0.31893939393939397,
+     "Y": 0.6842013888888889
+    },
+    "Tip": {
+     "X": 0.2784090909090909,
+     "Y": 0.9600694444444444
+    },
+    "Reach": 0.04096210439889588,
+    "Parent": -1
+   },
+   {
+    "Kind": 2,
+    "Piece": {
+     "X": 307,
+     "Y": 0,
+     "Width": 37,
+     "Height": 96,
+     "Left": 157,
+     "Top": 189
+    },
+    "Joint": {
+     "X": 0.634469696969697,
+     "Y": 0.6949013157894737
+    },
+    "Tip": {
+     "X": 0.7329545454545454,
+     "Y": 0.9878472222222222
+    },
+    "Reach": 0.0362392266760266,
+    "Parent": -1
+   },
+   {
+    "Kind": 2,
+    "Piece": {
+     "X": 307,
+     "Y": 98,
+     "Width": 68,
+     "Height": 96,
+     "Left": 2,
+     "Top": 167
+    },
+    "Joint": {
+     "X": 0.21860047846889952,
+     "Y": 0.6249086257309941
+    },
+    "Tip": {
+     "X": 0.028409090909090908,
+     "Y": 0.9010416666666666
+    },
+    "Reach": 0.039380185451298094,
+    "Parent": -1
+   },
+   {
+    "Kind": 2,
+    "Piece": {
+     "X": 377,
+     "Y": 0,
+     "Width": 73,
+     "Height": 96,
+     "Left": 186,
+     "Top": 184
+    },
+    "Joint": {
+     "X": 0.7496212121212121,
+     "Y": 0.6809027777777777
+    },
+    "Tip": {
+     "X": 0.9640151515151515,
+     "Y": 0.9600694444444444
+    },
+    "Reach": 0.038409165620631396,
+    "Parent": -1
+   }
+  ],
+  "Features": [
+   {
+    "Kind": 6,
+    "Box": {
+     "Left": 0.31,
+     "Top": 0.218,
+     "Right": 0.393,
+     "Bottom": 0.305
+    },
+    "Lid": "#8A5AC3",
+    "Line": "#130B19",
+    "Parent": -1
+   },
+   {
+    "Kind": 6,
+    "Box": {
+     "Left": 0.391,
+     "Top": 0.224,
+     "Right": 0.472,
+     "Bottom": 0.307
+    },
+    "Lid": "#8662AC",
+    "Line": "#130B19",
+    "Parent": -1
+   },
+   {
+    "Kind": 6,
+    "Box": {
+     "Left": 0.469,
+     "Top": 0.223,
+     "Right": 0.555,
+     "Bottom": 0.306
+    },
+    "Lid": "#8768A9",
+    "Line": "#1B1128",
+    "Parent": -1
+   },
+   {
+    "Kind": 6,
+    "Box": {
+     "Left": 0.546,
+     "Top": 0.227,
+     "Right": 0.625,
+     "Bottom": 0.314
+    },
+    "Lid": "#926CB8",
+    "Line": "#1C1C1A",
+    "Parent": -1
+   },
+   {
+    "Kind": 7,
+    "Box": {
+     "Left": 0.31,
+     "Top": 0.372,
+     "Right": 0.627,
+     "Bottom": 0.479
+    },
+    "Lid": "#8D5EC0",
+    "Line": "#191816",
+    "Parent": -1
+   }
+  ],
+  "IsFallback": false,
+  "Refused": []
+ },
+ "Nature": {
+  "Name": "Plip Plop",
+  "Voice": 0,
+  "Traits": [
+   0,
+   1,
+   8
+  ],
+  "Because": [
+   "many teeth",
+   "four eyes",
+   "six legs"
+  ],
+  "Lines": {
+   "Hello": "Hello friend!",
+   "Play": "Let us bounce around!",
+   "Chase": "You cannot catch me!",
+   "Flee": "Oh no, too fast!",
+   "Hide": "You will never find me here.",
+   "Share": "Have this tasty berry.",
+   "Thanks": "Yummy, thank you!",
+   "Touched": "Tee hee, that tickles!"
+  }
+ },
+ "MadeAt": "2026-12-25T18:59:30.836293+00:00"
+}

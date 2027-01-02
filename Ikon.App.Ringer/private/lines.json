@@ -1,0 +1,462 @@
+{
+ "start": {
+  "en": [
+   "Good evening. Tonight, one of you is me.",
+   "Hello, lovely people. I came to be you.",
+   "There you are. I have been practising your handwriting."
+  ],
+  "de": [
+   "Guten Abend. Heute ist einer von euch ich.",
+   "Hallo, ihr Lieben. Ich bin gekommen, um einer von euch zu sein.",
+   "Da seid ihr ja. Ich hab schon eure Handschrift geübt."
+  ],
+  "es": [
+   "Buenas noches. Esta noche, uno de vosotros soy yo.",
+   "Hola, gente preciosa. Vengo a ser uno de vosotros.",
+   "Ahí estáis. Llevo un rato practicando vuestra letra."
+  ],
+  "et": [
+   "Tere õhtust. Täna on üks teist mina.",
+   "Tere, kullakesed. Tulin, et olla üks teist.",
+   "Ah, siin te olete. Olen teie käekirja harjutanud."
+  ],
+  "fi": [
+   "Hyvää iltaa. Tänään joku teistä onkin minä.",
+   "Hei, ihanat ihmiset. Tulin olemaan te.",
+   "Siinähän te olette. Olen harjoitellut käsialaanne."
+  ],
+  "fr": [
+   "Bonsoir. Ce soir, l'un de vous, c'est moi.",
+   "Salut, mes jolis. Je viens me glisser dans votre peau.",
+   "Ah, vous voilà ! Je me suis entraîné à imiter votre écriture."
+  ],
+  "it": [
+   "Buonasera. Stasera uno di voi sono io.",
+   "Ciao, bella gente. Stasera faccio voi.",
+   "Eccovi qua. Mi sono esercitato con la vostra calligrafia."
+  ],
+  "ja": [
+   "こんばんは。今夜、この中の一人は……私だ。",
+   "やあ、素敵な皆さん。君になりに来たよ。",
+   "いたいた。君の字、ずっと練習してたんだ。"
+  ],
+  "nl": [
+   "Goedenavond. Vanavond is een van jullie stiekem mij.",
+   "Hallo, lieve mensen. Ik kom jullie even zijn.",
+   "Daar zijn jullie! Ik heb al op jullie handschrift geoefend."
+  ],
+  "pl": [
+   "Dobry wieczór. Dziś jedno z was będzie mną.",
+   "Cześć, kochani. Przyszedłem być wami.",
+   "O, jesteście. Ćwiczyłem wasz charakter pisma."
+  ],
+  "pt": [
+   "Boa noite. Hoje, um de vocês sou eu.",
+   "Oi, gente linda. Vim aqui pra ser vocês.",
+   "Aí estão vocês. Andei treinando a letra de vocês."
+  ],
+  "sv": [
+   "God kväll. Ikväll är en av er … jag.",
+   "Hej, alla fina! Jag har kommit för att bli er.",
+   "Där är ni ju. Jag har övat på er handstil."
+  ]
+ },
+ "dress": {
+  "en": [
+   "One moment. I am becoming somebody.",
+   "Don't look. I am changing.",
+   "Moustache off. Face on."
+  ],
+  "de": [
+   "Einen Moment. Ich werde gerade jemand.",
+   "Nicht hingucken. Ich zieh mich um.",
+   "Schnurrbart runter. Gesicht drauf."
+  ],
+  "es": [
+   "Un momento, que me estoy convirtiendo en alguien.",
+   "No miréis, que me estoy cambiando.",
+   "Fuera bigote. Cara puesta."
+  ],
+  "et": [
+   "Üks hetk. Ma muutun kellekski.",
+   "Ärge vaadake. Ma vahetan nägu.",
+   "Vuntsid maha. Nägu ette."
+  ],
+  "fi": [
+   "Hetkinen. Minusta tulee joku.",
+   "Älkää katsoko. Olen muuttumassa.",
+   "Viikset pois. Naama päälle."
+  ],
+  "fr": [
+   "Un instant. Je deviens quelqu'un.",
+   "Regardez pas, je me change.",
+   "Moustache au placard, visage enfilé."
+  ],
+  "it": [
+   "Un attimo. Sto diventando qualcuno.",
+   "Non guardate. Mi sto cambiando.",
+   "Via i baffi. Su la faccia."
+  ],
+  "ja": [
+   "少々お待ちを。いま誰かになってるところ。",
+   "見ないで。着替え中だから。",
+   "ヒゲ、オフ。顔、オン。"
+  ],
+  "nl": [
+   "Momentje. Ik word even iemand anders.",
+   "Niet kijken. Ik zit me om te kleden.",
+   "Snor af. Gezicht op."
+  ],
+  "pl": [
+   "Chwileczkę. Staję się kimś.",
+   "Nie patrzeć. Przebieram się.",
+   "Zdejmuję wąsy. Zakładam twarz."
+  ],
+  "pt": [
+   "Um minutinho. Tô virando outra pessoa.",
+   "Ninguém olha! Tô me trocando.",
+   "Bigode fora. Cara nova."
+  ],
+  "sv": [
+   "Ett ögonblick. Jag håller på att bli någon.",
+   "Titta inte. Jag byter om.",
+   "Mustaschen av. Ansiktet på."
+  ]
+ },
+ "fooledAll": {
+  "en": [
+   "All of you! I will frame this evening.",
+   "I was so good that I believed it myself.",
+   "Nobody noticed. I am almost a little lonely."
+  ],
+  "de": [
+   "Alle! Diesen Abend lass ich mir einrahmen.",
+   "Ich war so gut, ich hab's mir selbst geglaubt.",
+   "Keiner hat's gemerkt. Ich fühl mich fast ein bisschen einsam."
+  ],
+  "es": [
+   "¡A todos! Esta noche la enmarco.",
+   "Lo hice tan bien que hasta me lo creí yo.",
+   "Nadie se dio cuenta. Casi me siento un poco solo."
+  ],
+  "et": [
+   "Kõik! See õhtu läheb raami.",
+   "Olin nii hea, et uskusin isegi ise.",
+   "Keegi ei märganud. Hakkab lausa natuke üksik."
+  ],
+  "fi": [
+   "Kaikki te! Tämä ilta kehystetään.",
+   "Olin niin hyvä, että uskoin itsekin.",
+   "Kukaan ei huomannut. Vähän jopa yksinäinen olo."
+  ],
+  "fr": [
+   "Tous ! Je vais encadrer cette soirée.",
+   "J'étais si bon que j'y ai cru moi-même.",
+   "Personne n'a rien vu. Je me sentirais presque seul."
+  ],
+  "it": [
+   "Tutti quanti! Questa serata me la incornicio.",
+   "Ero così bravo che ci ho creduto anch'io.",
+   "Nessuno se n'è accorto. Quasi quasi mi sento un po' solo."
+  ],
+  "ja": [
+   "全員！今夜のことは額に入れて飾ろう。",
+   "上手すぎて自分でも信じちゃった。",
+   "誰も気づかない。ちょっと寂しいくらいだ。"
+  ],
+  "nl": [
+   "Allemaal! Deze avond laat ik inlijsten.",
+   "Ik was zo goed dat ik het zelf geloofde.",
+   "Niemand had het door. Ik voel me haast een beetje eenzaam."
+  ],
+  "pl": [
+   "Wszyscy! Ten wieczór oprawię w ramkę.",
+   "Byłem tak dobry, że sam w to uwierzyłem.",
+   "Nikt nie zauważył. Aż czuję się trochę samotny."
+  ],
+  "pt": [
+   "Todo mundo! Vou emoldurar esta noite.",
+   "Fui tão bom que até eu acreditei.",
+   "Ninguém percebeu. Tô até me sentindo meio sozinho."
+  ],
+  "sv": [
+   "Allihop! Den här kvällen ska jag rama in.",
+   "Jag var så bra att jag trodde på det själv.",
+   "Ingen märkte nåt. Jag känner mig nästan lite ensam."
+  ]
+ },
+ "fooledSome": {
+  "en": [
+   "Some of you believed me. I will take it.",
+   "Half a triumph is still a triumph.",
+   "A few of you know good acting when you see it."
+  ],
+  "de": [
+   "Ein paar von euch haben's mir abgekauft. Nehm ich.",
+   "Ein halber Triumph ist immer noch ein Triumph.",
+   "Ein paar von euch erkennen eben wahre Schauspielkunst."
+  ],
+  "es": [
+   "Algunos me creísteis. Me vale.",
+   "Medio triunfo sigue siendo un triunfo.",
+   "Algunos sabéis reconocer el buen teatro."
+  ],
+  "et": [
+   "Mõni teist uskus mind. Võtan vastu.",
+   "Pool triumfi on ikka triumf.",
+   "Mõni teist tunneb head näitlemist ära."
+  ],
+  "fi": [
+   "Osa teistä uskoi minua. Kelpaa.",
+   "Puolikas voittokin on voitto.",
+   "Muutama teistä tunnistaa hyvän näyttelijäntyön."
+  ],
+  "fr": [
+   "Quelques-uns m'ont cru. Je prends.",
+   "Un demi-triomphe, ça reste un triomphe.",
+   "Certains savent reconnaître un grand acteur."
+  ],
+  "it": [
+   "Qualcuno ci è cascato. Mi accontento.",
+   "Mezzo trionfo è sempre un trionfo.",
+   "Alcuni di voi la riconoscono, la grande recitazione."
+  ],
+  "ja": [
+   "何人かは信じてくれた。よしとしよう。",
+   "半分でも勝利は勝利。",
+   "名演技がわかる人も、何人かいたようだね。"
+  ],
+  "nl": [
+   "Een paar van jullie trapten erin. Ik doe het ermee.",
+   "Een halve triomf is ook een triomf.",
+   "Sommigen van jullie herkennen talent als ze het zien."
+  ],
+  "pl": [
+   "Część z was mi uwierzyła. Biorę to.",
+   "Pół triumfu to też triumf.",
+   "Niektórzy z was poznają się na dobrym aktorstwie."
+  ],
+  "pt": [
+   "Alguns de vocês caíram. Eu aceito.",
+   "Meio triunfo ainda é triunfo.",
+   "Pelo menos uns aqui sabem reconhecer uma boa atuação."
+  ],
+  "sv": [
+   "Några av er gick på det. Jag tar det.",
+   "En halv triumf är också en triumf.",
+   "Några av er känner igen riktig skådespelarkonst."
+  ]
+ },
+ "caught": {
+  "en": [
+   "Caught! Was it the comma? It was the comma.",
+   "Nobody? I rehearsed that in front of a mirror.",
+   "Fine. You know your friend better than I do."
+  ],
+  "de": [
+   "Erwischt! War's das Komma? Es war das Komma.",
+   "Niemand? Dabei hab ich das extra vorm Spiegel geprobt!",
+   "Schon gut. Ihr kennt euren Freund eben besser als ich."
+  ],
+  "es": [
+   "¡Pillado! ¿Fue la coma? Fue la coma.",
+   "¿Ni uno? Y yo que lo ensayé delante del espejo.",
+   "Vale. Conocéis a vuestro amigo mejor que yo."
+  ],
+  "et": [
+   "Vahele jäin! Kas see oli koma? Muidugi oli koma.",
+   "Mitte keegi? Ma harjutasin seda peegli ees.",
+   "Hea küll. Te tunnete oma sõpra paremini kui mina."
+  ],
+  "fi": [
+   "Kiinni jäin! Oliko se pilkku? Se oli pilkku.",
+   "Ei kukaan? Harjoittelin tätä peilin edessä.",
+   "No hyvä on. Tunnette ystävänne paremmin kuin minä."
+  ],
+  "fr": [
+   "Démasqué ! C'était la virgule ? C'était la virgule.",
+   "Personne ? J'avais répété devant la glace.",
+   "Soit. Vous connaissez votre pote mieux que moi."
+  ],
+  "it": [
+   "Beccato! È stata la virgola? È stata la virgola.",
+   "Nessuno? E io che l'avevo provata allo specchio.",
+   "Va bene. Il vostro amico lo conoscete meglio voi di me."
+  ],
+  "ja": [
+   "バレた！句読点のせい？絶対、句読点だ。",
+   "誰も信じないの？鏡の前で練習したのに。",
+   "わかったよ。友達のことは君たちの方が詳しいね。"
+  ],
+  "nl": [
+   "Betrapt! Was het de komma? Het was de komma.",
+   "Niemand? Ik had het nog voor de spiegel geoefend.",
+   "Goed dan. Jullie kennen jullie vriend toch beter dan ik."
+  ],
+  "pl": [
+   "Wpadłem! To przez przecinek? Na pewno przez przecinek.",
+   "Nikt się nie nabrał? A ćwiczyłem przed lustrem.",
+   "No dobra. Znacie swoich ludzi lepiej niż ja."
+  ],
+  "pt": [
+   "Me pegaram! Foi a vírgula? Foi a vírgula.",
+   "Ninguém? Eu ensaiei isso na frente do espelho.",
+   "Tá bom. Vocês conhecem o amigo de vocês melhor que eu."
+  ],
+  "sv": [
+   "Avslöjad! Var det kommatecknet? Det var kommatecknet.",
+   "Ingen alls? Jag som övade framför spegeln!",
+   "Okej då. Ni känner er kompis bättre än jag."
+  ]
+ },
+ "table": {
+  "en": [
+   "Last round. Now I sit among you.",
+   "I have taken a chair at your table. Find me."
+  ],
+  "de": [
+   "Letzte Runde. Jetzt sitz ich mitten unter euch.",
+   "Ich hab mir einen Platz an eurem Tisch geschnappt. Findet mich."
+  ],
+  "es": [
+   "Última ronda. Ahora me siento entre vosotros.",
+   "Me he sentado a vuestra mesa. Encontradme."
+  ],
+  "et": [
+   "Viimane voor. Nüüd istun teie keskel.",
+   "Võtsin teie laua taga koha sisse. Leidke mind üles."
+  ],
+  "fi": [
+   "Viimeinen kierros. Nyt istun joukossanne.",
+   "Istuin pöytäänne. Löytäkää minut."
+  ],
+  "fr": [
+   "Dernière manche. Je m'assieds parmi vous.",
+   "J'ai pris une chaise à votre table. Trouvez-moi."
+  ],
+  "it": [
+   "Ultimo giro. Adesso mi siedo in mezzo a voi.",
+   "Mi sono preso una sedia al vostro tavolo. Trovatemi."
+  ],
+  "ja": [
+   "最終ラウンド。ここからは私も君たちの中に。",
+   "君たちのテーブルに座らせてもらった。さあ、見つけてごらん。"
+  ],
+  "nl": [
+   "Laatste ronde. Nu zit ik tussen jullie in.",
+   "Ik heb aan jullie tafel plaatsgenomen. Zoek me maar."
+  ],
+  "pl": [
+   "Ostatnia runda. Teraz siedzę wśród was.",
+   "Zająłem krzesło przy waszym stole. Znajdźcie mnie."
+  ],
+  "pt": [
+   "Última rodada. Agora tô sentado no meio de vocês.",
+   "Puxei uma cadeira na mesa de vocês. Me achem."
+  ],
+  "sv": [
+   "Sista rundan. Nu sitter jag bland er.",
+   "Jag har slagit mig ner vid ert bord. Hitta mig."
+  ]
+ },
+ "wins": {
+  "en": [
+   "I win. You were all wonderful as me.",
+   "I win! Please, no autographs. Well, one."
+  ],
+  "de": [
+   "Gewonnen! Ihr wart übrigens alle großartig als ich.",
+   "Gewonnen! Bitte keine Autogramme. Na gut, eins."
+  ],
+  "es": [
+   "Gano yo. Habéis estado maravillosos siendo yo.",
+   "¡Gano yo! Por favor, nada de autógrafos. Bueno, uno."
+  ],
+  "et": [
+   "Mina võitsin. Te olite kõik minuna suurepärased.",
+   "Võitsin! Palun, ei mingeid autogramme. Noh, üks."
+  ],
+  "fi": [
+   "Voitin. Olitte kaikki ihania minuna.",
+   "Voitin! Ei nimikirjoituksia, kiitos. No, yksi."
+  ],
+  "fr": [
+   "J'ai gagné. Et franchement, vous étiez sublimes, joués par moi.",
+   "J'ai gagné ! Pas d'autographes, s'il vous plaît. Bon, un seul."
+  ],
+  "it": [
+   "Ho vinto io. Siete stati tutti bravissimi a fare me.",
+   "Ho vinto! Niente autografi, per favore. Va be', uno."
+  ],
+  "ja": [
+   "私の勝ち。みんな、素晴らしい私だったよ。",
+   "勝った！サインはお断り。……まあ、一枚だけなら。"
+  ],
+  "nl": [
+   "Ik win. Jullie speelden mij allemaal fantastisch.",
+   "Gewonnen! Geen handtekeningen, alsjeblieft. Nou, eentje dan."
+  ],
+  "pl": [
+   "Wygrałem. Wszyscy byliście świetni w roli mnie.",
+   "Wygrałem! Proszę, bez autografów. No dobra, jeden."
+  ],
+  "pt": [
+   "Ganhei. Vocês foram maravilhosos sendo eu.",
+   "Ganhei! Por favor, sem autógrafos. Tá, só um."
+  ],
+  "sv": [
+   "Jag vinner. Ni var underbara i rollen som jag.",
+   "Jag vinner! Inga autografer, tack. Okej, en då."
+  ]
+ },
+ "loses": {
+  "en": [
+   "You win. I will go home and practise being you.",
+   "Beaten by real people. How charming."
+  ],
+  "de": [
+   "Ihr habt gewonnen. Ich geh heim und übe, ihr zu sein.",
+   "Von echten Menschen geschlagen. Wie reizend."
+  ],
+  "es": [
+   "Ganáis vosotros. Me voy a casa a practicar ser vosotros.",
+   "Derrotado por gente de verdad. Qué encanto."
+  ],
+  "et": [
+   "Teie võitsite. Lähen koju ja harjutan teieks olemist.",
+   "Päris inimesed said minust jagu. Kui armas."
+  ],
+  "fi": [
+   "Voititte. Menen kotiin harjoittelemaan teitä.",
+   "Oikeat ihmiset voittivat minut. Kuinka hurmaavaa."
+  ],
+  "fr": [
+   "Vous avez gagné. Je rentre m'entraîner à être vous.",
+   "Battu par des vrais gens. Comme c'est mignon."
+  ],
+  "it": [
+   "Avete vinto voi. Torno a casa a esercitarmi a essere voi.",
+   "Battuto da persone vere. Che delizia."
+  ],
+  "ja": [
+   "君たちの勝ち。帰って君になる練習をしてくるよ。",
+   "本物の人間に負けるとはね。素敵じゃないか。"
+  ],
+  "nl": [
+   "Jullie winnen. Ik ga thuis nog wat oefenen in jullie zijn.",
+   "Verslagen door echte mensen. Wat schattig."
+  ],
+  "pl": [
+   "Wygraliście. Idę do domu ćwiczyć bycie wami.",
+   "Pokonany przez prawdziwych ludzi. Uroczo."
+  ],
+  "pt": [
+   "Vocês ganharam. Vou pra casa treinar ser vocês.",
+   "Derrotado por gente de verdade. Que graça."
+  ],
+  "sv": [
+   "Ni vinner. Jag går hem och övar på att vara er.",
+   "Slagen av riktiga människor. Så charmigt."
+  ]
+ }
+}

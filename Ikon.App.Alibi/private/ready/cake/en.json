@@ -1,0 +1,159 @@
+{
+  "Id": "en-cake",
+  "Language": "en",
+  "Title": "The Hollow Cake",
+  "Happened": "At 3:00, in the pantry, somebody ate the whole middle out of the wedding cake.",
+  "Picture": "rooms/cake.jpg",
+  "Plot": {
+    "Culprit": 0,
+    "Scene": 1,
+    "Time": 2,
+    "Places": 4,
+    "Paths": [
+      [
+        2,
+        1,
+        1,
+        2
+      ],
+      [
+        0,
+        2,
+        3,
+        0
+      ],
+      [
+        3,
+        3,
+        2,
+        0
+      ]
+    ],
+    "Lies": [
+      {
+        "Suspect": 0,
+        "Time": 2,
+        "Place": 3
+      },
+      {
+        "Suspect": 1,
+        "Time": 2,
+        "Place": 0
+      }
+    ],
+    "Proofs": [
+      {
+        "Time": 1,
+        "Place": 1,
+        "Who": 0
+      },
+      {
+        "Time": 0,
+        "Place": 0,
+        "Who": 1
+      },
+      {
+        "Time": 2,
+        "Place": 0,
+        "Who": null
+      }
+    ],
+    "Touchy": [
+      2,
+      2,
+      2
+    ]
+  },
+  "Times": [
+    "2:00",
+    "2:30",
+    "3:00",
+    "3:30"
+  ],
+  "Places": [
+    "Greenhouse",
+    "Pantry",
+    "Terrace",
+    "Cellar"
+  ],
+  "Suspects": [
+    {
+      "Name": "Dotty",
+      "Role": "the great-aunt",
+      "Look": {
+        "Body": "Small",
+        "Skin": "Porcelain",
+        "Hair": "Bun",
+        "HairColor": "White",
+        "Hat": "Flowers",
+        "Glasses": "Round",
+        "FacialHair": "None",
+        "Outfit": "Dress",
+        "Cloth": "Plum",
+        "Trim": "Butter"
+      },
+      "Voice": "Lily",
+      "Manner": "Sweet and grand, calls everybody dear, and always comes back to how long she has waited for a slice of cake.",
+      "Confession": "Oh, very well, dear! I was in the pantry at 3:00. I only wanted to see whether the middle was as moist as they said!",
+      "Offended": "Me? At my age? I am very hurt, dear."
+    },
+    {
+      "Name": "Marvin",
+      "Role": "the best man",
+      "Look": {
+        "Body": "Tall",
+        "Skin": "Bronze",
+        "Hair": "Curly",
+        "HairColor": "Black",
+        "Hat": "None",
+        "Glasses": "None",
+        "FacialHair": "Moustache",
+        "Outfit": "Suit",
+        "Cloth": "Teal",
+        "Trim": "Butter"
+      },
+      "Voice": "Will",
+      "Manner": "Nervous and terribly polite, apologises to furniture, and always comes back to the speech he has to give.",
+      "Confession": "All right, all right! At 3:00 I was in the cellar, practising my wedding speech for the pickles. They were a wonderful audience!",
+      "Offended": "Me? I'm so sorry, but no. Sorry. No."
+    },
+    {
+      "Name": "Pilar",
+      "Role": "the florist",
+      "Look": {
+        "Body": "Round",
+        "Skin": "Honey",
+        "Hair": "Long",
+        "HairColor": "Brown",
+        "Hat": "None",
+        "Glasses": "None",
+        "FacialHair": "None",
+        "Outfit": "Apron",
+        "Cloth": "Poppy",
+        "Trim": "Cream"
+      },
+      "Voice": "Matilda",
+      "Manner": "Blunt and quick, judges everybody by the plant they would be, and always comes back to her peonies.",
+      "Confession": "",
+      "Offended": "Me? I don't even like cake. I like peonies."
+    }
+  ],
+  "Things": [
+    {
+      "Name": "Snapshot",
+      "Kind": "Photo",
+      "Text": "A snapshot of Dotty standing guard over the cake in the pantry. The clock behind her says 2:30."
+    },
+    {
+      "Name": "Visitors' book",
+      "Kind": "Book",
+      "Text": "The greenhouse visitors' book. The last line is from 2:00: «Marvin. Said hello to a lemon.»"
+    },
+    {
+      "Name": "Door note",
+      "Kind": "Note",
+      "Text": "A note from the greenhouse door: «Floor just washed. Locked at 3:00, and nobody inside!»"
+    }
+  ],
+  "Ending": "Dotty has been promised the first slice at every wedding since she was nine, and has never got it. This time she started from the middle, so that nobody would notice."
+}

@@ -1,0 +1,19 @@
+# Page to server: where the joints of the body are in one picture of the camera, or in one frame of a sample set.
+# Only these numbers travel. The picture itself stays in the browser.
+type    = "JointFrame"
+version = 1
+
+[namespaces]
+csharp     = "Ikon.App.GoodForm.Protocol"
+typescript = ""
+
+[fields]
+# The number of the set the frame belongs to. A frame for any other set than the one going on is ignored
+Set    = "int32"
+# Counts up from 1 within a set. The server answers with the last number it has judged
+No     = "int32"
+# Milliseconds since the set began on the page
+AtMs   = "int32"
+# 17 joints (Rules/Body.cs) of three 16-bit millimetres each: x to the right of the picture, y down, z away from the camera,
+# measured from the middle of the hips. Then one byte for each joint: how sure the tracker is that it is seen, 0 to 255
+Points = "binary"

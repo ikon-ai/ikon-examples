@@ -1,0 +1,491 @@
+.gru {
+  --ink: #2b1b4d;
+  --cream: #fff9f0;
+  --hot: #ff3f7f;
+  --sun: #ffd23f;
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  background: #bfe8dc;
+  color: var(--ink);
+  font-family: 'Bricolage Grotesque', sans-serif;
+  font-variant-numeric: tabular-nums;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+}
+
+.gru-canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  touch-action: none;
+}
+
+.gru p,
+.gru h1 {
+  margin: 0;
+}
+
+.gru-broken {
+  display: none;
+  position: absolute;
+  inset: 40% 24px auto;
+  font-size: 20px;
+  text-align: center;
+}
+
+.gru-canvas[data-failed] ~ .gru-broken {
+  display: block;
+}
+
+/* ---- His name and his pride ---- */
+
+.gru-top {
+  position: absolute;
+  top: max(16px, env(safe-area-inset-top));
+  left: 50%;
+  width: min(560px, calc(100% - 520px));
+  min-width: 340px;
+  transform: translateX(-50%);
+  text-align: center;
+  pointer-events: none;
+}
+
+.gru-top h1 {
+  font-size: 24px;
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+}
+
+.gru-top h1,
+.gru-keys {
+  paint-order: stroke;
+  -webkit-text-stroke: 5px var(--cream);
+}
+
+.gru-keys kbd {
+  -webkit-text-stroke: 0;
+}
+
+.gru-top h1 span {
+  color: #b3125a;
+}
+
+.gru-health {
+  position: relative;
+  height: 24px;
+  margin-top: 8px;
+  overflow: hidden;
+  border: 3px solid var(--ink);
+  border-radius: 12px;
+  background: #8f7bb5;
+}
+
+.gru-health i {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(#ff7aa8, var(--hot) 45%, #d91c62);
+  transform-origin: left;
+  transition: transform 0.18s ease-out;
+}
+
+.gru-health b {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 3px;
+  background: var(--ink);
+}
+
+.gru-health em {
+  position: absolute;
+  left: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #fff;
+  font-size: 13px;
+  font-style: normal;
+  font-weight: 800;
+}
+
+.gru-falls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+  position: absolute;
+  right: 12px;
+  bottom: 0;
+  height: 24px;
+  font-weight: 800;
+}
+
+.gru-falls i {
+  box-sizing: border-box;
+  width: 13px;
+  height: 14px;
+  border: 2px solid var(--ink);
+  border-radius: 50% 50% 50% 50% / 62% 62% 38% 38%;
+  background: var(--sun);
+  transition: background 0.2s, transform 0.2s;
+}
+
+.gru-falls i[data-gone='true'] {
+  background: transparent;
+  transform: scale(0.8);
+  opacity: 0.5;
+}
+
+/* ---- What he says ---- */
+
+.gru-line {
+  position: absolute;
+  top: 118px;
+  left: calc(50% + 150px);
+  width: max-content;
+  max-width: min(360px, calc(100% - 32px));
+  padding: 14px 22px;
+  border: 4px solid var(--ink);
+  border-radius: 26px;
+  background: var(--cream);
+  font-size: 24px;
+  font-weight: 800;
+  line-height: 1.18;
+  text-align: center;
+  text-wrap: balance;
+  transform-origin: 0 100%;
+  animation: gru-pop 0.32s cubic-bezier(0.2, 1.7, 0.4, 1);
+  pointer-events: none;
+}
+
+.gru-line::after {
+  position: absolute;
+  bottom: 24px;
+  left: -14px;
+  width: 20px;
+  height: 20px;
+  border: solid var(--ink);
+  border-width: 0 0 4px 4px;
+  background: var(--cream);
+  content: '';
+  transform: rotate(45deg) skew(12deg, 12deg);
+}
+
+@keyframes gru-pop {
+  from {
+    opacity: 0;
+    scale: 0.6;
+  }
+}
+
+.gru-shout {
+  position: absolute;
+  top: 54%;
+  left: 50%;
+  color: #fff;
+  font-size: 44px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  paint-order: stroke;
+  white-space: nowrap;
+  -webkit-text-stroke: 10px var(--ink);
+  animation: gru-shout 0.9s ease-out both;
+  pointer-events: none;
+}
+
+.gru-shout[data-kind='good'] {
+  color: var(--sun);
+}
+
+@keyframes gru-shout {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, 20px) scale(0.5) rotate(-5deg);
+  }
+  18% {
+    opacity: 1;
+    transform: translate(-50%, 0) scale(1.12) rotate(-3deg);
+  }
+  70% {
+    opacity: 1;
+    transform: translate(-50%, -16px) scale(1) rotate(-3deg);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -44px) scale(1) rotate(-3deg);
+  }
+}
+
+.gru-now {
+  position: absolute;
+  top: 122px;
+  left: 50%;
+  width: max-content;
+  max-width: calc(100% - 32px);
+  padding: 8px 20px;
+  border-radius: 999px;
+  background: var(--sun);
+  font-size: 22px;
+  font-weight: 800;
+  text-align: center;
+  transform: translateX(-50%);
+  animation: gru-beat 0.7s ease-in-out infinite alternate;
+  pointer-events: none;
+}
+
+@keyframes gru-beat {
+  to {
+    transform: translateX(-50%) scale(1.05);
+  }
+}
+
+/* ---- Keys and the leap ---- */
+
+.gru-keys {
+  position: absolute;
+  bottom: 140px;
+  left: 28px;
+  display: grid;
+  gap: 8px;
+  font-size: 17px;
+  font-weight: 700;
+  pointer-events: none;
+}
+
+.gru-keys kbd {
+  display: inline-block;
+  min-width: 66px;
+  margin-right: 6px;
+  padding: 4px 10px;
+  border-radius: 9px;
+  background: var(--ink);
+  color: #fff;
+  font: inherit;
+  text-align: center;
+}
+
+.gru-leap {
+  position: absolute;
+  right: 28px;
+  bottom: 28px;
+  width: 250px;
+  height: 40px;
+  overflow: hidden;
+  border: 3px solid var(--ink);
+  border-radius: 20px;
+  background: var(--cream);
+  pointer-events: none;
+}
+
+.gru-leap i {
+  position: absolute;
+  inset: 0;
+  background: #ffc21a;
+  transform-origin: left;
+  transition: transform 0.2s;
+}
+
+.gru-leap span {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  font-size: 16px;
+  font-weight: 800;
+}
+
+.gru-leap[data-ready='true'] {
+  animation: gru-ready 0.5s ease-in-out infinite alternate;
+}
+
+@keyframes gru-ready {
+  to {
+    transform: scale(1.06);
+    box-shadow: 0 0 0 6px rgba(255, 210, 63, 0.5);
+  }
+}
+
+.gru-card {
+  position: absolute;
+  top: 5%;
+  left: 50%;
+  width: calc(100% - 32px);
+  font-size: clamp(38px, 7vw, 84px);
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.02em;
+  text-align: center;
+  paint-order: stroke;
+  transform: translateX(-50%);
+  pointer-events: none;
+  -webkit-text-stroke: 12px var(--cream);
+}
+
+.gru-card span {
+  display: block;
+  margin-top: 10px;
+  color: #b3125a;
+  font-size: clamp(19px, 2.4vw, 30px);
+  letter-spacing: 0;
+  -webkit-text-stroke-width: 7px;
+}
+
+.gru-save {
+  position: absolute;
+  right: 20px;
+  bottom: 24px;
+  min-height: 44px;
+  padding: 0 20px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--cream);
+  color: var(--ink);
+  font: 700 16px 'Bricolage Grotesque', sans-serif;
+  cursor: pointer;
+}
+
+/* ---- Fingers ---- */
+
+.gru-thumb {
+  position: absolute;
+  inset: 34% 50% 0 0;
+  touch-action: none;
+}
+
+.gru-slide {
+  position: absolute;
+  bottom: 74px;
+  left: 28px;
+  width: 104px;
+  height: 104px;
+  display: grid;
+  place-items: center;
+  padding: 16px;
+  box-sizing: border-box;
+  border: 3px dashed var(--ink);
+  border-radius: 50%;
+  font-size: 15px;
+  font-weight: 800;
+  line-height: 1.1;
+  text-align: center;
+}
+
+.gru-knob {
+  position: fixed;
+  width: 116px;
+  height: 116px;
+  margin: -58px 0 0 -58px;
+  border: 3px solid var(--ink);
+  border-radius: 50%;
+  background: rgba(255, 249, 240, 0.35);
+  pointer-events: none;
+}
+
+.gru-knob i {
+  position: absolute;
+  inset: 28px;
+  border-radius: 50%;
+  background: var(--ink);
+}
+
+.gru-buttons button {
+  position: absolute;
+  border: 4px solid var(--ink);
+  border-radius: 50%;
+  color: var(--ink);
+  font: 800 17px 'Bricolage Grotesque', sans-serif;
+  touch-action: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.gru-buttons button:active {
+  transform: scale(0.92);
+}
+
+.gru-b-throw {
+  right: 18px;
+  bottom: max(26px, env(safe-area-inset-bottom));
+  width: 104px;
+  height: 104px;
+  background: var(--sun);
+  font-size: 21px !important;
+}
+
+.gru-b-dodge {
+  right: 116px;
+  bottom: max(16px, env(safe-area-inset-bottom));
+  width: 80px;
+  height: 80px;
+  background: var(--cream);
+}
+
+.gru-b-leap {
+  right: 34px;
+  bottom: 146px;
+  width: 72px;
+  height: 72px;
+  background: linear-gradient(to top, #ff8fb4 var(--full), var(--cream) var(--full));
+}
+
+.gru-b-leap:disabled {
+  opacity: 0.85;
+}
+
+.gru-b-leap:not(:disabled) {
+  background: var(--hot);
+  color: #fff;
+  animation: gru-ready 0.5s ease-in-out infinite alternate;
+}
+
+@media (max-width: 900px) {
+  .gru-top {
+    top: 66px;
+    width: calc(100% - 32px);
+    min-width: 0;
+  }
+
+  .gru-top h1 {
+    font-size: 19px;
+  }
+
+  .gru-line {
+    top: 138px;
+    left: 50%;
+    max-width: calc(100% - 32px);
+    padding: 10px 16px;
+    font-size: 18px;
+    transform: translateX(-50%);
+  }
+
+  .gru-line::after {
+    bottom: -13px;
+    left: calc(50% - 10px);
+    border-width: 0 4px 4px 0;
+  }
+
+  .gru-shout {
+    font-size: 32px;
+  }
+
+  .gru-now {
+    top: 148px;
+    font-size: 17px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .gru-line,
+  .gru-now,
+  .gru-leap,
+  .gru-b-leap {
+    animation: none !important;
+  }
+
+  .gru-shout {
+    animation: none;
+    transform: translate(-50%, 0);
+  }
+}

@@ -1,0 +1,60 @@
+# Server to everybody at a world, five times a second: where everything that moves is. Each one is
+# complete, so the next makes up for one that was lost. Places are directions from the middle of the world.
+type       = "SkyBeat"
+version    = 1
+unreliable = true
+
+[namespaces]
+csharp     = "Ikon.App.HelloUpThere.Protocol"
+typescript = ""
+
+[fields]
+# World seconds. A day is 240, and the village has noon at every whole day
+Time     = "float64"
+Walkers  = "Walker[]"
+Drifters = "Drifter[]"
+Grazers  = "Grazer[]"
+Lifted   = "Grazer[]"
+Hands    = "Hand[]"
+# Until when there is a feast, and how it is celebrated (Rite in Rules/World.cs)
+FeastUntil = "float64"
+Rite       = "int32"
+
+[nested.Walker]
+Id    = "int32"
+X     = "float32"
+Y     = "float32"
+Z     = "float32"
+# Doing in Rules/World.cs
+Doing = "int32"
+Moves = "bool"
+# Carry in Rules/World.cs
+Holds = "int32"
+With  = "int32"
+# -1 to 1
+Mood  = "float32"
+Wet   = "bool"
+
+[nested.Drifter]
+Id    = "int32"
+X     = "float32"
+Y     = "float32"
+Z     = "float32"
+Rains = "bool"
+# The colour of the god who called it, or -1
+Color = "int32"
+
+[nested.Grazer]
+Id = "int32"
+X  = "float32"
+Y  = "float32"
+Z  = "float32"
+Held = "bool"
+
+[nested.Hand]
+Client = "int32"
+Color  = "int32"
+Name   = "string"
+X      = "float32"
+Y      = "float32"
+Z      = "float32"

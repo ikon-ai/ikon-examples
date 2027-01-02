@@ -1,0 +1,187 @@
+{
+  "Id": "fi-llamas",
+  "Language": "fi",
+  "Title": "Neljä laamaa, ei porttia",
+  "Happened": "Kello 10:30 joku avasi aitauksen ja päästi neljä palkintolaamaa irti kylän markkinoille.",
+  "Picture": "rooms/llamas.jpg",
+  "Plot": {
+    "Culprit": 3,
+    "Scene": 2,
+    "Time": 1,
+    "Places": 5,
+    "Paths": [
+      [
+        2,
+        3,
+        3,
+        4
+      ],
+      [
+        2,
+        1,
+        1,
+        0
+      ],
+      [
+        2,
+        1,
+        3,
+        0
+      ],
+      [
+        0,
+        2,
+        3,
+        2
+      ]
+    ],
+    "Lies": [
+      {
+        "Suspect": 3,
+        "Time": 1,
+        "Place": 3
+      },
+      {
+        "Suspect": 0,
+        "Time": 1,
+        "Place": 4
+      }
+    ],
+    "Proofs": [
+      {
+        "Time": 1,
+        "Place": 4,
+        "Who": null
+      },
+      {
+        "Time": 3,
+        "Place": 0,
+        "Who": 1
+      },
+      {
+        "Time": 2,
+        "Place": 3,
+        "Who": 0
+      }
+    ],
+    "Touchy": [
+      1,
+      2,
+      3,
+      1
+    ]
+  },
+  "Times": [
+    "10:00",
+    "10:30",
+    "11:00",
+    "11:30"
+  ],
+  "Places": [
+    "Leipomo",
+    "Hedelmätarha",
+    "Aitaus",
+    "Navetta",
+    "Teehuone"
+  ],
+  "Suspects": [
+    {
+      "Name": "Rufus",
+      "Role": "pormestari",
+      "Look": {
+        "Body": "Round",
+        "Skin": "Peach",
+        "Hair": "None",
+        "HairColor": "Ginger",
+        "Hat": "Top",
+        "Glasses": "Monocle",
+        "FacialHair": "Moustache",
+        "Outfit": "Suit",
+        "Cloth": "Poppy",
+        "Trim": "Butter"
+      },
+      "Voice": "Daniel",
+      "Manner": "Pompous and booming, speaks as if to a crowd, and always comes back to the ribbon he is going to cut.",
+      "Confession": "Hyvä on! Kello 10:30 olin navetassa sovittamassa palkintonauhaa. Se on tehty vuohelle, ja se sopii minulle paremmin!",
+      "Offended": "Minäkö? Pormestari avaa markkinat, ystäväni, ei portteja!"
+    },
+    {
+      "Name": "Ingrid",
+      "Role": "postinkantaja",
+      "Look": {
+        "Body": "Tall",
+        "Skin": "Porcelain",
+        "Hair": "Bob",
+        "HairColor": "Blond",
+        "Hat": "Cap",
+        "Glasses": "Square",
+        "FacialHair": "None",
+        "Outfit": "Uniform",
+        "Cloth": "Sky",
+        "Trim": "Butter"
+      },
+      "Voice": "Alice",
+      "Manner": "Exact and brisk, counts everything, and always comes back to letters with too few stamps.",
+      "Confession": "",
+      "Offended": "Minäkö? En ole koskaan avannut mitään, mikä ei ole osoitettu minulle."
+    },
+    {
+      "Name": "Tobias",
+      "Role": "mehiläishoitaja",
+      "Look": {
+        "Body": "Sturdy",
+        "Skin": "Umber",
+        "Hair": "Short",
+        "HairColor": "Grey",
+        "Hat": "Straw",
+        "Glasses": "None",
+        "FacialHair": "Beard",
+        "Outfit": "Overalls",
+        "Cloth": "Leaf",
+        "Trim": "Butter"
+      },
+      "Voice": "Bill",
+      "Manner": "Slow and calm, long pauses, compares everything to bees, and asks what the bees would say.",
+      "Confession": "",
+      "Offended": "Minäkö? En. Mehiläiset olisivat kertoneet."
+    },
+    {
+      "Name": "Wilma",
+      "Role": "neuleopettaja",
+      "Look": {
+        "Body": "Small",
+        "Skin": "Honey",
+        "Hair": "Afro",
+        "HairColor": "Brown",
+        "Hat": "None",
+        "Glasses": "Round",
+        "FacialHair": "None",
+        "Outfit": "Jumper",
+        "Cloth": "Pink",
+        "Trim": "Teal"
+      },
+      "Voice": "Jessica",
+      "Manner": "Chatty and warm, starts in the middle of a story, and always comes back to how soft something is.",
+      "Confession": "No olkoon! Olin aitauksessa kello 10:30! Niillä näytti olevan niin lämmin kaiken sen villan alla, ja ne katsoivat minua!",
+      "Offended": "Minäkö? Laskin silmukoita! Nyt joudun aloittamaan alusta."
+    }
+  ],
+  "Things": [
+    {
+      "Name": "Pieni kyltti",
+      "Kind": "Note",
+      "Text": "Kyltti teehuoneen ovesta: «Teepannuhätä. Palaan pian.» Se laitettiin ovelle kello 10:30, eikä sisällä ollut ketään."
+    },
+    {
+      "Name": "Kuitti",
+      "Kind": "Receipt",
+      "Text": "Kuitti leipomosta, 11:30: yksi pulla, kaksi postimerkkiä, maksanut Ingrid."
+    },
+    {
+      "Name": "Palkintokuva",
+      "Kind": "Camera",
+      "Text": "Tämän kameran kuva on kello 11:00: Rufus navetassa kättelemässä vuohta."
+    }
+  ],
+  "Ending": "Wilma oli luvannut laamoille, että ne saavat katsoa hyppylinnaa, ja Wilma pitää lupauksensa. Kaikki neljä voivat hyvin, ja yksi niistä voitti kakun."
+}

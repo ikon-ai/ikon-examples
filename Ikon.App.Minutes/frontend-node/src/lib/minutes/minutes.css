@@ -1,0 +1,330 @@
+.minutes-colleague svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+.minutes-body {
+  transform-origin: 100px 190px;
+  animation: minutes-breathe 4.6s ease-in-out infinite;
+}
+
+.minutes-head {
+  transform-origin: 100px 140px;
+  transition: transform 0.5s ease;
+  animation: minutes-look 9s ease-in-out infinite;
+}
+
+.minutes-eyes {
+  transform-origin: 100px 82px;
+  animation: minutes-blink 4.7s linear infinite;
+}
+
+.minutes-mouth-open {
+  opacity: 0;
+  transform-origin: 100px 108px;
+}
+
+.minutes-colleague[data-talking='true'] .minutes-mouth-open {
+  opacity: 1;
+  animation: minutes-talk 0.62s ease-in-out infinite;
+}
+
+.minutes-colleague[data-talking='true'] .minutes-mouth {
+  opacity: 0;
+}
+
+.minutes-colleague[data-talking='true'] .minutes-head {
+  animation: minutes-nod 1.9s ease-in-out infinite;
+}
+
+.minutes-colleague[data-look='theo'] .minutes-body {
+  animation-delay: -1.4s;
+}
+
+.minutes-colleague[data-look='theo'] :is(.minutes-eyes, .minutes-head) {
+  animation-delay: -2.1s;
+}
+
+.minutes-colleague[data-look='ravi'] .minutes-body {
+  animation-delay: -2.9s;
+}
+
+.minutes-colleague[data-look='ravi'] :is(.minutes-eyes, .minutes-head) {
+  animation-delay: -3.6s;
+}
+
+@keyframes minutes-breathe {
+  50% {
+    transform: scaleY(1.012);
+  }
+}
+
+@keyframes minutes-look {
+  0%,
+  35%,
+  100% {
+    transform: rotate(0deg);
+  }
+  45%,
+  70% {
+    transform: rotate(2.4deg) translateX(1.5px);
+  }
+  80%,
+  95% {
+    transform: rotate(-2deg);
+  }
+}
+
+@keyframes minutes-nod {
+  0%,
+  100% {
+    transform: rotate(-1.6deg);
+  }
+  30% {
+    transform: rotate(1.8deg) translateY(1.5px);
+  }
+  65% {
+    transform: rotate(-0.6deg) translateY(-1.5px);
+  }
+}
+
+@keyframes minutes-blink {
+  0%,
+  94%,
+  100% {
+    transform: scaleY(1);
+  }
+  97% {
+    transform: scaleY(0.08);
+  }
+}
+
+@keyframes minutes-talk {
+  0%,
+  100% {
+    transform: scale(0.8, 0.35);
+  }
+  22% {
+    transform: scale(1, 1);
+  }
+  45% {
+    transform: scale(0.72, 0.6);
+  }
+  70% {
+    transform: scale(1.08, 0.8);
+  }
+}
+
+/* The bar with the buttons lies over the end of the table */
+[data-piece] {
+  scroll-margin: 24px 0 170px;
+}
+
+.minutes-words {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.minutes-gap {
+  display: inline;
+  padding: 0.08em 0.45em;
+  border: 0;
+  border-radius: 0.45em;
+  background: #ffe1a3;
+  color: #13212e;
+  font: inherit;
+  text-align: inherit;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+
+button.minutes-gap {
+  cursor: pointer;
+}
+
+button.minutes-gap:hover {
+  background: #ffd27a;
+}
+
+button.minutes-gap:focus-visible {
+  outline: 2px solid #13212e;
+  outline-offset: 2px;
+}
+
+/* An amount, a date or a time. Pressing it shows what was said */
+.minutes-said {
+  display: inline;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-align: inherit;
+  text-decoration: underline dotted #9fb4c4 1.5px;
+  text-underline-offset: 0.22em;
+  cursor: pointer;
+}
+
+.minutes-said:hover {
+  text-decoration: underline solid currentColor 1.5px;
+}
+
+.minutes-said:focus-visible {
+  outline: 2px solid #13212e;
+  outline-offset: 2px;
+  border-radius: 0.2em;
+}
+
+/* It can be read in two ways, so somebody has to look */
+.minutes-said[data-doubtful='true'] {
+  text-decoration: underline wavy #b26a00 1.5px;
+}
+
+.minutes-said[data-doubtful='true']::after {
+  content: 'check';
+  display: inline-block;
+  margin-left: 0.4em;
+  padding: 0 0.5em;
+  border-radius: 0.6em;
+  background: #ffe1a3;
+  color: #13212e;
+  font-size: 0.75em;
+  font-weight: 500;
+  line-height: 1.6;
+  text-decoration: none;
+}
+
+/* The shape of a text that hasn't been checked yet: bars in place of its words */
+[data-veiled='true'] {
+  color: transparent;
+  user-select: none;
+}
+
+[data-veiled='true'] .minutes-shape {
+  border-radius: 0.3em;
+  background: #dfe8ee;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+
+.minutes-caret {
+  display: inline-block;
+  width: 2px;
+  height: 1.05em;
+  margin-left: 2px;
+  vertical-align: -0.18em;
+  background: #13212e;
+  animation: minutes-caret 0.9s steps(2, jump-none) infinite;
+}
+
+.minutes-new {
+  color: inherit;
+  background: transparent;
+  border-radius: 0.25em;
+  animation: minutes-new 3.2s ease-out;
+}
+
+@keyframes minutes-caret {
+  to {
+    opacity: 0;
+  }
+}
+
+@keyframes minutes-new {
+  0%,
+  45% {
+    background: #d5e3ff;
+  }
+  100% {
+    background: transparent;
+  }
+}
+
+.minutes-rows {
+  overflow-x: auto;
+}
+
+.minutes-rows table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.minutes-rows :is(th, td) {
+  padding: 0.6rem 0.9rem 0.6rem 0;
+  text-align: start;
+  vertical-align: top;
+  line-height: 1.35;
+}
+
+.minutes-rows th {
+  padding-top: 0;
+  color: #51626f;
+  font-weight: 500;
+  font-size: 0.86em;
+}
+
+.minutes-rows td {
+  border-top: 1px solid #d3dee6;
+}
+
+.minutes-rows td:first-child {
+  font-weight: 600;
+}
+
+.minutes-rows td[data-new='true'] {
+  animation: minutes-cell 2.6s ease-out;
+}
+
+@keyframes minutes-cell {
+  0% {
+    background: #d5e3ff;
+    opacity: 0;
+  }
+  12%,
+  40% {
+    background: #d5e3ff;
+    opacity: 1;
+  }
+}
+
+.minutes-hands {
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.minutes-hand {
+  position: absolute;
+  top: 0;
+  left: 0;
+  transition: transform 70ms linear;
+}
+
+.minutes-hand span {
+  position: absolute;
+  top: 18px;
+  left: 14px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--hand);
+  color: #fff;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .minutes-colleague *,
+  .minutes-caret,
+  .minutes-rows td[data-new='true'] {
+    animation: none !important;
+  }
+
+  .minutes-hand {
+    transition: none;
+  }
+}

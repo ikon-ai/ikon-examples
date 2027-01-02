@@ -1,0 +1,13 @@
+# Both ways: a browser asks what time it is on the band's clock, and the server answers with the same message.
+type    = "HumClock"
+version = 1
+
+[namespaces]
+csharp     = "Ikon.App.Hum.Protocol"
+typescript = ""
+
+[fields]
+# The browser's own time, sent back as it came
+Sent = "float64"
+# Milliseconds on the band's clock
+Now  = "float64"

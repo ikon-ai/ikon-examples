@@ -1,0 +1,241 @@
+Response ID,Date,Segment,Region,Delivery days,Satisfaction,Would recommend
+1001,2026-07-01,New customer,West,1,4,7
+1002,2026-07-01,Regular,East,5,4,8
+1003,2026-07-02,Regular,South,5,4,4
+1004,2026-07-03,Trade account,North,4,4,7
+1005,2026-07-04,Regular,North,9,2,3
+1006,2026-07-04,Regular,South,3,4,5
+1007,2026-07-05,New customer,East,4,5,9
+1008,2026-07-06,Regular,West,1,5,10
+1009,2026-07-07,New customer,North,5,3,7
+1010,2026-07-07,Trade account,East,11,1,1
+1011,2026-07-08,New customer,South,4,4,7
+1012,2026-07-09,Trade account,West,7,2,5
+1013,2026-07-10,Regular,North,2,5,10
+1014,2026-07-10,New customer,North,2,5,9
+1015,2026-07-11,New customer,North,5,3,4
+1016,2026-07-12,New customer,West,3,4,8
+1017,2026-07-13,Trade account,South,6,2,4
+1018,2026-07-13,Regular,North,8,2,4
+1019,2026-07-14,Trade account,South,4,3,6
+1020,2026-07-15,Regular,West,3,4,8
+1021,2026-07-16,Trade account,South,7,3,6
+1022,2026-07-17,Regular,West,5,5,10
+1023,2026-07-17,Regular,West,6,4,6
+1024,2026-07-18,New customer,North,2,4,7
+1025,2026-07-19,Regular,North,2,5,10
+1026,2026-07-20,Trade account,South,7,3,5
+1027,2026-07-20,New customer,North,7,2,3
+1028,2026-07-21,Trade account,East,6,2,3
+1029,2026-07-22,New customer,East,4,3,6
+1030,2026-07-23,New customer,North,8,1,2
+1031,2026-07-23,Regular,South,7,3,4
+1032,2026-07-24,Regular,North,3,3,5
+1033,2026-07-25,New customer,South,4,3,7
+1034,2026-07-26,New customer,East,6,3,6
+1035,2026-07-26,Regular,West,6,4,5
+1036,2026-07-27,Regular,East,6,2,5
+1037,2026-07-28,New customer,East,4,4,9
+1038,2026-07-29,Regular,West,2,5,10
+1039,2026-07-29,Trade account,West,4,4,6
+1040,2026-07-30,Regular,West,6,3,4
+1041,2026-07-31,Regular,North,3,4,8
+1042,2026-08-01,Regular,South,4,3,6
+1043,2026-08-02,New customer,North,6,4,8
+1044,2026-08-02,Regular,West,6,4,8
+1045,2026-08-03,Regular,East,4,4,6
+1046,2026-08-04,Regular,East,6,5,9
+1047,2026-08-05,Regular,North,4,4,10
+1048,2026-08-05,Regular,North,4,5,8
+1049,2026-08-06,New customer,West,6,2,3
+1050,2026-08-07,Trade account,West,3,4,7
+1051,2026-08-08,New customer,East,3,5,8
+1052,2026-08-08,Regular,South,4,4,6
+1053,2026-08-09,Regular,South,7,3,4
+1054,2026-08-10,Trade account,East,9,2,3
+1055,2026-08-11,Regular,South,5,4,7
+1056,2026-08-11,Regular,East,1,4,7
+1057,2026-08-12,Regular,North,3,5,10
+1058,2026-08-13,New customer,South,6,4,8
+1059,2026-08-14,New customer,East,1,4,6
+1060,2026-08-14,Regular,South,1,5,8
+1061,2026-08-15,New customer,South,2,4,5
+1062,2026-08-16,Regular,North,1,5,10
+1063,2026-08-17,Regular,West,6,4,9
+1064,2026-08-18,Regular,East,1,5,10
+1065,2026-08-18,Trade account,South,3,4,9
+1066,2026-08-19,New customer,East,5,3,7
+1067,2026-08-20,New customer,West,2,4,5
+1068,2026-08-21,New customer,North,5,3,6
+1069,2026-08-21,Regular,North,4,3,5
+1070,2026-08-22,Regular,North,8,2,3
+1071,2026-08-23,New customer,West,3,4,9
+1072,2026-08-24,Regular,West,6,4,7
+1073,2026-08-24,Regular,East,4,5,9
+1074,2026-08-25,New customer,East,5,2,1
+1075,2026-08-26,Regular,West,1,5,8
+1076,2026-08-27,Trade account,North,8,3,3
+1077,2026-08-27,New customer,West,3,5,9
+1078,2026-08-28,New customer,South,4,4,10
+1079,2026-08-29,Regular,West,6,4,6
+1080,2026-08-30,New customer,North,1,5,9
+1081,2026-08-31,Regular,South,5,4,8
+1082,2026-08-31,New customer,South,1,5,7
+1083,2026-09-01,New customer,North,3,4,7
+1084,2026-09-02,New customer,North,3,5,10
+1085,2026-09-03,New customer,North,7,2,3
+1086,2026-09-03,Regular,North,7,4,8
+1087,2026-09-04,New customer,East,3,4,9
+1088,2026-09-05,New customer,South,4,4,8
+1089,2026-09-06,New customer,North,7,3,4
+1090,2026-09-06,New customer,East,2,5,9
+1091,2026-09-07,Trade account,East,6,2,4
+1092,2026-09-08,Regular,West,3,4,6
+1093,2026-09-09,Trade account,North,7,3,7
+1094,2026-09-09,Trade account,East,8,2,1
+1095,2026-09-10,New customer,West,1,5,10
+1096,2026-09-11,Regular,North,6,3,7
+1097,2026-09-12,Trade account,South,7,3,4
+1098,2026-09-12,Regular,North,1,5,10
+1099,2026-09-13,Trade account,South,8,2,1
+1100,2026-09-14,New customer,South,5,3,4
+1101,2026-09-15,New customer,East,6,4,7
+1102,2026-09-16,New customer,North,2,5,10
+1103,2026-09-16,New customer,North,2,5,8
+1104,2026-09-17,Regular,North,5,4,7
+1105,2026-09-18,New customer,South,1,4,9
+1106,2026-09-19,Regular,West,4,4,8
+1107,2026-09-19,Regular,East,3,5,10
+1108,2026-09-20,Regular,West,3,4,8
+1109,2026-09-21,New customer,South,4,4,8
+1110,2026-09-22,Regular,North,6,3,7
+1111,2026-09-22,New customer,East,6,4,7
+1112,2026-09-23,Regular,North,5,4,7
+1113,2026-09-24,Regular,South,5,4,10
+1114,2026-09-25,Trade account,West,6,3,6
+1115,2026-09-25,New customer,North,3,4,7
+1116,2026-09-26,Regular,East,4,5,10
+1117,2026-09-27,New customer,West,5,2,4
+1118,2026-09-28,New customer,West,5,4,6
+1119,2026-09-28,Regular,West,6,3,8
+1120,2026-09-29,New customer,North,2,3,6
+1121,2026-09-30,Regular,North,7,4,10
+1122,2026-10-01,New customer,East,3,4,10
+1123,2026-10-02,Trade account,North,6,3,4
+1124,2026-10-02,Trade account,North,10,1,0
+1125,2026-10-03,Regular,West,1,5,10
+1126,2026-10-04,Regular,South,2,5,9
+1127,2026-10-05,Regular,North,5,4,8
+1128,2026-10-05,New customer,North,1,5,9
+1129,2026-10-06,Regular,North,4,5,10
+1130,2026-10-07,Regular,South,5,4,7
+1131,2026-10-08,New customer,East,4,3,5
+1132,2026-10-08,New customer,West,5,3,4
+1133,2026-10-09,Trade account,South,8,2,3
+1134,2026-10-10,Regular,East,7,2,3
+1135,2026-10-11,New customer,West,6,4,7
+1136,2026-10-11,Trade account,West,8,2,5
+1137,2026-10-12,New customer,North,6,3,8
+1138,2026-10-13,New customer,South,6,3,6
+1139,2026-10-14,New customer,North,3,3,5
+1140,2026-10-14,New customer,East,2,4,7
+1141,2026-10-15,Trade account,West,9,1,0
+1142,2026-10-16,New customer,West,7,2,4
+1143,2026-10-17,Trade account,South,7,2,3
+1144,2026-10-18,New customer,East,4,4,6
+1145,2026-10-18,New customer,North,5,4,8
+1146,2026-10-19,Regular,East,5,4,9
+1147,2026-10-20,New customer,East,6,3,4
+1148,2026-10-21,Trade account,North,6,2,6
+1149,2026-10-21,Regular,West,5,4,7
+1150,2026-10-22,Regular,South,5,5,10
+1151,2026-10-23,New customer,West,4,3,3
+1152,2026-10-24,Trade account,East,9,3,7
+1153,2026-10-24,Regular,West,2,4,10
+1154,2026-10-25,New customer,North,3,5,10
+1155,2026-10-26,New customer,West,3,4,9
+1156,2026-10-27,Trade account,East,6,2,2
+1157,2026-10-27,Regular,East,6,3,6
+1158,2026-10-28,New customer,West,3,4,7
+1159,2026-10-29,Regular,South,3,4,8
+1160,2026-10-30,Regular,East,3,5,9
+1161,2026-10-31,Regular,South,6,3,4
+1162,2026-10-31,Regular,South,4,4,10
+1163,2026-11-01,Regular,West,5,2,4
+1164,2026-11-02,New customer,West,3,2,4
+1165,2026-11-03,Trade account,South,6,3,3
+1166,2026-11-03,New customer,North,6,3,5
+1167,2026-11-04,Regular,North,5,4,8
+1168,2026-11-05,New customer,South,6,2,3
+1169,2026-11-06,Regular,East,6,3,6
+1170,2026-11-06,New customer,East,1,3,6
+1171,2026-11-07,Regular,South,7,4,8
+1172,2026-11-08,Trade account,North,4,4,4
+1173,2026-11-09,Regular,South,7,4,9
+1174,2026-11-09,New customer,East,6,3,4
+1175,2026-11-10,Trade account,West,8,2,4
+1176,2026-11-11,New customer,East,4,3,7
+1177,2026-11-12,Regular,South,8,3,8
+1178,2026-11-12,New customer,West,3,4,6
+1179,2026-11-13,Regular,West,4,5,9
+1180,2026-11-14,Regular,East,4,4,8
+1181,2026-11-15,New customer,South,3,4,8
+1182,2026-11-16,Regular,North,3,4,6
+1183,2026-11-16,New customer,South,6,3,4
+1184,2026-11-17,New customer,West,8,3,4
+1185,2026-11-18,Regular,North,9,3,4
+1186,2026-11-19,New customer,East,3,4,10
+1187,2026-11-19,New customer,West,2,5,9
+1188,2026-11-20,New customer,South,8,1,1
+1189,2026-11-21,Regular,South,4,4,6
+1190,2026-11-22,Trade account,South,6,3,6
+1191,2026-11-22,Regular,South,5,4,7
+1192,2026-11-23,Trade account,North,8,2,1
+1193,2026-11-24,Regular,West,2,5,10
+1194,2026-11-25,New customer,North,8,2,4
+1195,2026-11-25,Trade account,South,4,3,6
+1196,2026-11-26,Regular,West,3,4,10
+1197,2026-11-27,Regular,South,4,5,10
+1198,2026-11-28,New customer,East,3,4,7
+1199,2026-11-28,Trade account,East,7,4,8
+1200,2026-11-29,Regular,North,3,5,8
+1201,2026-11-30,Trade account,South,7,3,5
+1202,2026-12-01,New customer,South,5,4,8
+1203,2026-12-02,Trade account,North,7,2,5
+1204,2026-12-02,Trade account,West,11,1,3
+1205,2026-12-03,New customer,South,2,5,10
+1206,2026-12-04,New customer,South,4,3,5
+1207,2026-12-05,New customer,West,4,3,8
+1208,2026-12-05,New customer,South,4,3,4
+1209,2026-12-06,New customer,West,3,3,6
+1210,2026-12-07,Regular,East,2,4,7
+1211,2026-12-08,Trade account,North,9,1,2
+1212,2026-12-08,New customer,South,3,3,6
+1213,2026-12-09,New customer,East,5,4,7
+1214,2026-12-10,Regular,North,7,4,7
+1215,2026-12-11,New customer,West,4,3,4
+1216,2026-12-11,Regular,South,4,4,7
+1217,2026-12-12,Regular,West,4,5,8
+1218,2026-12-13,Regular,North,2,3,8
+1219,2026-12-14,Regular,West,6,4,9
+1220,2026-12-14,New customer,East,5,3,4
+1221,2026-12-15,Trade account,South,6,4,10
+1222,2026-12-16,New customer,South,6,2,3
+1223,2026-12-17,New customer,South,4,4,9
+1224,2026-12-18,New customer,East,5,3,4
+1225,2026-12-18,Regular,East,3,5,10
+1226,2026-12-19,Regular,West,8,3,6
+1227,2026-12-20,Regular,North,4,4,7
+1228,2026-12-21,Regular,North,5,4,6
+1229,2026-12-21,Regular,West,5,3,5
+1230,2026-12-22,New customer,East,4,3,4
+1231,2026-12-23,Regular,North,4,3,7
+1232,2026-12-24,Trade account,South,3,4,6
+1233,2026-12-24,New customer,West,6,3,5
+1234,2026-12-25,Regular,North,3,4,10
+1235,2026-12-26,New customer,South,4,3,5
+1236,2026-12-27,New customer,North,7,3,5
+1237,2026-12-27,Trade account,West,7,2,3
+1238,2026-12-28,Trade account,South,6,3,5
+1239,2026-12-29,Trade account,East,5,3,4
+1240,2026-12-30,Regular,East,3,5,9

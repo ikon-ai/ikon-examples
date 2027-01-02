@@ -1,0 +1,33 @@
+R: 1
+A: value
+V: 1.049,00
+Q: Sandvall S5 laptop, 16 GB memory, 512 GB drive | 40 | 1.049,00
+C: Unit price, EUR excl. VAT
+B: unit
+T: once
+X: excl
+R: 1
+A: value
+V: 59,00
+Q: ServicePlus on-site support, per laptop per year | 40 | 59,00
+C: Unit price, EUR excl. VAT
+B: unit
+T: year
+X: excl
+R: 2
+A: none
+R: 3
+A: value
+V: 24
+Q: The warranty is 24 months
+R: 4
+A: value
+V: 16
+Q: Sandvall S5 laptop, 16 GB memory
+R: 5
+A: yes
+Q: With ServicePlus a technician repairs the laptop at your office on the next business day
+R: 6
+A: value
+V: 45
+Q: Payment terms: 45 days net

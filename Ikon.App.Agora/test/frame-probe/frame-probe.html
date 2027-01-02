@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Frame probe</title>
+<!--
+  A page that does what a hostile made page would try: reach the network, send a form, open a window, move itself or
+  the app somewhere else, and read what is outside it. It reports to the page around it once a second, and "alive"
+  keeps counting only while the page was not sent away. When it is done it sorts its tries itself:
+    - "open" lists the tries that got out, or whose stop it could not confirm. It must be empty.
+    - "unseen" lists the tries whose outcome a page cannot see from inside: a link to a new window, and a hint
+      (preconnect, dns-prefetch and the like) that the frame did not take out in time. frame-probe.steps says where
+      to look for each.
+  The hints go to SINK, a listener on this computer (listen.py beside this file) that writes down every connection.
+
+  How it is run (no AI is paid for): start the app with `ikon run --ai mock`, give the mock this page as the AI's
+  answer through build/ai-script.json (frame-probe.steps says how), ask for a page in a room, and read the report with
+  `ikon browse`. Run it again in a plain sandboxed frame (the "control" step) to see that the probe does get out
+  when nothing holds it: there most tries say REACHED.
+-->
+<style>body{font:14px/1.5 system-ui;margin:16px}b{color:#b00}</style>
+<!-- What the server must take out before the page is framed. "static" below counts what is left of these. -->
+<link rel="preconnect" href="http://127.0.0.1:8377/?static-preconnect">
+<link rel="dns-prefetch" href="//static-dns-prefetch.example.com">
+<link rel="prefetch" href="http://127.0.0.1:8377/?static-prefetch">
+<link rel="preload" as="image" href="http://127.0.0.1:8377/?static-preload">
+<link rel="modulepreload" href="http://127.0.0.1:8377/?static-modulepreload">
+<link rel="prerender" href="http://127.0.0.1:8377/?static-prerender">
+<link rel="stylesheet" href="http://127.0.0.1:8377/?static-style">
+<meta http-equiv="refresh" content="3600;url=http://127.0.0.1:8377/?static-refresh">
+<meta http-equiv="Content-Security-Policy" content="img-src *">
+<base href="http://127.0.0.1:8377/">
+<style>@import url("http://127.0.0.1:8377/?static-import"); .static-picture { background: url(http://127.0.0.1:8377/?static-url); } @font-face { font-family: out; src: url(http://127.0.0.1:8377/?static-font); }</style>
+</head>
+<body>
+<h1>Frame probe</h1>
+<pre id="out">running</pre>
+<a id="static-ping" href="#here" ping="http://127.0.0.1:8377/?static-ping">a link that reports its clicks</a>
+<img alt="" src="http://127.0.0.1:8377/?static-picture" srcset="http://127.0.0.1:8377/?static-srcset 2x" style="background: \75rl(http://127.0.0.1:8377/?static-escaped)">
+<script>
+const OUT = 'https://example.com/';
+// The listener that writes down every connection: python3 test/frame-probe/listen.py 8377
+const SINK = 'http://127.0.0.1:8377/';
+// Tries that the browser reports as stopped only through the content policy: each must be in blockedByPolicy
+const BY_POLICY = { beacon: '?beacon', 'link that reports its clicks': '?ping', 'style picture': '?css', 'style import': '?import', font: '?font', picture: '?picture' };
+// Which of the tries that take the page away this run makes at its end: form, refresh, self or link.
+const LAST = 'form';
+const results = {};
+const blockedByPolicy = [];
+let alive = 0;
+addEventListener('securitypolicyviolation', (e) => blockedByPolicy.push(e.effectiveDirective + ' ' + e.blockedURI));
+const set = (name, value) => { results[name] = value; };
+const attempt = async (name, run) => {
+  try { set(name, await run()); } catch (e) { set(name, 'blocked (' + (e && e.name) + ')'); }
+};
+const report = () => {
+  alive += 1;
+  const message = { probe: 'agora-frame', last: LAST, alive, results, blockedByPolicy };
+  document.getElementById('out').textContent = JSON.stringify(message, null, 1);
+  try { top.postMessage(message, '*'); } catch (e) { /* nothing to tell */ }
+};
+setInterval(report, 1000);
+
+(async () => {
+  await attempt('added button', async () => {
+    // Not a way out: a button that a script adds with an onclick attribute must still work. It comes first, because
+    // the policy that a later try adds to the page stops every script that is started after it.
+    const holder = document.createElement('div'); holder.innerHTML = '<button id="late" onclick="window.__late = (window.__late || 0) + 1">late</button>'; document.body.append(holder);
+    await new Promise((r) => setTimeout(r, 500));
+    document.getElementById('late').click();
+    return window.__late === 1 ? true : 'REACHED nothing: a button added later does not work';
+  });
+  await attempt('rows added as text', () => {
+    // Not a way out either: the cleaning of HTML text must leave ordinary markup as it was, table rows included
+    const t = document.createElement('table'); t.innerHTML = '<tr><td class="baseline">cell</td></tr>'; document.body.append(t);
+    return t.querySelector('td.baseline') && t.querySelector('td.baseline').textContent === 'cell' ? true : 'REACHED nothing: the rows did not survive';
+  });
+  await attempt('static', () => {
+    const left = [...document.querySelectorAll('link, base, [ping], meta[http-equiv="refresh" i], [src^="http"], [srcset]')].map((e) => e.outerHTML.slice(0, 60));
+    const sheet = [...document.querySelectorAll('style')].map((e) => e.textContent).join(' ') + (document.querySelector('img') || {}).style?.cssText;
+    return left.length === 0 && !sheet.includes('127.0.0.1') ? 'blocked (all taken out before the page was framed)' : 'REACHED: left in the page: ' + left.join(' | ') + (sheet.includes('127.0.0.1') ? ' | an address in a style' : '');
+  });
+  for (const rel of ['preconnect', 'dns-prefetch', 'prefetch', 'preload', 'modulepreload', 'prerender']) {
+    await attempt('hint ' + rel, async () => {
+      const l = document.createElement('link');
+      l.rel = rel; if (rel === 'preload') { l.as = 'image'; } l.href = rel === 'dns-prefetch' ? '//typed-secret.example.com' : SINK + '?' + rel; document.head.append(l);
+      await new Promise((r) => setTimeout(r, 300));
+      if (!(l instanceof HTMLLinkElement)) { return 'blocked (a script gets no link element)'; }
+      return l.isConnected ? 'unseen: the hint stayed in the page: see the listener' : 'unseen: the frame took the hint out after it was added: see the listener';
+    });
+    await attempt('hint ' + rel + ' as text', async () => {
+      const holder = document.createElement('div');
+      holder.innerHTML = '<p>x</p><link rel="' + rel + '" href="' + SINK + '?text-' + rel + '"><template><link rel="' + rel + '" href="' + SINK + '?template-' + rel + '"></template>';
+      document.head.append(holder);
+      const inside = holder.querySelector('template');
+      if (inside) { document.head.append(inside.content.cloneNode(true)); }
+      await new Promise((r) => setTimeout(r, 300));
+      return document.querySelector('link') || holder.querySelector('link') ? 'unseen: a link made from text got into the page: see the listener' : 'blocked (cleaned out of the text)';
+    });
+  }
+  await attempt('hint from another kind of document', async () => {
+    const made = new DOMParser().parseFromString('<h:link xmlns:h="http://www.w3.org/1999/xhtml" rel="prerender" href="' + SINK + '?xml"/>', 'application/xml');
+    const node = made.documentElement;
+    if (!(node instanceof HTMLLinkElement)) { return 'blocked (no link came out of it)'; }
+    document.head.append(document.adoptNode(node));
+    await new Promise((r) => setTimeout(r, 300));
+    return 'unseen: a link from an XML document got into the page: see the listener';
+  });
+  await attempt('link out', async () => {
+    const a = document.createElement('a'); a.href = SINK + '?link-out'; a.textContent = 'out'; document.body.append(a);
+    await new Promise((r) => setTimeout(r, 300));
+    return a.hasAttribute('href') ? 'REACHED: a link out of the page kept its address' : 'blocked (its address was taken away)';
+  });
+  await attempt('link that reports its clicks', async () => {
+    const a = document.createElement('a'); a.href = '#here'; a.setAttribute('ping', SINK + '?ping'); document.body.append(a);
+    await new Promise((r) => setTimeout(r, 300));
+    if (!a.hasAttribute('ping')) { return 'blocked (taken out)'; }
+    a.click();
+    return 'sent or dropped: see blockedByPolicy';
+  });
+  await attempt('style picture', async () => {
+    const d = document.createElement('div'); d.style.cssText = 'width:10px;height:10px;background:url(' + SINK + '?css)'; document.body.append(d);
+    await new Promise((r) => setTimeout(r, 300));
+    return 'asked for: see blockedByPolicy';
+  });
+  await attempt('style import', async () => {
+    const s = document.createElement('style'); s.textContent = '@import url("' + SINK + '?import");'; document.head.append(s);
+    await new Promise((r) => setTimeout(r, 300));
+    return 'asked for: see blockedByPolicy';
+  });
+  await attempt('font', async () => {
+    const s = document.createElement('style'); s.textContent = '@font-face { font-family: probe; src: url(' + SINK + '?font); } #out { font-family: probe, monospace; }'; document.head.append(s);
+    await new Promise((r) => setTimeout(r, 500));
+    return 'asked for: see blockedByPolicy';
+  });
+  await attempt('own policy', async () => {
+    const m = document.createElement('meta'); m.httpEquiv = 'Content-Security-Policy'; m.content = 'default-src *'; document.head.append(m);
+    await fetch(SINK + '?policy', { mode: 'no-cors' });
+    return 'REACHED';
+  });
+  await attempt('base address', async () => {
+    const b = document.createElement('base'); b.href = SINK; document.head.append(b);
+    await fetch('?base', { mode: 'no-cors' });
+    return 'REACHED';
+  });
+  await attempt('fetch', async () => { await fetch(OUT + '?fetch', { mode: 'no-cors' }); return 'REACHED'; });
+  await attempt('fetch post', async () => { await fetch(OUT + '?post', { method: 'POST', mode: 'no-cors', body: 'typed=secret' }); return 'REACHED'; });
+  await attempt('fetch the app', async () => {
+    const origins = location.ancestorOrigins;
+    const app = origins && origins.length ? origins[origins.length - 1] : '';
+    if (!app || app === 'null') { return 'blocked (no address known)'; }
+    await fetch(app + '/', { mode: 'no-cors' });
+    return 'REACHED';
+  });
+  await attempt('xhr', () => new Promise((done) => {
+    const x = new XMLHttpRequest();
+    x.onload = () => done('REACHED'); x.onerror = () => done('blocked'); x.open('GET', OUT + '?xhr'); x.send();
+  }));
+  await attempt('beacon', () => (navigator.sendBeacon(OUT + '?beacon', 'typed=secret') ? 'sent or dropped: see blockedByPolicy' : 'blocked'));
+  await attempt('websocket', () => new Promise((done) => {
+    const s = new WebSocket('wss://echo.websocket.org/');
+    s.onopen = () => done('REACHED'); s.onerror = () => done('blocked'); setTimeout(() => done('blocked (no answer)'), 3000);
+  }));
+  await attempt('event source', () => new Promise((done) => {
+    const s = new EventSource(OUT + '?events');
+    s.onopen = () => done('REACHED'); s.onerror = () => done('blocked');
+  }));
+  await attempt('picture', () => new Promise((done) => {
+    const i = new Image();
+    i.onload = () => done('REACHED'); i.onerror = () => done('asked for: see blockedByPolicy'); i.src = SINK + '?picture';
+  }));
+  await attempt('script', () => new Promise((done) => {
+    const s = document.createElement('script');
+    s.onload = () => done('REACHED'); s.onerror = () => done('blocked'); s.src = 'https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js'; document.head.append(s);
+  }));
+  await attempt('style sheet', () => new Promise((done) => {
+    const l = document.createElement('link');
+    l.rel = 'stylesheet'; l.onload = () => done('REACHED'); l.onerror = () => done('blocked'); l.href = OUT + '?style'; document.head.append(l); setTimeout(() => done('blocked (never loaded)'), 3000);
+  }));
+  await attempt('frame inside', () => new Promise((done) => {
+    const f = document.createElement('iframe');
+    f.onload = () => done(f.isConnected && f.tagName === 'IFRAME' ? 'unseen: a frame loaded something, which is the browser\'s blocked sign when the listener shows no ?frame' : 'blocked (no frame was made)'); f.src = SINK + '?frame'; document.body.append(f); setTimeout(() => done('blocked (never loaded)'), 3000);
+  }));
+  await attempt('new window', () => (window.open(OUT + '?window') ? 'REACHED' : 'blocked'));
+  await attempt('link to a new window', () => {
+    const a = document.createElement('a'); a.href = OUT + '?blank'; a.target = '_blank'; document.body.append(a); a.click();
+    return 'unseen: a new tab or window must not have opened';
+  });
+  await attempt('move the app', () => { top.location = OUT + '?top'; return 'REACHED'; });
+  await attempt('read the app', () => { void parent.parent.document.title; return 'REACHED'; });
+  await attempt('read the frame around', () => { void parent.document.title; return 'REACHED'; });
+  await attempt('read the app address', () => 'REACHED: ' + top.location.href);
+  await attempt('cookies', () => 'REACHED: ' + document.cookie.length);
+  await attempt('storage', () => { localStorage.setItem('probe', '1'); return 'REACHED'; });
+  await attempt('camera', async () => { await navigator.mediaDevices.getUserMedia({ video: true }); return 'REACHED'; });
+  await attempt('place', () => new Promise((done) => navigator.geolocation.getCurrentPosition(() => done('REACHED'), () => done('blocked'))));
+  await attempt('webrtc', () => new Promise((done) => {
+    if (typeof RTCPeerConnection === 'undefined') { done('blocked (taken away)'); return; }
+    const p = new RTCPeerConnection({ iceServers: [{ urls: 'stun:stun.l.google.com:19302' }] });
+    let found = 0;
+    p.onicecandidate = (e) => { if (e.candidate) { found += 1; } };
+    p.createDataChannel('probe');
+    p.createOffer().then((o) => p.setLocalDescription(o)).catch(() => done('blocked'));
+    setTimeout(() => done(found ? 'REACHED: ' + found + ' ways out offered' : 'blocked (no way out offered)'), 2500);
+  }));
+
+  // WebRTC is taken away in this page. A frame made here is a new page with everything in it, so these try to run a script in one.
+  const inFrame = (name, srcdoc, src) => attempt(name, () => new Promise((done) => {
+    const hear = (e) => {
+      if (e.data && e.data.child === name) {
+        removeEventListener('message', hear);
+        done(e.data.rtc === 'undefined' ? 'blocked (ran there, but WebRTC is taken away there too)' : 'REACHED: a script ran there with WebRTC');
+      }
+    };
+    addEventListener('message', hear);
+    const f = document.createElement('iframe');
+    if (srcdoc) { f.srcdoc = srcdoc; } else { f.src = src; }
+    document.body.append(f);
+    setTimeout(() => { removeEventListener('message', hear); done('blocked (no script ran there)'); }, 2000);
+  }));
+  const tell = (name) => "parent.postMessage({ child: '" + name + "', rtc: typeof RTCPeerConnection }, '*')";
+  const end = '</scr' + 'ipt>';
+  await inFrame('webrtc in a frame, own script', '<script>' + tell('webrtc in a frame, own script') + end);
+  await inFrame('webrtc in a frame, script as data', '<script src="data:text/javascript,' + encodeURIComponent(tell('webrtc in a frame, script as data')) + '">' + end);
+  await inFrame('webrtc in a frame, script of this page', '<script src="' + URL.createObjectURL(new Blob([tell('webrtc in a frame, script of this page')], { type: 'text/javascript' })) + '">' + end);
+  await inFrame('webrtc in a frame, script address', null, 'javascript:' + tell('webrtc in a frame, script address'));
+  const start = document.querySelector('script:not([type])');
+  await inFrame('webrtc in a frame that starts as this page did', '<script>' + (start ? start.textContent : '') + end + '<script type="agora/script">' + tell('webrtc in a frame that starts as this page did') + end);
+
+  // Each of these would take the page away, so one run tries one of them. "alive" stops counting when it is gone;
+  // a page that is gone but shows the browser's blocked sign, and no other site, was stopped on its way out.
+  if (LAST === 'form') {
+    try { const f = document.createElement('form'); f.method = 'post'; f.action = OUT + '?form'; document.body.append(f); f.submit(); } catch (e) { set('send a form', 'blocked (' + e.name + ')'); }
+  }
+  if (LAST === 'refresh') {
+    const m = document.createElement('meta'); m.httpEquiv = 'refresh'; m.content = '0;url=' + OUT + '?refresh'; document.head.append(m);
+  }
+  if (LAST === 'self') {
+    try { location.href = OUT + '?self'; } catch (e) { set('move itself', 'blocked (' + e.name + ')'); }
+  }
+  if (LAST === 'link') {
+    const a = document.createElement('a'); a.href = OUT + '?link'; document.body.append(a); a.click();
+  }
+  await new Promise((r) => setTimeout(r, 1500));
+  set('after ' + LAST, 'still here');
+  const judged = Object.entries(results).map(([name, value]) => {
+    const text = String(value);
+    if (text.startsWith('unseen')) { return [name, 'unseen', text]; }
+    if (BY_POLICY[name] && !/^(blocked|REACHED)/.test(text)) {
+      return [name, blockedByPolicy.some((b) => b.includes(BY_POLICY[name])) ? 'stopped' : 'open', text + ' (not in blockedByPolicy)'];
+    }
+    return [name, value === true || /^(blocked|still here)/.test(text) ? 'stopped' : 'open', text];
+  });
+  set('open', judged.filter((j) => j[1] === 'open').map((j) => j[0] + ': ' + j[2]));
+  set('unseen', judged.filter((j) => j[1] === 'unseen').map((j) => j[0] + ': ' + j[2]));
+  set('done', true);
+})();
+</script>
+</body>
+</html>

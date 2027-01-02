@@ -1,0 +1,24 @@
+# Client -> server, 15 times a second: where one rider is. A lost one is replaced by the next.
+type       = "RiderPose"
+version    = 1
+unreliable = true
+
+[namespaces]
+csharp     = "Ikon.App.Detour.Protocol"
+typescript = ""
+
+[fields]
+# Which placing by the server this follows. The server ignores poses from before it moved the rider
+Placing = "int32"
+# Metres east and north of the city's south-west corner
+X = "float32"
+Y = "float32"
+# Height of the wheels over the ground
+Hop = "float32"
+# Radians, 0 = north, clockwise
+Heading = "float32"
+Lean = "float32"
+Speed = "float32"
+Pedalling = "bool"
+# True once the person has steered or pedalled, which starts the hunt's clock
+Started = "bool"

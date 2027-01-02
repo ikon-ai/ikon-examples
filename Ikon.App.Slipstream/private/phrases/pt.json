@@ -1,0 +1,24 @@
+{
+  "times": ["segunda vez", "terceira vez", "quarta vez", "quinta vez", "sexta vez"],
+  "places": ["primeiro", "segundo", "terceiro", "quarto", "quinto", "sexto", "sétimo", "oitavo"],
+  "lines": {
+    "start": ["Largaram! {laps} voltas, e {a} sai na frente!", "Luzes apagadas, foi dada a largada! {a} lidera!", "Vai, vai, vai! Oito carros, {laps} voltas!"],
+    "lead": ["{a} assume a liderança!", "Temos novo líder! É {a}!", "{a} passa {b} e vai para primeiro!", "Aí está! {a} na frente!"],
+    "pass": ["{a} passa {b}!", "{a} acha o espaço, e {b} perde a posição!", "Que manobra! {a} ultrapassa {b}!", "{b} não segura! {a} já está em {place}!"],
+    "slingshot": ["Saiu do vácuo! {a} voa e deixa {b} para trás!", "Que impulso! {a} engole {b}!", "{a} usou o vácuo com perfeição!", "No vácuo, para o lado e tchau! {a} passa {b}!"],
+    "touch": ["Contato! {a} e {b}!", "Opa, eles se tocam! {a} e {b}, porta com porta!", "{a} e {b} trocam tinta!"],
+    "feud": ["Lá vão os dois de novo! {a} na frente de {b}!", "{a} e {b} não se largam!", "Já são {count} trocas entre eles! {a} na frente de {b}!"],
+    "crash": ["Ah, não! {a} no muro na curva {turn}!", "{a} roda! A curva {turn} não perdoa!", "Batida forte de {a} na curva {turn}!", "{a} perde o controle!"],
+    "crashAgain": ["{a} se perde na curva {turn}! {times} hoje!", "De novo a curva {turn}! {times} hoje para {a}!"],
+    "takeover": ["{a} entra na corrida!", "E aí vem {a}, direto para a ação!"],
+    "lastLap": ["Última volta! {a} lidera, e {b} tem trabalho!", "Falta uma volta! {a} na frente!"],
+    "lastLapClose": ["Última volta! {b} colado em {a}!", "Falta uma volta, e nada separa {a} e {b}!"],
+    "record": ["{a} acaba de fazer a melhor volta desta pista!", "Novo recorde da pista! {a}!"],
+    "win": ["Vitória de {a}! Que corrida!", "Cruza a linha, e {a} vence!", "É {a}! {a} ganha a corrida!"],
+    "winAgain": ["{a} vence de novo! {times} hoje!", "Vitória de {a}, {times} hoje!"],
+    "photo": ["Foto na chegada! {a} vence {b} por um triz!", "Lado a lado na linha! {a} ganha de {b} por nada!"],
+    "finish": ["{a} chega em {place}!", "E {a} cruza a linha em {place}!"],
+    "chase": ["{a} está logo atrás de {b}!", "{a} tem {b} na mira!", "{b}, olho no espelho! Aí vem {a}!", "Será que {a} acha um espaço para passar {b}?", "{a} está caçando {b}!"],
+    "alone": ["{a} na frente, com a pista livre!", "{b} precisa de algo especial para alcançar {a}!", "{a} vai embora de {b}!"]
+  }
+}

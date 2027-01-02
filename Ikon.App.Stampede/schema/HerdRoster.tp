@@ -1,0 +1,12 @@
+# Server to the big screens, at most twice a second while the herd changes: every animal with its team, kind
+# and the name to show. Phones never get it.
+type    = "HerdRoster"
+version = 1
+
+[namespaces]
+csharp     = "Ikon.App.Stampede.Protocol"
+typescript = ""
+
+[fields]
+# Packed by Wire.cs and read by wire.ts
+Data = "binary"

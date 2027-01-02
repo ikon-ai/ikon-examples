@@ -1,0 +1,12 @@
+# One page to the server: a big button or a key of a coach, or a cheer from the crowd.
+type    = "CoachInput"
+version = 1
+
+[namespaces]
+csharp     = "Ikon.App.Cornerman.Protocol"
+typescript = ""
+
+[fields]
+Corner  = "int32"
+# Command in Moves.cs, or -1 for a cheer
+Command = "int32"

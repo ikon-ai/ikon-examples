@@ -1,0 +1,96 @@
+.court {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  background: #ddbd8a;
+}
+
+.court canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+/* The photo, in a cream frame where the exhibit stands */
+.court-exhibit {
+  position: absolute;
+  object-fit: cover;
+  border: 5px solid #fff8e8;
+  border-radius: 3px;
+  box-shadow: 0 4px 10px rgba(40, 25, 10, 0.45);
+  background: #f7edd8;
+  transform: rotate(-1.5deg);
+  animation: court-exhibit-in 0.35s cubic-bezier(0.2, 1.4, 0.4, 1);
+}
+
+@keyframes court-exhibit-in {
+  from {
+    opacity: 0;
+    transform: rotate(8deg) scale(1.3);
+  }
+}
+
+.court-exhibit-tag {
+  position: absolute;
+  transform: translate(-50%, -60%) rotate(-3deg);
+  padding: 0.1em 0.7em;
+  background: #fff8e8;
+  color: #2b211a;
+  font-family: 'Permanent Marker', cursive;
+  font-size: clamp(10px, 1.6vw, 18px);
+  box-shadow: 0 1px 3px rgba(40, 25, 10, 0.35);
+  white-space: nowrap;
+}
+
+/* What is being said, on a strip of paper along the bottom of the stage */
+.court-words {
+  position: absolute;
+  left: 50%;
+  bottom: 2.5%;
+  transform: translateX(-50%) rotate(-0.4deg);
+  width: min(92%, 46rem);
+  padding: 0.55em 0.9em 0.65em;
+  background: #fff8e8;
+  color: #2b211a;
+  border: 2px dashed #c9a36b;
+  border-radius: 14px;
+  box-shadow: 0 6px 18px rgba(40, 25, 10, 0.35);
+  font-size: clamp(13px, 2.3vmin, 24px);
+  line-height: 1.25;
+  font-weight: 700;
+  text-align: center;
+  animation: court-words-in 0.18s ease-out;
+}
+
+.court-words-by {
+  display: inline-block;
+  margin-bottom: 0.25em;
+  padding: 0 0.6em;
+  border-radius: 999px;
+  font-family: 'Permanent Marker', cursive;
+  font-size: 0.72em;
+  font-weight: 400;
+  letter-spacing: 0.04em;
+}
+
+.court-words-text {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 4;
+  overflow: hidden;
+}
+
+@keyframes court-words-in {
+  from {
+    opacity: 0;
+    transform: translateX(-50%) translateY(10px) rotate(-0.4deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .court-words {
+    animation: none;
+  }
+}

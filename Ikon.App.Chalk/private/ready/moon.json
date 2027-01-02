@@ -1,0 +1,17 @@
+{
+  "Id": "moon", "Folder": "ready/moon", "Title": "Why doesn't the Moon fall down?", "Language": "en", "Level": "9 to 12",
+  "Simplified": "The real Moon is about thirty Earths away, and its path is a slightly squashed circle.",
+  "Later": "Remember the Moon, and why it doesn't fall? Show me again.",
+  "Steps": [
+    { "Board": "orbit distance=2.5 speed=0 star_name=\"Earth\" planet_name=\"Moon\" later=pull,speed,path\ntitle \"Why doesn't the Moon fall down?\"",
+      "Say": "Here's [star] the Earth, and here's [planet] the Moon. The Earth [pull] pulls on it, all the time. So why doesn't it come down? Well, if the Moon stood still, it would. [speed] Watch." },
+    { "Board": "", "Say": "But the Moon doesn't stand still. It flies sideways. [speed=0.8] If it's too slow, [path] it swings down close to the Earth. [speed=2] If it's much too fast, it leaves and never comes back.",
+      "Ask": "Give the Moon the right speed to go round in a circle.", "Goal": "roundness > 0.96 and roundness < 1.04",
+      "Hint": "Pull the arrow on the Moon. It should be longer than for the narrow path, and shorter than for the one that leaves.",
+      "Praise": "There it is. The Moon is falling, all the time. But it flies sideways so fast that it keeps missing the Earth." },
+    { "Board": "", "Say": "Now I move the Moon [distance=4] further out. The pull is weaker there, so it needs [speed=1] less speed to stay in its circle. That's why our Moon takes twenty-seven days to go round, and a satellite close to the Earth only ninety minutes.",
+      "Ask": "Bring the Moon close, and keep it in a circle.", "Goal": "distance < 2.1 and roundness > 0.95 and roundness < 1.05",
+      "Hint": "Drag the Moon in first. Then it needs more speed, because the pull is stronger there.",
+      "Praise": "Perfect. Closer in, the pull is stronger, so it has to fly faster to keep missing. Everything in space that goes round something does exactly this." }
+  ]
+}

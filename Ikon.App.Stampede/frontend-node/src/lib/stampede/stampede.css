@@ -1,0 +1,274 @@
+.herd-stage {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  outline: none;
+}
+
+.herd-pad {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  font-family: Archivo, 'Helvetica Neue', Arial, sans-serif;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.herd-pad h1,
+.herd-pad h2,
+.herd-pad b.herd-big {
+  font-family: 'Bowlby One', 'Arial Black', sans-serif;
+  font-weight: 400;
+  margin: 0;
+  line-height: 0.95;
+  text-transform: uppercase;
+}
+
+.herd-pad header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 112px 10px 16px;
+  min-height: 84px;
+}
+
+.herd-pad header img {
+  width: 76px;
+  height: 64px;
+  flex: none;
+  background: #fff7e3;
+  border: 3px solid #2b1d14;
+  box-shadow: 3px 3px 0 #2b1d14;
+  padding: 2px 4px;
+}
+
+.herd-pad header div {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.herd-pad header strong {
+  font-family: 'Bowlby One', 'Arial Black', sans-serif;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 1.05;
+  text-transform: uppercase;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.herd-pad header span {
+  font-size: 15px;
+  font-weight: 800;
+  opacity: 0.85;
+}
+
+.herd-pad main {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  padding: 8px 20px 28px;
+  text-align: center;
+}
+
+.herd-pad p {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 800;
+  line-height: 1.25;
+}
+
+.herd-pad .herd-quiet {
+  font-size: 16px;
+  font-weight: 700;
+  opacity: 0.85;
+}
+
+.herd-pad h1 {
+  font-size: 52px;
+}
+
+.herd-pad h2 {
+  font-size: 34px;
+}
+
+.herd-pad b.herd-big {
+  font-size: 110px;
+  display: block;
+}
+
+.herd-seal {
+  width: 250px;
+  height: 250px;
+  border-radius: 50%;
+  background: #fff7e3;
+  border: 6px solid #2b1d14;
+  box-shadow: 6px 6px 0 #2b1d14;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.herd-seal img {
+  width: 196px;
+  height: 165px;
+}
+
+/* The slider of the run: the whole track is the control, and the puck sits where the thumb is */
+.herd-slide {
+  position: relative;
+  flex: 1;
+  width: 150px;
+  min-height: 200px;
+  border: 6px solid #2b1d14;
+  background: #fff7e3;
+  box-shadow: 6px 6px 0 #2b1d14;
+}
+
+.herd-slide::before {
+  content: '';
+  position: absolute;
+  left: 12px;
+  right: 12px;
+  top: 50%;
+  height: 4px;
+  margin-top: -2px;
+  background: #2b1d14;
+  opacity: 0.35;
+}
+
+.herd-slide i {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 112px;
+  height: 112px;
+  margin: -56px 0 0 -56px;
+  border-radius: 50%;
+  border: 6px solid #2b1d14;
+  box-shadow: 4px 4px 0 #2b1d14;
+  will-change: transform;
+}
+
+.herd-slide span {
+  position: absolute;
+  left: 0;
+  right: 0;
+  font-family: 'Bowlby One', 'Arial Black', sans-serif;
+  font-size: 22px;
+  color: #2b1d14;
+  opacity: 0.5;
+  pointer-events: none;
+}
+
+.herd-slide span:first-of-type {
+  top: 10px;
+}
+
+.herd-slide span:last-of-type {
+  bottom: 10px;
+}
+
+.herd-way {
+  font: inherit;
+  font-size: 15px;
+  font-weight: 800;
+  color: #2b1d14;
+  background: #fff7e3;
+  border: 3px solid #2b1d14;
+  box-shadow: 3px 3px 0 #2b1d14;
+  padding: 8px 14px;
+}
+
+/* The one big button of the rope, the beat and the muster */
+.herd-press {
+  position: relative;
+  width: min(78vw, 46vh);
+  height: min(78vw, 46vh);
+  border-radius: 50%;
+  border: 8px solid #2b1d14;
+  background: #fff7e3;
+  color: #2b1d14;
+  box-shadow: 8px 8px 0 #2b1d14;
+  font-family: 'Bowlby One', 'Arial Black', sans-serif;
+  font-size: 54px;
+  text-transform: uppercase;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  touch-action: none;
+}
+
+.herd-press[data-down='true'] {
+  transform: translate(6px, 6px);
+  box-shadow: 2px 2px 0 #2b1d14;
+  background: #2b1d14;
+  color: #fff7e3;
+}
+
+.herd-press i {
+  position: absolute;
+  inset: -8px;
+  border-radius: 50%;
+  border: 8px solid #2b1d14;
+  pointer-events: none;
+  opacity: 0;
+  will-change: transform, opacity;
+}
+
+.herd-meter {
+  position: relative;
+  width: 100%;
+  height: 30px;
+  border: 4px solid #2b1d14;
+  background: #fff7e3;
+}
+
+.herd-meter i {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  background: #2b1d14;
+}
+
+.herd-meter u {
+  position: absolute;
+  top: -8px;
+  bottom: -8px;
+  width: 6px;
+  margin-left: -3px;
+  background: #2b1d14;
+}
+
+.herd-rope u {
+  width: 22px;
+  height: 22px;
+  top: 50%;
+  margin: -11px 0 0 -11px;
+  bottom: auto;
+  border-radius: 50%;
+}
+
+.herd-ends {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  margin-top: -12px;
+  font-size: 14px;
+  font-weight: 800;
+  text-transform: uppercase;
+  opacity: 0.9;
+}

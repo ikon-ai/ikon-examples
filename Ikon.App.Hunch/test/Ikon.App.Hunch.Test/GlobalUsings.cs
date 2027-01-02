@@ -1,0 +1,9 @@
+global using System.Globalization;
+global using System.IO.Compression;
+global using System.Text;
+global using System.Text.RegularExpressions;
+global using ExcelDataReader;
+global using ExcelDataReader.Exceptions;
+global using Microsoft.Data.Sqlite;
+global using SQLitePCL;
+global using Xunit;

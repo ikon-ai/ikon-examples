@@ -1,0 +1,16 @@
+# A press on a pad: from the one who pressed to the server, and on to everybody else, who hear it one bar later.
+type    = "HumTap"
+version = 1
+
+[namespaces]
+csharp     = "Ikon.App.Hum.Protocol"
+typescript = ""
+
+[fields]
+Player = "int32"
+Pad    = "int32"
+# Milliseconds on the band's clock at which the others play it
+At     = "float64"
+Loud   = "float64"
+# The client who pressed, filled in by the server
+Who    = "int32"

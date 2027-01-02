@@ -1,0 +1,697 @@
+/* The look of branding/brand.md. The same colours are in the theme in FootnoteApp.cs */
+.fn {
+  --fn-room: #eef1ef;
+  --fn-paper: #ffffff;
+  --fn-ink: #17211e;
+  --fn-soft: #5e6b66;
+  --fn-faint: #94a09b;
+  --fn-rule: #dce2df;
+  --fn-wash: #e3e8e5;
+  --fn-marker: #d9f24b;
+  --fn-marker-soft: #eef8b4;
+  --fn-sans: 'Geist', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --fn-mono: 'Geist Mono', ui-monospace, 'SF Mono', Menlo, monospace;
+  background: var(--fn-room);
+  color: var(--fn-ink);
+  font-family: var(--fn-sans);
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: auto minmax(0, 1fr);
+  overflow: hidden;
+}
+
+/* What went wrong lies over the page, so that it shows whichever view a phone is on */
+.fn-alert {
+  position: absolute;
+  top: 60px;
+  left: 50%;
+  z-index: 20;
+  width: min(520px, calc(100% - 24px));
+  transform: translateX(-50%);
+}
+
+.fn-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  height: 56px;
+  padding: 0 20px 0 24px;
+}
+
+.fn-brand {
+  font: 600 19px/1 var(--fn-sans);
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+}
+
+.fn-brand sup {
+  display: inline-grid;
+  place-items: center;
+  width: 16px;
+  height: 16px;
+  margin-left: 2px;
+  border-radius: 5px;
+  background: var(--fn-marker);
+  font: 600 10px/1 var(--fn-mono);
+  letter-spacing: 0;
+  vertical-align: 9px;
+}
+
+.fn-top-actions {
+  min-width: 0;
+}
+
+.fn-sides {
+  display: none;
+}
+
+.fn-room {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) clamp(380px, 33vw, 480px);
+  min-height: 0;
+}
+
+/* The document */
+.fn-doc {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: auto minmax(0, 1fr);
+  min-width: 0;
+  min-height: 0;
+}
+
+.fn-shelf {
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-height: 44px;
+  padding: 0 24px;
+}
+
+.fn-tabs {
+  display: flex;
+  gap: 4px;
+  min-width: 0;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.fn-tabs::-webkit-scrollbar {
+  display: none;
+}
+
+.fn-tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  flex: none;
+  max-width: 240px;
+  height: 32px;
+  padding: 0 12px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--fn-soft);
+  font: 500 13.5px/1 var(--fn-sans);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  cursor: pointer;
+  transition: background-color 0.15s, color 0.15s;
+}
+
+.fn-tab:hover {
+  color: var(--fn-ink);
+  background: var(--fn-wash);
+}
+
+.fn-tab.is-on {
+  color: var(--fn-ink);
+  background: var(--fn-paper);
+  box-shadow: 0 0 0 1px var(--fn-rule);
+}
+
+.fn-tab-dot {
+  width: 7px;
+  height: 7px;
+  flex: none;
+  border-radius: 2px;
+  background: var(--fn-marker);
+  box-shadow: 0 0 0 1px rgba(23, 33, 30, 0.25);
+}
+
+.fn-switch,
+.fn-sides {
+  flex: none;
+  padding: 3px;
+  border-radius: 999px;
+  background: var(--fn-wash);
+}
+
+.fn-switch {
+  display: inline-flex;
+}
+
+.fn-switch button,
+.fn-sides button {
+  height: 26px;
+  padding: 0 11px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--fn-soft);
+  font: 500 12.5px/1 var(--fn-sans);
+  cursor: pointer;
+}
+
+.fn-switch button.is-on,
+.fn-sides button.is-on {
+  background: var(--fn-paper);
+  color: var(--fn-ink);
+  box-shadow: 0 1px 2px rgba(23, 33, 30, 0.12);
+}
+
+.fn-shelf-tools {
+  margin-left: auto;
+  flex: none;
+}
+
+.fn-doc-scroll {
+  min-height: 0;
+  overflow-y: auto;
+  padding: 6px 24px 80px;
+  scroll-padding: 120px 0;
+  overscroll-behavior: contain;
+}
+
+.fn-paper {
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+.fn-sheet {
+  position: relative;
+  margin-bottom: 14px;
+  padding: 56px 72px 60px;
+  border-radius: 14px;
+  background: var(--fn-paper);
+  box-shadow: 0 0 0 1px rgba(23, 33, 30, 0.05), 0 12px 32px -20px rgba(23, 33, 30, 0.25);
+  content-visibility: auto;
+  contain-intrinsic-size: auto 900px;
+}
+
+.fn-pageno {
+  position: absolute;
+  top: 22px;
+  right: 28px;
+  color: var(--fn-faint);
+  font: 500 11px/1 var(--fn-mono);
+}
+
+.fn .fn-para,
+.fn .fn-heading {
+  margin: 0;
+  font-family: var(--fn-sans);
+  color: var(--fn-ink);
+}
+
+.fn .fn-para {
+  font-size: 16px;
+  line-height: 1.68;
+  letter-spacing: -0.003em;
+}
+
+.fn .fn-para + .fn-para {
+  margin-top: 0.85em;
+}
+
+.fn .fn-heading {
+  margin-top: 1.9em;
+  margin-bottom: 0.55em;
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1.35;
+  letter-spacing: -0.012em;
+}
+
+.fn-sheet > .fn-heading:first-of-type,
+.fn-pageno + .fn-heading {
+  margin-top: 0;
+}
+
+.fn-sheet:first-child > .fn-heading:first-of-type {
+  font-size: 30px;
+  font-weight: 600;
+  line-height: 1.15;
+  letter-spacing: -0.03em;
+  margin-bottom: 0.5em;
+}
+
+/* The words of a footnote. At rest they are underlined in marker; lit, the marker is drawn over them once */
+.fn-mark {
+  color: inherit;
+  background-color: transparent;
+  background-image: linear-gradient(var(--fn-marker), var(--fn-marker));
+  background-repeat: no-repeat;
+  background-position: 0 100%;
+  background-size: 100% 2px;
+  border-radius: 2px;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+  cursor: pointer;
+  scroll-margin: 140px 0;
+}
+
+.fn-mark.is-lit {
+  background-size: 100% 100%;
+  padding: 2px 0;
+  animation: fn-draw 0.55s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+
+@keyframes fn-draw {
+  from {
+    background-size: 0% 100%;
+  }
+  to {
+    background-size: 100% 100%;
+  }
+}
+
+.fn-sup {
+  display: inline-grid;
+  place-items: center;
+  min-width: 15px;
+  height: 15px;
+  margin-right: 3px;
+  padding: 0 3px;
+  border-radius: 4px;
+  background: var(--fn-ink);
+  color: #fff;
+  font: 600 9.5px/1 var(--fn-mono);
+  vertical-align: 5px;
+}
+
+.fn-reading,
+.fn-writing {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--fn-soft);
+  font: 400 14px/1.4 var(--fn-sans);
+}
+
+.fn-reading {
+  justify-content: center;
+  height: 60%;
+}
+
+.fn-dot {
+  width: 9px;
+  height: 9px;
+  flex: none;
+  border-radius: 3px;
+  background: var(--fn-ink);
+  animation: fn-beat 1.1s ease-in-out infinite;
+}
+
+@keyframes fn-beat {
+  0%,
+  100% {
+    transform: scale(0.7);
+    opacity: 0.55;
+  }
+  50% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.fn-skeleton {
+  height: 12px;
+  margin-bottom: 16px;
+  border-radius: 6px;
+  background: var(--fn-wash);
+}
+
+/* The answer */
+.fn-answer {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: minmax(0, 1fr) auto;
+  min-height: 0;
+  min-width: 0;
+  margin: 0 12px 12px 0;
+  border-radius: 20px;
+  background: #f8faf9;
+  box-shadow: 0 0 0 1px rgba(23, 33, 30, 0.06);
+}
+
+.fn-answer-scroll {
+  min-height: 0;
+  overflow-y: auto;
+  padding: 30px 28px 20px;
+  overscroll-behavior: contain;
+}
+
+.fn-composer {
+  min-width: 0;
+  padding: 10px 14px 14px;
+}
+
+.fn .fn-question {
+  margin: 0 0 20px;
+  font: 600 25px/1.2 var(--fn-sans);
+  letter-spacing: -0.028em;
+  text-wrap: balance;
+  color: var(--fn-ink);
+}
+
+.fn .fn-quiet {
+  margin: 0;
+  color: var(--fn-soft);
+  font: 400 14.5px/1.55 var(--fn-sans);
+}
+
+.fn .fn-sentence {
+  margin: 0;
+  padding: 7px 10px;
+  margin-inline: -10px;
+  border-radius: 10px;
+  font: 400 16.5px/1.55 var(--fn-sans);
+  letter-spacing: -0.006em;
+  color: var(--fn-ink);
+  cursor: pointer;
+  transition: background-color 0.2s;
+  animation: fn-arrive 0.35s ease-out both;
+}
+
+.fn .fn-sentence:hover {
+  background: rgba(23, 33, 30, 0.04);
+}
+
+.fn .fn-sentence.is-lit {
+  background: var(--fn-marker-soft);
+}
+
+@keyframes fn-arrive {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.fn-chip {
+  display: inline-grid;
+  place-items: center;
+  min-width: 19px;
+  height: 19px;
+  margin-left: 6px;
+  padding: 0 4px;
+  border: 0;
+  border-radius: 6px;
+  background: var(--fn-ink);
+  color: #fff;
+  font: 600 11px/1 var(--fn-mono);
+  vertical-align: 3px;
+  cursor: pointer;
+  transition: transform 0.15s, background-color 0.15s, color 0.15s;
+}
+
+.fn-chip:hover {
+  transform: scale(1.12);
+}
+
+.fn-chip.is-lit {
+  background: var(--fn-marker);
+  color: var(--fn-ink);
+  box-shadow: 0 0 0 1px rgba(23, 33, 30, 0.35);
+}
+
+.fn-chip:focus-visible,
+.fn-note:focus-visible,
+.fn-tab:focus-visible,
+.fn-switch button:focus-visible,
+.fn-sides button:focus-visible {
+  outline: 2px solid var(--fn-ink);
+  outline-offset: 2px;
+}
+
+.fn-nothing-line {
+  margin: 0 0 8px;
+  font: 500 20px/1.3 var(--fn-sans);
+  letter-spacing: -0.02em;
+}
+
+.fn-writing {
+  margin: 14px 0 0;
+}
+
+.fn .fn-refused {
+  margin: 18px 0 0;
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: var(--fn-wash);
+  color: var(--fn-ink);
+  font: 400 13px/1.5 var(--fn-sans);
+}
+
+.fn-notes {
+  display: grid;
+  gap: 2px;
+  margin: 22px 0 0;
+  padding: 14px 0 0;
+  border-top: 1px solid var(--fn-rule);
+  list-style: none;
+}
+
+.fn-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  width: 100%;
+  padding: 7px 8px;
+  margin-inline: -8px;
+  border: 0;
+  border-radius: 10px;
+  background: transparent;
+  color: var(--fn-ink);
+  text-align: left;
+  cursor: pointer;
+}
+
+.fn-note:hover {
+  background: rgba(23, 33, 30, 0.04);
+}
+
+.fn-note-no {
+  display: inline-grid;
+  place-items: center;
+  flex: none;
+  min-width: 19px;
+  height: 19px;
+  margin-top: 1px;
+  border-radius: 6px;
+  background: var(--fn-ink);
+  color: #fff;
+  font: 600 11px/1 var(--fn-mono);
+}
+
+.fn-note.is-lit .fn-note-no,
+.fn-passage.is-lit .fn-note-no {
+  background: var(--fn-marker);
+  color: var(--fn-ink);
+  box-shadow: 0 0 0 1px rgba(23, 33, 30, 0.35);
+}
+
+.fn-note-text {
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+}
+
+.fn-note-where {
+  color: var(--fn-ink);
+  font: 500 12.5px/1.4 var(--fn-sans);
+  font-variant-numeric: tabular-nums;
+}
+
+/* The number of a footnote never stands alone at the beginning of a line */
+.fn-last {
+  white-space: nowrap;
+}
+
+.fn-note-quote {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  color: var(--fn-soft);
+  font: 400 13px/1.45 var(--fn-sans);
+}
+
+.fn-tools {
+  margin-top: 16px;
+}
+
+.fn-tools:empty {
+  display: none;
+}
+
+.fn-empty .fn-question {
+  margin-bottom: 8px;
+}
+
+/* An answer that somebody shared: the quoted words stand where the document would */
+.fn-reader,
+.fn-alone {
+  min-height: 0;
+  overflow-y: auto;
+  padding: 24px 20px 80px;
+}
+
+.fn-reader-column {
+  max-width: 680px;
+  margin: 0 auto;
+}
+
+.fn-alone {
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: 4px;
+  text-align: center;
+}
+
+.fn-alone .fn-question {
+  margin-bottom: 6px;
+}
+
+.fn-label {
+  margin: 34px 0 12px;
+  color: var(--fn-soft);
+  font: 500 11.5px/1 var(--fn-mono);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.fn-passage {
+  margin-bottom: 10px;
+  padding: 18px 22px 20px;
+  border-radius: 14px;
+  background: var(--fn-paper);
+  box-shadow: 0 0 0 1px rgba(23, 33, 30, 0.05);
+  scroll-margin: 100px 0;
+}
+
+.fn-passage-head {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-bottom: 10px;
+}
+
+.fn-passage .fn-para {
+  font-size: 15px;
+  color: var(--fn-soft);
+}
+
+.fn-passage .fn-mark {
+  color: var(--fn-ink);
+  cursor: default;
+}
+
+@media (max-width: 899px) {
+  .fn {
+    grid-template-rows: auto auto minmax(0, 1fr);
+  }
+
+  .fn-top {
+    height: 52px;
+    padding: 0 10px 0 16px;
+  }
+
+  .fn-sides {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    margin: 0 12px 8px;
+  }
+
+  .fn-sides button {
+    height: 30px;
+    font-size: 13px;
+  }
+
+  .fn-room {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .fn[data-side='answer'] .fn-doc,
+  .fn[data-side='doc'] .fn-answer {
+    display: none;
+  }
+
+  .fn-answer {
+    margin: 0 8px 8px;
+  }
+
+  .fn-answer-scroll {
+    padding: 22px 20px 16px;
+  }
+
+  .fn-composer {
+    padding: 8px 10px 10px;
+  }
+
+  .fn .fn-question {
+    font-size: 22px;
+  }
+
+  .fn-shelf {
+    flex-wrap: wrap;
+    padding: 0 12px 6px;
+    gap: 4px 8px;
+  }
+
+  .fn-shelf-tools {
+    width: 100%;
+    padding: 0 4px;
+  }
+
+  .fn-doc-scroll {
+    padding: 6px 8px 60px;
+  }
+
+  .fn-sheet {
+    padding: 44px 22px 36px;
+    border-radius: 12px;
+  }
+
+  .fn-pageno {
+    top: 16px;
+    right: 18px;
+  }
+
+  .fn-sheet:first-child > .fn-heading:first-of-type {
+    font-size: 25px;
+  }
+
+  .fn-reader,
+  .fn-alone {
+    padding: 12px 12px 60px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fn-mark.is-lit,
+  .fn .fn-sentence,
+  .fn-dot {
+    animation: none;
+  }
+}

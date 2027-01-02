@@ -1,0 +1,251 @@
+.doodle-meadow {
+  display: block;
+  width: 100%;
+  height: 100%;
+  touch-action: manipulation;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.doodle-pad {
+  display: flex;
+  gap: 14px;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  font-family: var(--font-body, 'Patrick Hand', cursive);
+  color: #2b2a33;
+}
+
+.doodle-pad-sheet {
+  flex: 1;
+  min-width: 0;
+  min-height: 0;
+  display: grid;
+  place-items: center;
+}
+
+.doodle-pad-sheet canvas {
+  max-width: 100%;
+  max-height: 100%;
+  aspect-ratio: 4 / 3;
+  background: #fff;
+  border-radius: 4px;
+  box-shadow:
+    0 2px 0 rgba(43, 42, 51, 0.1),
+    0 12px 28px rgba(43, 42, 51, 0.22);
+  touch-action: none;
+  cursor: crosshair;
+}
+
+/* Room at the top for the dialog's close button */
+.doodle-pad-tools {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  width: 190px;
+  flex-shrink: 0;
+  padding-top: 30px;
+}
+
+.doodle-pad-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.doodle-pen,
+.doodle-tip,
+.doodle-starter,
+.doodle-word,
+.doodle-go,
+.doodle-shutter {
+  border: 0;
+  cursor: pointer;
+  font: inherit;
+  color: inherit;
+}
+
+.doodle-pen {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  box-shadow: inset 0 -3px 0 rgba(0, 0, 0, 0.18);
+  transition: transform 0.12s;
+}
+
+.doodle-pen[aria-pressed='true'] {
+  transform: scale(1.18);
+  outline: 3px solid #2b2a33;
+  outline-offset: 2px;
+}
+
+.doodle-rubber {
+  background: #f7c9cf;
+  border-radius: 8px;
+}
+
+.doodle-tip {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #ede5d0;
+  display: grid;
+  place-items: center;
+}
+
+.doodle-tip i {
+  display: block;
+  border-radius: 50%;
+  background: #2b2a33;
+}
+
+.doodle-tip[aria-pressed='true'] {
+  outline: 3px solid #2b2a33;
+}
+
+.doodle-word {
+  height: 40px;
+  padding: 0 14px;
+  border-radius: 999px;
+  background: #ede5d0;
+  font-size: 18px;
+}
+
+.doodle-word:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+
+.doodle-starter {
+  width: 54px;
+  height: 54px;
+  padding: 4px;
+  border-radius: 6px;
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(43, 42, 51, 0.2);
+  transform: rotate(-3deg);
+}
+
+.doodle-starter:nth-child(even) {
+  transform: rotate(3deg);
+}
+
+.doodle-starter img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.doodle-go {
+  margin-top: auto;
+  height: 56px;
+  border-radius: 999px;
+  background: #e8452c;
+  color: #fffdf6;
+  font-family: var(--font-heading, 'Gochi Hand', cursive);
+  font-size: 22px;
+  box-shadow: 0 4px 0 rgba(43, 42, 51, 0.25);
+}
+
+.doodle-go:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+
+/* Why a drawing or a picture was not taken, on the sheet or the camera that sent it */
+.doodle-refused {
+  margin: auto 0 0;
+  padding: 8px 12px;
+  border-radius: 10px;
+  background: #fffdf6;
+  color: #2b2a33;
+  font-size: 17px;
+  line-height: 1.25;
+  box-shadow: inset 0 0 0 2px #e8452c;
+}
+
+.doodle-refused + .doodle-go {
+  margin-top: 8px;
+}
+
+@media (max-width: 720px) {
+  .doodle-pad {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .doodle-pad-tools {
+    width: 100%;
+    gap: 8px;
+    padding-top: 0;
+  }
+
+  .doodle-pad-sheet {
+    padding-top: 26px;
+  }
+
+  .doodle-pen {
+    width: 32px;
+    height: 32px;
+  }
+
+  .doodle-go {
+    margin-top: 2px;
+    height: 50px;
+  }
+}
+
+.doodle-camera {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  overflow: hidden;
+  border-radius: 6px;
+  background: #2b2a33;
+  font-family: var(--font-body, 'Patrick Hand', cursive);
+}
+
+/* All of what the camera sees is shown, because all of it is sent */
+.doodle-camera video {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.doodle-camera-hint {
+  position: absolute;
+  inset: 12px 0 auto;
+  margin: 0;
+  text-align: center;
+  font-size: 20px;
+  color: #fffdf6;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.6);
+}
+
+.doodle-camera-hint.doodle-refused {
+  inset: 12px 12px auto;
+  margin: 0;
+  color: #2b2a33;
+  text-shadow: none;
+}
+
+.doodle-shutter {
+  position: absolute;
+  left: 50%;
+  bottom: 18px;
+  width: 74px;
+  height: 74px;
+  margin-left: -37px;
+  border-radius: 50%;
+  background: #e8452c;
+  border: 5px solid #fffdf6;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.4);
+}
+
+.doodle-shutter:disabled {
+  opacity: 0.5;
+  cursor: default;
+}

@@ -1,0 +1,146 @@
+{
+  "people": [
+    { "name": "Maja", "look": "maja" },
+    { "name": "Theo", "look": "theo" },
+    { "name": "Ravi", "look": "ravi" }
+  ],
+  "steps": [
+    {
+      "who": "Maja", "seconds": 3.77,
+      "say": "The forty chairs for Hotel Linden are late. We should write and tell them.",
+      "work": [
+        {
+          "name": "letter",
+          "move": { "do": "write", "form": "text", "text": "Letter to Hotel Linden" },
+          "body": "Dear Hotel Linden,\n\nYour forty chairs are late, and we are sorry.\n\n[What do we offer them?]\n\nKind regards,\nMaja"
+        }
+      ]
+    },
+    {
+      "who": "Maja", "seconds": 1.87,
+      "say": "And put our three options in a table.",
+      "work": [
+        {
+          "name": "options",
+          "move": { "do": "write", "form": "table", "text": "Three options" },
+          "rows": [["Option", "Ready", "Price"], ["[Which three?]", "", ""]]
+        }
+      ]
+    },
+    {
+      "who": "Theo", "seconds": 1.98,
+      "say": "We can wait two weeks for the green fabric.",
+      "work": [
+        {
+          "name": "options",
+          "move": { "do": "change" },
+          "rows": [["Option", "Ready", "Price"], ["Wait for the green fabric", "In two weeks", ""]]
+        }
+      ]
+    },
+    {
+      "who": "Theo", "seconds": 2.67,
+      "say": "Or use the grey one. We have that here.",
+      "work": [
+        {
+          "name": "options",
+          "move": { "do": "change" },
+          "rows": [["Option", "Ready", "Price"], ["Wait for the green fabric", "In two weeks", ""], ["Use the grey one", "Now", ""]]
+        }
+      ]
+    },
+    {
+      "who": "Theo", "seconds": 1.92,
+      "say": "Or send twenty now, and twenty later.",
+      "work": [
+        {
+          "name": "options",
+          "move": { "do": "change" },
+          "rows": [["Option", "Ready", "Price"], ["Wait for the green fabric", "In two weeks", ""], ["Use the grey one", "Now", ""], ["Send twenty now, twenty later", "Half now", ""]]
+        }
+      ]
+    },
+    {
+      "who": "Ravi", "seconds": 3.17,
+      "say": "Grey is nine hundred cheaper. The other two cost the same.",
+      "work": [
+        {
+          "name": "options",
+          "move": { "do": "change" },
+          "rows": [["Option", "Ready", "Price"], ["Wait for the green fabric", "In two weeks", "The same"], ["Use the grey one", "Now", "Nine hundred cheaper"], ["Send twenty now, twenty later", "Half now", "The same"]]
+        }
+      ]
+    },
+    {
+      "who": "Maja", "seconds": 4.1,
+      "say": "They chose green for a reason. Let's send twenty now, and twenty later."
+    },
+    {
+      "who": "Theo", "seconds": 0.83,
+      "say": "Yes, let's do that.",
+      "work": [
+        {
+          "name": "decision",
+          "move": { "do": "decide", "text": "Send twenty chairs now and twenty later, all in green" }
+        },
+        {
+          "name": "letter",
+          "move": { "do": "change" },
+          "body": "Dear Hotel Linden,\n\nYour forty chairs are late, and we are sorry.\n\nWe can send twenty of them now. The other twenty follow on [Which day?].\n\nKind regards,\nMaja"
+        }
+      ]
+    },
+    {
+      "who": "Ravi", "seconds": 1.4,
+      "say": "I'll book the van for Wednesday.",
+      "work": [
+        { "name": "van", "move": { "do": "assign", "text": "Book the van", "who": "Ravi", "when": "Wednesday" } }
+      ]
+    },
+    {
+      "who": "Ravi", "seconds": 3.64,
+      "say": "No, wait, Thursday. Wednesday is my daughter's school play.",
+      "work": [
+        { "name": "van", "move": { "do": "change", "when": "Thursday" } }
+      ]
+    },
+    {
+      "who": "Theo", "seconds": 0.99,
+      "say": "Is she the tree again?",
+      "agree": ["decision"]
+    },
+    {
+      "who": "Ravi", "seconds": 1.29,
+      "say": "She is a very good tree.",
+      "agree": ["decision", "options"]
+    },
+    {
+      "who": "Maja", "seconds": 1.32,
+      "say": "Minutes, what's still open?",
+      "agree": ["decision"]
+    },
+    {
+      "who": "", "seconds": 2.89,
+      "say": "One thing. The day the other twenty chairs arrive."
+    },
+    {
+      "who": "Theo", "seconds": 1.41,
+      "say": "The seventeenth of January.",
+      "work": [
+        {
+          "name": "letter",
+          "move": { "do": "change" },
+          "body": "Dear Hotel Linden,\n\nYour forty chairs are late, and we are sorry.\n\nWe can send twenty of them now. The other twenty follow on the seventeenth of January.\n\nKind regards,\nMaja"
+        }
+      ]
+    },
+    {
+      "who": "Maja", "seconds": 1.81,
+      "say": "Good. I'll send the letter today.",
+      "agree": ["letter"],
+      "work": [
+        { "name": "send", "move": { "do": "assign", "text": "Send the letter", "who": "Maja", "when": "today" } }
+      ]
+    }
+  ]
+}

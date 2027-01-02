@@ -1,0 +1,12 @@
+type = "ChalkHand"
+version = 1
+unreliable = true
+doc = "Where somebody's hand is, as a share of the board's width and height."
+
+[namespaces]
+csharp = "Chalk.Protocol"
+
+[fields]
+Hand = "int32"
+X = "float32"
+Y = "float32"

@@ -1,0 +1,96 @@
+# Supply Agreement
+
+between Kestrelby Components ("the Buyer") and Ondrava Packaging ("the Supplier")
+
+Agreement number KC-OP-2026-014, signed on 12 January 2026
+
+## 1. Subject of the agreement
+
+1.1 The Supplier manufactures and delivers corrugated transport packaging to the Buyer according to the specifications in Annex A. This agreement sets out the terms for every order that the Buyer places during its term.
+
+1.2 The Buyer does not promise to buy a minimum quantity. The forecast that the Buyer sends each quarter is a plan and not an order.
+
+## 2. Term
+
+2.1 This agreement begins on 1 February 2026 and runs for an initial term of three years.
+
+2.2 After the initial term the agreement is renewed for one year at a time, unless either party gives written notice at least six months before the end of the current term.
+
+## 3. Orders and delivery
+
+3.1 The Buyer places orders in writing through its purchasing system. The Supplier confirms each order within two working days. An order that is not refused within that time counts as accepted.
+
+3.2 The standard lead time is 15 working days from the confirmation of the order. The parties may agree a shorter lead time for an express order, for which the Supplier may charge a surcharge of up to 12% of the order value.
+
+3.3 Deliveries are made DAP to the Buyer's plant at Harrow Lane, on working days between 07:00 and 15:00. The Supplier announces each delivery at least 24 hours before it arrives.
+## 4. Late delivery
+
+4.1 If a delivery arrives later than the agreed delivery date, the Supplier pays a penalty of 0.5% of the value of the late goods for each working day of delay, up to a maximum of 10% of that value.
+
+4.2 If a delivery is more than 20 working days late, the Buyer may cancel the order concerned without cost and buy the goods elsewhere. The Supplier then bears the difference in price.
+
+4.3 No penalty is due when the delay is caused by force majeure under clause 12, or by the Buyer changing the order after it was confirmed.
+
+## 5. Prices
+
+5.1 The prices in Annex B are fixed until 31 January 2027. They include packing and delivery to the Buyer's plant and exclude value added tax.
+
+5.2 After that date prices may be adjusted once a year, on 1 February. An increase may not be greater than the change in the paper price index named in Annex B over the previous 12 months, and never greater than 4% in one year.
+
+5.3 The Supplier announces a price change in writing at least 90 days before it takes effect.
+
+## 6. Payment
+
+6.1 The Supplier sends an invoice after each delivery. Invoices are paid within 45 days of the date on which the Buyer receives a correct invoice.
+
+6.2 If the Buyer pays within 14 days, it may deduct a discount of 2% from the invoice amount.
+
+6.3 Interest on late payment is 8% a year on the amount that is overdue.
+## 7. Quality
+
+7.1 The goods meet the specifications in Annex A and are free from defects in material and workmanship. The Supplier keeps a quality system certified to ISO 9001 for the whole term.
+
+7.2 The Buyer inspects each delivery within 10 working days and reports visible defects in writing within that time. Defects that could not be seen at the inspection are reported within 10 working days of their discovery.
+
+7.3 The Supplier replaces defective goods within seven working days of the report, at its own cost, or refunds their price if the Buyer prefers.
+
+7.4 If more than 3% of the units in a delivery are defective, the Buyer may reject the whole delivery.
+
+## 8. Warranty
+
+8.1 The warranty period is 12 months from the date of delivery.
+
+## 9. Liability
+
+9.1 Each party's total liability under this agreement in a contract year is limited to the total value of the orders placed in the previous 12 months.
+
+9.2 This limit does not apply to damage caused on purpose or by gross negligence, or to injury to people.
+
+## 10. Confidentiality
+
+10.1 Each party keeps the other's drawings, prices and forecasts confidential during the term and for five years after it ends.
+
+10.2 The Supplier may not name the Buyer as a customer in its marketing without the Buyer's written consent.
+## 11. Audits and sustainability
+
+11.1 The Buyer may audit the Supplier's production site once a year, on 10 working days' notice, during ordinary working hours.
+
+11.2 At least 80% of the fibre in the goods is recycled. The Supplier reports the share for the past year by 31 March of each year.
+
+## 12. Force majeure
+
+12.1 Neither party is liable for a failure caused by an event beyond its reasonable control, such as a natural disaster, war, or an order of a public authority. A strike limited to the party's own staff is not such an event.
+
+12.2 The party affected tells the other within five working days. If the event lasts longer than 60 days, either party may end the orders affected.
+
+## 13. Ending the agreement
+
+13.1 Either party may end this agreement with immediate effect if the other party commits a serious breach and does not put it right within 30 days of a written warning.
+
+13.2 The Buyer may also end this agreement on three months' notice if the Supplier delivers late three times within any period of six months.
+
+13.3 Orders confirmed before the agreement ends are still delivered and paid for.
+
+## 14. Law and disputes
+
+14.1 The parties first try to settle a dispute by talks between their managing directors within 30 days. If that fails, the dispute is settled by arbitration with one arbitrator, in English.

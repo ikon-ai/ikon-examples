@@ -1,0 +1,9 @@
+type = "ChalkHello"
+version = 1
+doc = "A page asks what is on the board now."
+
+[namespaces]
+csharp = "Chalk.Protocol"
+
+[fields]
+Board = "int32"

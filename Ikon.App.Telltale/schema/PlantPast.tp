@@ -1,0 +1,16 @@
+# Server -> one page, when it opens, comes back or a shift begins: the readings before now, a minute at a time.
+type    = "PlantPast"
+version = 1
+
+[namespaces]
+csharp     = "Ikon.App.Telltale.Protocol"
+typescript = ""
+
+[fields]
+Shift = "int32"
+# The tick of the first row
+First = "int32"
+# True in the first message of a run. The page then drops the readings from before the first row
+IsFirst = "bool"
+# Rows of readings, each as in PlantBeat, oldest first
+Readings = "binary"

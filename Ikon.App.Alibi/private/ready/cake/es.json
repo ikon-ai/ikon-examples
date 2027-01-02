@@ -1,0 +1,159 @@
+{
+  "Id": "es-cake",
+  "Language": "es",
+  "Title": "La tarta hueca",
+  "Happened": "A las 3:00, en la despensa, alguien se comió todo el centro de la tarta de boda.",
+  "Picture": "rooms/cake.jpg",
+  "Plot": {
+    "Culprit": 0,
+    "Scene": 1,
+    "Time": 2,
+    "Places": 4,
+    "Paths": [
+      [
+        2,
+        1,
+        1,
+        2
+      ],
+      [
+        0,
+        2,
+        3,
+        0
+      ],
+      [
+        3,
+        3,
+        2,
+        0
+      ]
+    ],
+    "Lies": [
+      {
+        "Suspect": 0,
+        "Time": 2,
+        "Place": 3
+      },
+      {
+        "Suspect": 1,
+        "Time": 2,
+        "Place": 0
+      }
+    ],
+    "Proofs": [
+      {
+        "Time": 1,
+        "Place": 1,
+        "Who": 0
+      },
+      {
+        "Time": 0,
+        "Place": 0,
+        "Who": 1
+      },
+      {
+        "Time": 2,
+        "Place": 0,
+        "Who": null
+      }
+    ],
+    "Touchy": [
+      2,
+      2,
+      2
+    ]
+  },
+  "Times": [
+    "2:00",
+    "2:30",
+    "3:00",
+    "3:30"
+  ],
+  "Places": [
+    "Invernadero",
+    "Despensa",
+    "Terraza",
+    "Bodega"
+  ],
+  "Suspects": [
+    {
+      "Name": "Dotty",
+      "Role": "tía abuela",
+      "Look": {
+        "Body": "Small",
+        "Skin": "Porcelain",
+        "Hair": "Bun",
+        "HairColor": "White",
+        "Hat": "Flowers",
+        "Glasses": "Round",
+        "FacialHair": "None",
+        "Outfit": "Dress",
+        "Cloth": "Plum",
+        "Trim": "Butter"
+      },
+      "Voice": "Lily",
+      "Manner": "Sweet and grand, calls everybody dear, and always comes back to how long she has waited for a slice of cake.",
+      "Confession": "¡Ay, bueno, cariño! Estuve en la despensa a las 3:00. ¡Solo quería ver si el centro estaba tan jugoso como decían!",
+      "Offended": "¿Yo? ¿A mi edad? Estoy muy dolida, cariño."
+    },
+    {
+      "Name": "Marvin",
+      "Role": "padrino de boda",
+      "Look": {
+        "Body": "Tall",
+        "Skin": "Bronze",
+        "Hair": "Curly",
+        "HairColor": "Black",
+        "Hat": "None",
+        "Glasses": "None",
+        "FacialHair": "Moustache",
+        "Outfit": "Suit",
+        "Cloth": "Teal",
+        "Trim": "Butter"
+      },
+      "Voice": "Will",
+      "Manner": "Nervous and terribly polite, apologises to furniture, and always comes back to the speech he has to give.",
+      "Confession": "¡Está bien, está bien! A las 3:00 estaba en la bodega, ensayando mi discurso de boda para los pepinillos. ¡Fueron un público maravilloso!",
+      "Offended": "¿Yo? Lo siento mucho, pero no. Perdón. No."
+    },
+    {
+      "Name": "Pilar",
+      "Role": "florista",
+      "Look": {
+        "Body": "Round",
+        "Skin": "Honey",
+        "Hair": "Long",
+        "HairColor": "Brown",
+        "Hat": "None",
+        "Glasses": "None",
+        "FacialHair": "None",
+        "Outfit": "Apron",
+        "Cloth": "Poppy",
+        "Trim": "Cream"
+      },
+      "Voice": "Matilda",
+      "Manner": "Blunt and quick, judges everybody by the plant they would be, and always comes back to her peonies.",
+      "Confession": "",
+      "Offended": "¿Yo? Ni siquiera me gusta la tarta. Me gustan las peonías."
+    }
+  ],
+  "Things": [
+    {
+      "Name": "Foto",
+      "Kind": "Photo",
+      "Text": "Una foto de Dotty montando guardia junto a la tarta en la despensa. El reloj de detrás marca las 2:30."
+    },
+    {
+      "Name": "Libro de visitas",
+      "Kind": "Book",
+      "Text": "El libro de visitas del invernadero. La última línea es de las 2:00: «Marvin. Saludó a un limón.»"
+    },
+    {
+      "Name": "Nota de la puerta",
+      "Kind": "Note",
+      "Text": "Una nota de la puerta del invernadero: «Suelo recién fregado. ¡Cerrado a las 3:00 y sin nadie dentro!»"
+    }
+  ],
+  "Ending": "A Dotty le prometen el primer trozo en cada boda desde que tenía nueve años, y nunca se lo han dado. Esta vez empezó por el centro, para que nadie se diera cuenta."
+}

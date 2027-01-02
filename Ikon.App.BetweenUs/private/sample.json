@@ -1,0 +1,258 @@
+{
+ "en": [
+  "Good morning. How can I help you?",
+  "Good morning. I have an appointment at 10:30.",
+  "Thank you. May I see your ID card, please?",
+  "Here you are. Where do I go?",
+  "Room 4, on the second floor. The lift is on your left.",
+  "Thank you very much."
+ ],
+ "es": [
+  "Buenos días. ¿En qué puedo ayudarle?",
+  "Buenos días. Tengo una cita a las 10:30.",
+  "Gracias. ¿Me permite su documento de identidad, por favor?",
+  "Aquí tiene. ¿Adónde voy?",
+  "A la sala 4, en la segunda planta. El ascensor está a su izquierda.",
+  "Muchas gracias."
+ ],
+ "fi": [
+  "Hyvää huomenta. Kuinka voin auttaa?",
+  "Hyvää huomenta. Minulla on aika klo 10:30.",
+  "Kiitos. Saisinko nähdä henkilötodistuksenne?",
+  "Tässä, olkaa hyvä. Minne minun tulee mennä?",
+  "Huoneeseen 4, toiseen kerrokseen. Hissi on vasemmalla.",
+  "Paljon kiitoksia."
+ ],
+ "ar": [
+  "صباح الخير. كيف يمكنني مساعدتك؟",
+  "صباح الخير. لدي موعد في الساعة 10:30.",
+  "شكراً لك. هل يمكنني رؤية بطاقة هويتك، من فضلك؟",
+  "تفضل. إلى أين أتوجه؟",
+  "الغرفة 4، في الطابق الثاني. المصعد على يسارك.",
+  "شكراً جزيلاً لك."
+ ],
+ "ja": [
+  "おはようございます。ご用件をお伺いします。",
+  "おはようございます。10:30に予約しています。",
+  "ありがとうございます。身分証を拝見できますか？",
+  "どうぞ。どちらへ行けばよいですか？",
+  "2階の4号室です。エレベーターは左手にございます。",
+  "どうもありがとうございます。"
+ ],
+ "id": [
+  "Selamat pagi. Ada yang bisa saya bantu?",
+  "Selamat pagi. Saya ada janji temu pukul 10:30.",
+  "Terima kasih. Boleh saya lihat kartu identitas Anda?",
+  "Ini dia. Ke mana saya harus pergi?",
+  "Ruang 4, di lantai dua. Lift ada di sebelah kiri Anda.",
+  "Terima kasih banyak."
+ ],
+ "ms": [
+  "Selamat pagi. Boleh saya bantu anda?",
+  "Selamat pagi. Saya ada janji temu pada 10:30.",
+  "Terima kasih. Boleh saya lihat kad pengenalan anda?",
+  "Ini dia. Ke mana saya perlu pergi?",
+  "Bilik 4, di tingkat dua. Lif berada di sebelah kiri anda.",
+  "Terima kasih banyak."
+ ],
+ "bg": [
+  "Добро утро. С какво мога да ви помогна?",
+  "Добро утро. Имам час в 10:30.",
+  "Благодаря ви. Може ли личната ви карта, моля?",
+  "Заповядайте. Накъде да отида?",
+  "Кабинет 4, на втория етаж. Асансьорът е вляво.",
+  "Много ви благодаря."
+ ],
+ "cs": [
+  "Dobrý den. Jak vám mohu pomoci?",
+  "Dobrý den. Mám schůzku na 10:30.",
+  "Děkuji. Mohu vidět váš doklad totožnosti, prosím?",
+  "Tady je. Kam mám jít?",
+  "Místnost 4, ve druhém patře. Výtah je po vaší levici.",
+  "Děkuji mnohokrát."
+ ],
+ "da": [
+  "Godmorgen. Hvad kan jeg hjælpe Dem med?",
+  "Godmorgen. Jeg har en aftale kl. 10:30.",
+  "Tak. Må jeg se Deres id-kort?",
+  "Værsgo. Hvor skal jeg gå hen?",
+  "Lokale 4 på anden sal. Elevatoren er til venstre for Dem.",
+  "Mange tak."
+ ],
+ "de": [
+  "Guten Morgen. Wie kann ich Ihnen helfen?",
+  "Guten Morgen. Ich habe einen Termin um 10:30.",
+  "Vielen Dank. Darf ich bitte Ihren Ausweis sehen?",
+  "Bitte sehr. Wo muss ich hin?",
+  "Zimmer 4, im zweiten Stock. Der Aufzug ist zu Ihrer Linken.",
+  "Vielen Dank."
+ ],
+ "el": [
+  "Καλημέρα σας. Πώς μπορώ να σας εξυπηρετήσω;",
+  "Καλημέρα σας. Έχω ένα ραντεβού στις 10:30.",
+  "Ευχαριστώ. Μπορώ να δω την ταυτότητά σας, παρακαλώ;",
+  "Ορίστε. Πού πρέπει να πάω;",
+  "Δωμάτιο 4, στον δεύτερο όροφο. Το ασανσέρ βρίσκεται στα αριστερά σας.",
+  "Σας ευχαριστώ πολύ."
+ ],
+ "fil": [
+  "Magandang umaga po. Paano ko po kayo matutulungan?",
+  "Magandang umaga po. May appointment po ako sa 10:30.",
+  "Salamat po. Maaari ko po bang makita ang inyong ID?",
+  "Ito po. Saan po ako pupunta?",
+  "Sa Room 4 po, sa ikalawang palapag. Nasa kaliwa ninyo ang elevator.",
+  "Maraming salamat po."
+ ],
+ "fr": [
+  "Bonjour. Comment puis-je vous aider ?",
+  "Bonjour. J'ai un rendez-vous à 10:30.",
+  "Merci. Puis-je voir votre pièce d'identité, s'il vous plaît ?",
+  "Voilà. Où dois-je aller ?",
+  "Bureau 4, au deuxième étage. L'ascenseur est sur votre gauche.",
+  "Merci beaucoup."
+ ],
+ "hr": [
+  "Dobro jutro. Kako Vam mogu pomoći?",
+  "Dobro jutro. Imam termin u 10:30.",
+  "Hvala Vam. Mogu li dobiti Vašu osobnu iskaznicu, molim?",
+  "Izvolite. Kamo trebam ići?",
+  "Soba 4, na drugom katu. Dizalo je s Vaše lijeve strane.",
+  "Puno Vam hvala."
+ ],
+ "it": [
+  "Buongiorno. Come posso aiutarla?",
+  "Buongiorno. Ho un appuntamento alle 10:30.",
+  "Grazie. Posso vedere il suo documento d'identità, per favore?",
+  "Ecco a lei. Dove devo andare?",
+  "Stanza 4, al secondo piano. L'ascensore è sulla sinistra.",
+  "La ringrazio molto."
+ ],
+ "hu": [
+  "Jó reggelt! Miben segíthetek?",
+  "Jó reggelt! Időpontom van 10:30-ra.",
+  "Köszönöm. Elkérhetem a személyi igazolványát?",
+  "Tessék, itt van. Hová kell mennem?",
+  "A 4-es szobába, a második emeleten. A lift balra található.",
+  "Nagyon szépen köszönöm."
+ ],
+ "nl": [
+  "Goedemorgen. Hoe kan ik u helpen?",
+  "Goedemorgen. Ik heb een afspraak om 10:30.",
+  "Dank u wel. Mag ik uw identiteitsbewijs zien, alstublieft?",
+  "Alstublieft. Waar moet ik naartoe?",
+  "Kamer 4, op de tweede verdieping. De lift is aan uw linkerhand.",
+  "Hartelijk dank."
+ ],
+ "no": [
+  "God morgen. Hva kan jeg hjelpe deg med?",
+  "God morgen. Jeg har en avtale klokken 10:30.",
+  "Takk. Kan jeg få se legitimasjon?",
+  "Vær så god. Hvor skal jeg gå?",
+  "Rom 4, i andre etasje. Heisen er på venstre side.",
+  "Tusen takk."
+ ],
+ "pl": [
+  "Dzień dobry. W czym mogę pomóc?",
+  "Dzień dobry. Mam wizytę na 10:30.",
+  "Dziękuję. Czy mogę prosić o dowód tożsamości?",
+  "Proszę bardzo. Dokąd mam się udać?",
+  "Pokój 4, na drugim piętrze. Winda jest po lewej stronie.",
+  "Bardzo dziękuję."
+ ],
+ "pt": [
+  "Bom dia. Como posso ajudar?",
+  "Bom dia. Tenho um agendamento às 10:30.",
+  "Obrigado. Posso ver o seu documento de identificação, por favor?",
+  "Aqui está. Para onde devo ir?",
+  "Sala 4, no segundo andar. O elevador fica à sua esquerda.",
+  "Muito obrigado."
+ ],
+ "ro": [
+  "Bună dimineața. Cu ce vă pot ajuta?",
+  "Bună dimineața. Am o programare la 10:30.",
+  "Vă mulțumesc. Îmi puteți arăta actul de identitate, vă rog?",
+  "Poftiți. Unde trebuie să merg?",
+  "Camera 4, la etajul doi. Liftul este în stânga dumneavoastră.",
+  "Vă mulțumesc frumos."
+ ],
+ "ru": [
+  "Доброе утро. Чем я могу вам помочь?",
+  "Доброе утро. У меня запись на 10:30.",
+  "Спасибо. Покажите, пожалуйста, ваше удостоверение личности.",
+  "Вот, пожалуйста. Куда мне пройти?",
+  "Кабинет 4, на втором этаже. Лифт слева от вас.",
+  "Большое спасибо."
+ ],
+ "sk": [
+  "Dobrý deň. Ako vám môžem pomôcť?",
+  "Dobrý deň. Mám termín o 10:30.",
+  "Ďakujem. Môžem vidieť váš doklad totožnosti, prosím?",
+  "Nech sa páči. Kam mám ísť?",
+  "Miestnosť 4 na druhom poschodí. Výťah je po vašej ľavici.",
+  "Ďakujem pekne."
+ ],
+ "sv": [
+  "God morgon. Vad kan jag hjälpa till med?",
+  "God morgon. Jag har en tid klockan 10:30.",
+  "Tack. Kan jag få se din legitimation?",
+  "Varsågod. Vart ska jag gå?",
+  "Rum 4, på andra våningen. Hissen finns till vänster.",
+  "Tack så mycket."
+ ],
+ "vi": [
+  "Xin chào. Tôi có thể giúp gì cho bạn?",
+  "Xin chào. Tôi có lịch hẹn lúc 10:30.",
+  "Cảm ơn bạn. Cho tôi xem thẻ căn cước được không?",
+  "Của bạn đây. Tôi cần đi đâu?",
+  "Phòng 4, ở tầng hai. Thang máy ở bên trái của bạn.",
+  "Cảm ơn bạn rất nhiều."
+ ],
+ "tr": [
+  "Günaydın. Size nasıl yardımcı olabilirim?",
+  "Günaydın. Saat 10:30'da randevum var.",
+  "Teşekkür ederim. Kimlik kartınızı görebilir miyim, lütfen?",
+  "Buyrun. Nereye gitmeliyim?",
+  "İkinci katta, 4 numaralı oda. Asansör solunuzda.",
+  "Çok teşekkür ederim."
+ ],
+ "uk": [
+  "Доброго ранку. Чим можу вам допомогти?",
+  "Доброго ранку. У мене запис на 10:30.",
+  "Дякую. Можу я побачити ваше посвідчення особи, будь ласка?",
+  "Ось, тримайте. Куди мені пройти?",
+  "Кабінет 4, на другому поверсі. Ліфт ліворуч від вас.",
+  "Щиро дякую."
+ ],
+ "hi": [
+  "शुभ प्रभात। मैं आपकी क्या मदद कर सकता हूँ?",
+  "शुभ प्रभात। मेरा 10:30 बजे का अपॉइंटमेंट है।",
+  "धन्यवाद। क्या मैं आपका पहचान पत्र देख सकता हूँ?",
+  "यह लीजिए। मुझे कहाँ जाना है?",
+  "कमरा 4, दूसरी मंज़िल पर। लिफ़्ट आपकी बाईं ओर है।",
+  "बहुत-बहुत धन्यवाद।"
+ ],
+ "ta": [
+  "காலை வணக்கம். நான் உங்களுக்கு எப்படி உதவலாம்?",
+  "காலை வணக்கம். எனக்கு 10:30 மணிக்கு முன்பதிவு உள்ளது.",
+  "நன்றி. உங்கள் அடையாள அட்டையைப் பார்க்கலாமா?",
+  "இந்தாருங்கள். நான் எங்கு செல்ல வேண்டும்?",
+  "இரண்டாவது தளத்தில் உள்ள அறை 4. லிஃப்ட் உங்கள் இடதுபுறம் உள்ளது.",
+  "மிக்க நன்றி."
+ ],
+ "zh": [
+  "早上好。请问有什么可以帮您？",
+  "早上好。我预约了 10:30。",
+  "好的。请出示一下您的身份证件，谢谢。",
+  "给您。请问我该去哪里？",
+  "二楼 4 号室。电梯在您的左手边。",
+  "非常感谢。"
+ ],
+ "ko": [
+  "안녕하세요. 무엇을 도와드릴까요?",
+  "안녕하세요. 10:30에 예약이 있습니다.",
+  "감사합니다. 신분증을 보여주시겠어요?",
+  "여기 있습니다. 어디로 가면 되나요?",
+  "2층 4호실입니다. 엘리베이터는 왼쪽에 있습니다.",
+  "정말 감사합니다."
+ ]
+}

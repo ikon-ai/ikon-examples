@@ -1,0 +1,203 @@
+{
+ "Id": "last-cup",
+ "Idea": "Someone at the office finished the coffee and did not make a new pot. A horror film.",
+ "Script": {
+  "Title": "The Last Cup",
+  "Tagline": "Someone knows what they did.",
+  "Release": "MONDAY AT 8:59 AM",
+  "Look": "Grainy 35mm film with vintage anamorphic lenses, sickly overhead fluorescent light, tobacco browns and institutional greens in a late 1980s office.",
+  "Cast": "Mara, 42, tall and slender, with a long pale face, pronounced cheekbones and a blunt chin-length auburn bob, wears a cream blouse with a narrow bow at the throat, a forest-green pleated skirt, tan stockings and brown leather pumps. Ellis, 56, stocky, with a round ruddy face, a gray mustache and thinning gray hair combed sideways, wears a short-sleeved pale blue shirt, a burgundy knit tie, charcoal trousers and black loafers.",
+  "Music": "A solitary felt piano repeats three notes at 52 BPM against a low electrical hum. Bowed double bass and a dry ticking percussion enter, accelerating into a violent 140 BPM string passage that cuts to silence before the final shot.",
+  "Delivery": "Hushed, deliberate, almost confessional",
+  "Narrator": "deep",
+  "Letters": "bold",
+  "Scenes": [
+   {
+    "Picture": "A cavernous office of identical brown cubicles in weak dawn light, framed symmetrically on a 32mm lens. Mara, a slender 42-year-old with a long pale face and blunt auburn bob, in a cream bow-neck blouse, forest-green pleated skirt, tan stockings and brown pumps, stands alone at the far end holding a white ceramic mug in both hands. Every desk has an identical white mug.",
+    "Motion": "The camera creeps down the central aisle as Mara raises her mug to warm her cheek.",
+    "Line": "We had one rule.",
+    "Card": ""
+   },
+   {
+    "Picture": "In a cramped kitchenette under a single green fluorescent tube, a 75mm close-up catches the long pale face and blunt auburn bob of Mara, 42, in her cream bow-neck blouse, distorted upside down through an empty glass coffee pot. A crescent of burnt brown residue clings to the bottom.",
+    "Motion": "Mara slowly tips the pot until a single black drop stretches from the spout and falls past the rim of her white mug.",
+    "Line": "If you took the last cup…",
+    "Card": ""
+   },
+   {
+    "Picture": "An overhead 50mm view of the kitchenette counter in harsh fluorescent light. Beside the empty glass pot, an untouched white paper filter sits open like a flower in the brewer basket, and a full glass jar of ground coffee stands with its lid neatly replaced.",
+    "Motion": "The camera rotates slowly clockwise as the warming plate beneath the empty glass pot begins to glow red.",
+    "Line": "You made another pot.",
+    "Card": ""
+   },
+   {
+    "Picture": "A low 40mm view beneath a conference table in cold window light. Twelve seated adults in pressed office trousers and polished shoes hold white mugs concealed between their knees. At the head of the table, stocky 56-year-old Ellis, with thinning gray hair and a gray mustache, in a pale blue short-sleeved shirt, burgundy knit tie, charcoal trousers and black loafers, bends down to look directly beneath the table.",
+    "Motion": "The camera rushes backward under the table as eleven pairs of hands simultaneously draw their mugs out of sight.",
+    "Line": "",
+    "Card": "TWELVE PEOPLE"
+   },
+   {
+    "Picture": "A tight 85mm profile of slender, pale-faced Mara, 42, with her blunt auburn bob and cream bow-neck blouse, confronting stocky, ruddy-faced Ellis, 56, with his gray mustache, thinning combed-over hair, pale blue short-sleeved shirt and burgundy knit tie, in a narrow fluorescent-lit copy room. A tiny brown coffee stain darkens the very tip of his mustache.",
+    "Motion": "The camera snaps into extreme close-up as Ellis wipes his upper lip with a trembling thumb.",
+    "Line": "Somebody broke it.",
+    "Card": "ELEVEN DENIALS"
+   },
+   {
+    "Picture": "A wide 24mm shot down a fluorescent office corridor. Mara, tall and slender with a long pale face and blunt auburn bob, in a cream bow-neck blouse, forest-green pleated skirt, tan stockings and brown pumps, runs toward the camera clutching the empty glass coffee pot. Behind her, a dark tide of loose coffee grounds pours around the corners of the cubicles.",
+    "Motion": "The camera races backward as Mara sprints and the overhead fluorescent tubes extinguish one by one behind her.",
+    "Line": "",
+    "Card": ""
+   },
+   {
+    "Picture": "A locked-off 65mm close-up inside the deserted kitchenette, lit by the faint amber glow of the brewer. The glass pot is back on the warming plate, filled to the brim with fresh black coffee. Pressed against the inside of the glass, visibly submerged beneath the surface, is a pale human palm.",
+    "Motion": "The camera remains perfectly still as the submerged hand gives the glass three gentle knocks.",
+    "Line": "",
+    "Card": ""
+   }
+  ]
+ },
+ "Shots": [
+  {
+   "Scene": {
+    "Picture": "A cavernous office of identical brown cubicles in weak dawn light, framed symmetrically on a 32mm lens. Mara, a slender 42-year-old with a long pale face and blunt auburn bob, in a cream bow-neck blouse, forest-green pleated skirt, tan stockings and brown pumps, stands alone at the far end holding a white ceramic mug in both hands. Every desk has an identical white mug.",
+    "Motion": "The camera creeps down the central aisle as Mara raises her mug to warm her cheek.",
+    "Line": "We had one rule.",
+    "Card": ""
+   },
+   "Picture": {
+    "Name": "0.jpg",
+    "Url": "/samples/last-cup/0.jpg"
+   },
+   "Clip": {
+    "Name": "0.mp4",
+    "Url": "/samples/last-cup/0.mp4"
+   },
+   "Voice": {
+    "Name": "0.wav",
+    "Url": "/samples/last-cup/0.wav"
+   },
+   "VoiceSeconds": 4.96
+  },
+  {
+   "Scene": {
+    "Picture": "In a cramped kitchenette under a single green fluorescent tube, a 75mm close-up catches the long pale face and blunt auburn bob of Mara, 42, in her cream bow-neck blouse, distorted upside down through an empty glass coffee pot. A crescent of burnt brown residue clings to the bottom.",
+    "Motion": "Mara slowly tips the pot until a single black drop stretches from the spout and falls past the rim of her white mug.",
+    "Line": "If you took the last cup…",
+    "Card": ""
+   },
+   "Picture": {
+    "Name": "1.jpg",
+    "Url": "/samples/last-cup/1.jpg"
+   },
+   "Clip": {
+    "Name": "1.mp4",
+    "Url": "/samples/last-cup/1.mp4"
+   },
+   "Voice": {
+    "Name": "1.wav",
+    "Url": "/samples/last-cup/1.wav"
+   },
+   "VoiceSeconds": 1.92
+  },
+  {
+   "Scene": {
+    "Picture": "An overhead 50mm view of the kitchenette counter in harsh fluorescent light. Beside the empty glass pot, an untouched white paper filter sits open like a flower in the brewer basket, and a full glass jar of ground coffee stands with its lid neatly replaced.",
+    "Motion": "The camera rotates slowly clockwise as the warming plate beneath the empty glass pot begins to glow red.",
+    "Line": "You made another pot.",
+    "Card": ""
+   },
+   "Picture": {
+    "Name": "2.jpg",
+    "Url": "/samples/last-cup/2.jpg"
+   },
+   "Clip": {
+    "Name": "2.mp4",
+    "Url": "/samples/last-cup/2.mp4"
+   },
+   "Voice": {
+    "Name": "2.wav",
+    "Url": "/samples/last-cup/2.wav"
+   },
+   "VoiceSeconds": 5.76
+  },
+  {
+   "Scene": {
+    "Picture": "A low 40mm view beneath a conference table in cold window light. Twelve seated adults in pressed office trousers and polished shoes hold white mugs concealed between their knees. At the head of the table, stocky 56-year-old Ellis, with thinning gray hair and a gray mustache, in a pale blue short-sleeved shirt, burgundy knit tie, charcoal trousers and black loafers, bends down to look directly beneath the table.",
+    "Motion": "The camera rushes backward under the table as eleven pairs of hands simultaneously draw their mugs out of sight.",
+    "Line": "",
+    "Card": "TWELVE PEOPLE"
+   },
+   "Picture": {
+    "Name": "3.jpg",
+    "Url": "/samples/last-cup/3.jpg"
+   },
+   "Clip": {
+    "Name": "3.mp4",
+    "Url": "/samples/last-cup/3.mp4"
+   },
+   "Voice": null,
+   "VoiceSeconds": 0
+  },
+  {
+   "Scene": {
+    "Picture": "A tight 85mm profile of slender, pale-faced Mara, 42, with her blunt auburn bob and cream bow-neck blouse, confronting stocky, ruddy-faced Ellis, 56, with his gray mustache, thinning combed-over hair, pale blue short-sleeved shirt and burgundy knit tie, in a narrow fluorescent-lit copy room. A tiny brown coffee stain darkens the very tip of his mustache.",
+    "Motion": "The camera snaps into extreme close-up as Ellis wipes his upper lip with a trembling thumb.",
+    "Line": "Somebody broke it.",
+    "Card": "ELEVEN DENIALS"
+   },
+   "Picture": {
+    "Name": "4.jpg",
+    "Url": "/samples/last-cup/4.jpg"
+   },
+   "Clip": {
+    "Name": "4.mp4",
+    "Url": "/samples/last-cup/4.mp4"
+   },
+   "Voice": {
+    "Name": "4.wav",
+    "Url": "/samples/last-cup/4.wav"
+   },
+   "VoiceSeconds": 4.4
+  },
+  {
+   "Scene": {
+    "Picture": "A wide 24mm shot down a fluorescent office corridor. Mara, tall and slender with a long pale face and blunt auburn bob, in a cream bow-neck blouse, forest-green pleated skirt, tan stockings and brown pumps, runs toward the camera clutching the empty glass coffee pot. Behind her, a dark tide of loose coffee grounds pours around the corners of the cubicles.",
+    "Motion": "The camera races backward as Mara sprints and the overhead fluorescent tubes extinguish one by one behind her.",
+    "Line": "",
+    "Card": ""
+   },
+   "Picture": {
+    "Name": "5.jpg",
+    "Url": "/samples/last-cup/5.jpg"
+   },
+   "Clip": {
+    "Name": "5.mp4",
+    "Url": "/samples/last-cup/5.mp4"
+   },
+   "Voice": null,
+   "VoiceSeconds": 0
+  },
+  {
+   "Scene": {
+    "Picture": "A locked-off 65mm close-up inside the deserted kitchenette, lit by the faint amber glow of the brewer. The glass pot is back on the warming plate, filled to the brim with fresh black coffee. Pressed against the inside of the glass, visibly submerged beneath the surface, is a pale human palm.",
+    "Motion": "The camera remains perfectly still as the submerged hand gives the glass three gentle knocks.",
+    "Line": "",
+    "Card": ""
+   },
+   "Picture": {
+    "Name": "6.jpg",
+    "Url": "/samples/last-cup/6.jpg"
+   },
+   "Clip": {
+    "Name": "6.mp4",
+    "Url": "/samples/last-cup/6.mp4"
+   },
+   "Voice": null,
+   "VoiceSeconds": 0
+  }
+ ],
+ "Music": {
+  "Name": "music.mp3",
+  "Url": "/samples/last-cup/music.mp3"
+ }
+}

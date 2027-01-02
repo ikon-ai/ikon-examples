@@ -1,0 +1,128 @@
+{
+  "Id": "2-jelly",
+  "Campaign": {
+    "Product": {
+      "Photo": {
+        "Path": "examples/2-jelly/photo.jpg",
+        "Url": "/examples/2-jelly/photo.jpg",
+        "Width": 1050,
+        "Height": 1400
+      },
+      "Cutout": {
+        "Path": "examples/2-jelly/cutout.png",
+        "Url": "/examples/2-jelly/cutout.png",
+        "Width": 455,
+        "Height": 671
+      },
+      "Box": {
+        "Left": 0.2857142857142857,
+        "Top": 0.27071428571428574,
+        "Right": 0.719047619047619,
+        "Bottom": 0.75,
+        "Size": 0.20769047619047618
+      },
+      "Foot": {
+        "From": 0.189010989010989,
+        "To": 0.8131868131868132
+      },
+      "Light": 0,
+      "Angle": 0,
+      "Truth": 0,
+      "Noun": "jam jar",
+      "Seen": [
+        "Dark red jelly inside a clear glass jar",
+        "Black screw-on lid",
+        "Cream-coloured paper label with black text",
+        "Cylindrical shape"
+      ],
+      "Label": "PIKKU Rowan and apple jelly. 210 g."
+    },
+    "Idea": {
+      "Line": "A small jar for the slow morning moment when the toast pops up.",
+      "Tone": "warm and dry",
+      "Place": "A clean, flat, empty pale scrubbed wooden table in a quiet kitchen, soft window light from the left, far behind it a blurred pale blue wall and a window. Early autumn morning, cool pale blue and soft white tones."
+    },
+    "Look": {
+      "Typeface": 6,
+      "Setting": 1,
+      "Shape": 1,
+      "Palette": {
+        "Paper": "#FBF1DC",
+        "Ink": "#2A0A14",
+        "Accent": "#5A0F2A",
+        "Pop": "#F7D9A8"
+      }
+    },
+    "Copies": [
+      {
+        "Language": "en",
+        "Words": {
+          "Headline": "When the toast pops up",
+          "Subline": "A small jar of rowan and apple jelly, waiting by the toaster.",
+          "Post": "Rowan and apple, on toast",
+          "Story": "Nowhere to be just yet",
+          "Banner": "Dark red jelly for slow mornings",
+          "Call": "See it closer",
+          "FilmOne": "Nowhere to be",
+          "FilmTwo": "just yet",
+          "Name": "PIKKU Rowan and apple jelly",
+          "About": "Dark red rowan and apple jelly in a clear glass jar with a black screw-on lid. 210 g, a small jar for slow mornings. Keep it near the toaster and see what happens.",
+          "PointOne": "Rowan and apple jelly",
+          "PointTwo": "210 g in a clear glass jar",
+          "PointThree": "Black screw-on lid, cream paper label"
+        }
+      }
+    ],
+    "Scenes": {
+      "Hero": "7dbfcbe655de46b1fdd52de6",
+      "Post": "6dab958d05f51ea185813f34",
+      "Story": "f2d0e6fd3ed5484985a79252"
+    },
+    "Told": [],
+    "Price": "€7.50"
+  },
+  "Scenes": [
+    {
+      "Id": "7dbfcbe655de46b1fdd52de6",
+      "Piece": 0,
+      "FarEdge": 0.371,
+      "NearEdge": 1,
+      "Small": {
+        "Path": "examples/2-jelly/7dbfcbe655de46b1fdd52de6.jpg",
+        "Url": "/examples/2-jelly/7dbfcbe655de46b1fdd52de6.jpg",
+        "Width": 1216,
+        "Height": 768
+      },
+      "Large": null,
+      "IsLost": false
+    },
+    {
+      "Id": "6dab958d05f51ea185813f34",
+      "Piece": 1,
+      "FarEdge": 0.427,
+      "NearEdge": 1,
+      "Small": {
+        "Path": "examples/2-jelly/6dab958d05f51ea185813f34.jpg",
+        "Url": "/examples/2-jelly/6dab958d05f51ea185813f34.jpg",
+        "Width": 896,
+        "Height": 896
+      },
+      "Large": null,
+      "IsLost": false
+    },
+    {
+      "Id": "f2d0e6fd3ed5484985a79252",
+      "Piece": 2,
+      "FarEdge": 0.516,
+      "NearEdge": 1,
+      "Small": {
+        "Path": "examples/2-jelly/f2d0e6fd3ed5484985a79252.jpg",
+        "Url": "/examples/2-jelly/f2d0e6fd3ed5484985a79252.jpg",
+        "Width": 720,
+        "Height": 1280
+      },
+      "Large": null,
+      "IsLost": false
+    }
+  ]
+}

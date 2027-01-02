@@ -1,0 +1,24 @@
+{
+  "times": ["second time", "third time", "fourth time", "fifth time", "sixth time"],
+  "places": ["first", "second", "third", "fourth", "fifth", "sixth", "seventh", "eighth"],
+  "lines": {
+    "start": ["And they're off! {laps} laps, and {a} starts from the front!", "Lights out, and away we go! {a} leads them into turn one!", "Go, go, go! Eight cars, {laps} laps!"],
+    "lead": ["{a} takes the lead!", "We have a new leader! It's {a}!", "{a} goes past {b} and into first!", "There it is! {a} is in front!"],
+    "pass": ["{a} is past {b}! Up to {place}!", "{a} finds a way through, and {b} loses the place!", "Lovely move! {a} goes through on {b}!", "{b} can't hold it! {a} is {place}!"],
+    "slingshot": ["Out of the slipstream! {a} flies past {b}!", "Slingshot! {a} takes {b}!", "{a} used the tow perfectly! {b} had no answer!", "Tucked in, pulled out, gone! {a} is {place}!"],
+    "touch": ["Contact! {a} and {b}!", "Oh, they touch! {a} and {b}, door to door!", "Paint swapped between {a} and {b}!"],
+    "feud": ["Here they go again! {a} back in front of {b}!", "{a} and {b} just can't leave each other alone!", "That's {count} times they've swapped now! {a} ahead of {b}!"],
+    "crash": ["Oh no! {a} is in the wall at turn {turn}!", "{a} spins! Turn {turn} bites!", "Big hit for {a} in turn {turn}!", "{a} loses it completely!"],
+    "crashAgain": ["{a} loses it in turn {turn}! {times} today!", "Turn {turn} again! That's the {times} today for {a}!", "Not again! {a} and turn {turn}, for the {times} today!"],
+    "takeover": ["{a} joins the race!", "And here comes {a}, straight into the action!"],
+    "lastLap": ["Last lap! {a} leads, and {b} has work to do!", "One lap to go! It's {a} out in front!"],
+    "lastLapClose": ["Last lap! {b} is right on the tail of {a}!", "One lap left, and nothing between {a} and {b}!"],
+    "record": ["{a} has just driven the best lap this track has seen!", "A new track record! {a}, take a bow!"],
+    "win": ["{a} wins it! What a drive!", "Across the line, and {a} takes the win!", "It's {a}! {a} wins the race!"],
+    "winAgain": ["{a} wins again! {times} today!", "{a} does it for the {times} today!"],
+    "photo": ["A photo finish! {a} gets it by a nose from {b}!", "Side by side at the line! {a} just beats {b}!"],
+    "finish": ["{a} comes home {place}!", "And {a} crosses the line in {place}!"],
+    "chase": ["{a} is right behind {b}!", "{a} has {b} in sight!", "{b} has to watch the mirrors! Here's {a}!", "Can {a} find a way past {b}?", "{a} is hunting {b} down!"],
+    "alone": ["{a} is out in front, with clear road ahead!", "{b} needs something special to catch {a}!", "{a} is driving away from {b}!"]
+  }
+}

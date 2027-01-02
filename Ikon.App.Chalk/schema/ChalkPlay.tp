@@ -1,0 +1,26 @@
+type = "ChalkPlay"
+version = 1
+doc = "The teacher says something: what the hand does at which moment of the voice."
+
+[namespaces]
+csharp = "Chalk.Protocol"
+
+[fields]
+Run = "int32"        # Counts up. A later one ends the one before it
+Board = "int32"      # The drawing it belongs to, which may still be on its way
+Playback = "string"  # The sound it follows, or empty when there is none
+From = "int32"       # Where in the voice the sound begins, in milliseconds
+Now = "int32"        # Where in the voice it is when this is sent
+Cues = "ChalkCue[]"
+Words = "ChalkWord[]"
+
+[nested.ChalkCue]
+At = "int32"
+Act = "int32"        # 0 draws a part, 1 points at it, 2 moves a knob
+Target = "string"
+Value = "float64"
+Length = "int32"
+
+[nested.ChalkWord]
+At = "int32"
+Text = "string"

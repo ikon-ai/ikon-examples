@@ -1,0 +1,25 @@
+# Server -> browsers: what the pointer does now.
+type    = "PointerShow"
+version = 1
+
+[namespaces]
+csharp     = "Ikon.App.Pointer.Protocol"
+typescript = ""
+
+[fields]
+Run = "int32"
+# Counts the steps of a help from 1
+Number = "int32"
+# The name of a Phase in Help/Help.cs in small letters, or same, enough or away
+Phase = "string"
+Praise = "string"
+Say = "string"
+# The name of a control in the practice program, or empty when the edges say where it is
+Target = "string"
+# The edges as shares of the picture
+Left = "float32"
+Top = "float32"
+Right = "float32"
+Bottom = "float32"
+# The step cannot be taken back, and the person has chosen to see it
+IsRisky = "bool"

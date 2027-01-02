@@ -1,0 +1,128 @@
+{
+  "Id": "3-teapot",
+  "Campaign": {
+    "Product": {
+      "Photo": {
+        "Path": "examples/3-teapot/photo.jpg",
+        "Url": "/examples/3-teapot/photo.jpg",
+        "Width": 1050,
+        "Height": 1400
+      },
+      "Cutout": {
+        "Path": "examples/3-teapot/cutout.png",
+        "Url": "/examples/3-teapot/cutout.png",
+        "Width": 655,
+        "Height": 692
+      },
+      "Box": {
+        "Left": 0.18,
+        "Top": 0.26285714285714284,
+        "Right": 0.8038095238095239,
+        "Bottom": 0.7571428571428571,
+        "Size": 0.3083401360544218
+      },
+      "Foot": {
+        "From": 0.36793893129770994,
+        "To": 0.7725190839694657
+      },
+      "Light": 0,
+      "Angle": 0,
+      "Truth": 0,
+      "Noun": "teapot",
+      "Seen": [
+        "green glossy glaze with dark speckles",
+        "round body with curved handle",
+        "fitted lid with small knob",
+        "short spout on the left side"
+      ],
+      "Label": ""
+    },
+    "Idea": {
+      "Line": "A round green teapot waiting on the table for the afternoon to slow down.",
+      "Tone": "warm and quiet",
+      "Place": "A wide, flat, empty table of pale lime-washed plaster in soft window light from the right, a plain warm cream wall far behind, early spring, late afternoon, with muted peach and soft terracotta tones around."
+    },
+    "Look": {
+      "Typeface": 4,
+      "Setting": 1,
+      "Shape": 1,
+      "Palette": {
+        "Paper": "#F6EBDD",
+        "Ink": "#2A3A1E",
+        "Accent": "#E0663A",
+        "Pop": "#F29A3C"
+      }
+    },
+    "Copies": [
+      {
+        "Language": "en",
+        "Words": {
+          "Headline": "Round, green, and in no hurry",
+          "Subline": "A glossy green teapot, set on the table for a slower afternoon.",
+          "Post": "Waiting for the afternoon",
+          "Story": "Pull up a chair",
+          "Banner": "A green teapot, ready when you are",
+          "Call": "See it closer",
+          "FilmOne": "The table is set",
+          "FilmTwo": "Nothing to rush",
+          "Name": "Green speckled teapot",
+          "About": "A round teapot with a glossy green glaze and dark speckles. It has a curved handle, a fitted lid with a small knob, and a short spout on the left. Set it on the table and let the afternoon slow down.",
+          "PointOne": "Green glossy glaze with dark speckles",
+          "PointTwo": "Round body with a curved handle",
+          "PointThree": "Fitted lid with a small knob"
+        }
+      }
+    ],
+    "Scenes": {
+      "Hero": "3368c6a3767ee49d5511bf57",
+      "Post": "9beac7532e3590912b8f8463",
+      "Story": "24973a46fe019c9cdd51e747"
+    },
+    "Told": [],
+    "Price": "€85"
+  },
+  "Scenes": [
+    {
+      "Id": "3368c6a3767ee49d5511bf57",
+      "Piece": 0,
+      "FarEdge": 0.491,
+      "NearEdge": 1,
+      "Small": {
+        "Path": "examples/3-teapot/3368c6a3767ee49d5511bf57.jpg",
+        "Url": "/examples/3-teapot/3368c6a3767ee49d5511bf57.jpg",
+        "Width": 1216,
+        "Height": 768
+      },
+      "Large": null,
+      "IsLost": false
+    },
+    {
+      "Id": "9beac7532e3590912b8f8463",
+      "Piece": 1,
+      "FarEdge": 0.358,
+      "NearEdge": 1,
+      "Small": {
+        "Path": "examples/3-teapot/9beac7532e3590912b8f8463.jpg",
+        "Url": "/examples/3-teapot/9beac7532e3590912b8f8463.jpg",
+        "Width": 896,
+        "Height": 896
+      },
+      "Large": null,
+      "IsLost": false
+    },
+    {
+      "Id": "24973a46fe019c9cdd51e747",
+      "Piece": 2,
+      "FarEdge": 0.57,
+      "NearEdge": 1,
+      "Small": {
+        "Path": "examples/3-teapot/24973a46fe019c9cdd51e747.jpg",
+        "Url": "/examples/3-teapot/24973a46fe019c9cdd51e747.jpg",
+        "Width": 720,
+        "Height": 1280
+      },
+      "Large": null,
+      "IsLost": false
+    }
+  ]
+}

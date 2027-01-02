@@ -1,0 +1,9 @@
+type = "ChalkStop"
+version = 1
+doc = "The teacher stops talking."
+
+[namespaces]
+csharp = "Chalk.Protocol"
+
+[fields]
+Run = "int32"

@@ -1,0 +1,14 @@
+.roundtable {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  background: #14171c;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.roundtable canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}

@@ -1,0 +1,17 @@
+# Server to every page: the whole game in a few bytes, the same for everybody. During a show a big screen gets 10
+# a second and a phone every fourth of them. Each one is complete, so the next makes up for a lost one.
+type       = "HerdState"
+version    = 1
+unreliable = true
+
+[namespaces]
+csharp     = "Ikon.App.Stampede.Protocol"
+typescript = ""
+
+[fields]
+# Counts the rounds of this room, so that a page can tell a new round from the old one
+Round = "int32"
+# Server steps since the room opened, 20 a second. Pages set their clocks by it
+Tick  = "int32"
+# Packed by Wire.cs and read by wire.ts
+Data  = "binary"

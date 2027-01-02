@@ -1,0 +1,15 @@
+type = "MinutesPoint"
+version = 1
+unreliable = true
+doc = "What somebody points at on the table. X and Y are shares of the piece's width and height. The server fills in who it is."
+
+[namespaces]
+csharp = "Minutes.Protocol"
+
+[fields]
+Piece = "string"
+X = "float32"
+Y = "float32"
+Hand = "int32"
+Name = "string"
+Color = "string"

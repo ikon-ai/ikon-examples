@@ -1,0 +1,13 @@
+# A friend points at a place: browser -> server, and from there to everybody else.
+type    = "PointerSpot"
+version = 1
+
+[namespaces]
+csharp     = "Ikon.App.Pointer.Protocol"
+typescript = ""
+
+[fields]
+# Filled in by the server
+Who = "string"
+X = "float32"
+Y = "float32"

@@ -1,0 +1,130 @@
+/* The desk and the script. The colours are those of branding/brand.md, palette.ts and the theme in OnAirApp.cs. */
+.onair-desk {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  min-height: 120px;
+  overflow: hidden;
+  background: #0e1114;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.onair-desk canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.onair-script {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  background: #f2eee6;
+  color: #1b1d20;
+  scrollbar-width: thin;
+  scrollbar-color: #c9c2b4 transparent;
+}
+
+.onair-script-sheet {
+  margin: 0;
+  padding: 0 22px 28px 14px;
+  list-style: none;
+}
+
+.onair-script-title {
+  margin: 0;
+  padding: 20px 22px 14px 50px;
+  font-family: 'Space Grotesk', Inter, system-ui, sans-serif;
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+}
+
+.onair-script-site {
+  display: block;
+  margin-top: 4px;
+  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  color: #6c665b;
+}
+
+.onair-script-passage {
+  display: grid;
+  grid-template-columns: 28px 1fr;
+  column-gap: 8px;
+  padding: 7px 8px 7px 0;
+  border-radius: 6px;
+  font-family: Inter, system-ui, sans-serif;
+  font-size: 14px;
+  line-height: 1.5;
+  opacity: 0.42;
+  transition: opacity 0.35s ease, background-color 0.35s ease;
+}
+
+.onair-script-passage > span:first-child {
+  padding-top: 3px;
+  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  font-size: 10px;
+  font-weight: 500;
+  text-align: right;
+  color: #8b8476;
+}
+
+.onair-script-passage[data-in='true'] {
+  opacity: 1;
+}
+
+.onair-script-passage[data-lit='true'] {
+  opacity: 1;
+  background: #ffe14d;
+  box-shadow: inset 3px 0 0 #1b1d20;
+}
+
+.onair-script-passage[data-lit='true'] > span:first-child {
+  color: #1b1d20;
+}
+
+.onair-script-cut {
+  margin: -14px 0 0;
+  padding: 0 22px 24px 50px;
+  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  font-size: 11px;
+  color: #6c665b;
+}
+
+/* The same look as the page's red buttons */
+.onair-door {
+  display: inline-flex;
+  align-items: center;
+  height: 40px;
+  padding: 0 16px;
+  border-radius: 6px;
+  background: #ff4433;
+  color: #0e1114;
+  font-family: Inter, system-ui, sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.onair-door:focus-visible {
+  outline: 2px solid #eceef0;
+  outline-offset: 2px;
+}
+
+@media (max-width: 1023px) {
+  .onair-script-sheet {
+    padding: 0 14px 16px 8px;
+  }
+
+  .onair-script-title {
+    padding: 12px 14px 8px 44px;
+    font-size: 15px;
+  }
+}

@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- A hall of phones in one program: it joins a running Stampede as many separate clients, plays the rounds and measures what
+       each of them gets. It is not part of the app and is neither built nor run by ikon run or a deploy. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <IsPackable>false</IsPackable>
+    <RootNamespace>Stampede.Crowd</RootNamespace>
+    <IkonRoot Condition="'$(IkonRoot)' == ''">$([MSBuild]::GetDirectoryNameOfFileAbove($(MSBuildProjectDirectory), 'ikon-platform.slnx'))</IkonRoot>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Ikon.Sdk" Version="2.12.0" Condition="'$(IkonRoot)' == ''" />
+    <ProjectReference Include="$(IkonRoot)\Ikon.Sdk\Ikon.Sdk.csproj" Condition="'$(IkonRoot)' != ''" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- The app's own messages, linked so that they can't fall behind the app. Program.cs has the layout of the state itself, copied from Herd/Wire.cs -->
+    <Compile Include="..\..\app\Ikon.App.Stampede\Generated\Protocol\Herd*.cs" Link="Protocol\%(Filename)%(Extension)" />
+  </ItemGroup>
+
+</Project>

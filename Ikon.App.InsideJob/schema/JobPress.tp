@@ -1,0 +1,17 @@
+# Browser -> server: something a person does at once. The server checks who may do it.
+type    = "JobPress"
+version = 1
+
+[namespaces]
+csharp     = "Ikon.App.InsideJob.Protocol"
+typescript = ""
+
+[fields]
+# Press in InsideJobApp.Play.cs: 1 use, 2 whistle, 3 lights of a room, 4 lock of a door, 5 lift, 6 point at a place
+What   = "int32"
+# The room, the door or the floor
+Target = "int32"
+# Only for pointing
+Floor  = "int32"
+X      = "float32"
+Z      = "float32"

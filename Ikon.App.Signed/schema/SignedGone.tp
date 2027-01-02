@@ -1,0 +1,10 @@
+# Server to browsers: a signature was taken off the card.
+type    = "SignedGone"
+version = 1
+
+[namespaces]
+csharp     = "Ikon.App.Signed.Protocol"
+typescript = ""
+
+[fields]
+Id = "string"

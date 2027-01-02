@@ -1,0 +1,18 @@
+# Server -> one page: a stroke of a trail that the page has not drawn itself, or of a kept drawing.
+# Such a trail was in the sky before the page opened, or was held back until a check had passed it.
+type    = "SkyTrail"
+version = 1
+
+[namespaces]
+csharp     = "Ikon.App.Contrail.Protocol"
+typescript = ""
+
+[fields]
+# True in the first message after a page opens or comes back. The page then removes the trails it had
+IsFirst = "bool"
+Pilot   = "int32"
+Color   = "int32"
+# A kept drawing, which glows and stays for a while
+IsDrawing = "bool"
+# 8 bytes for each point, little-endian: i16 x, y and z in quarters of a metre, u16 age in tenths of a second
+Points = "binary"

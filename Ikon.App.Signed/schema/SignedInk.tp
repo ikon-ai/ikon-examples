@@ -1,0 +1,17 @@
+# The lines of a pen. From the signer to the server as they are drawn, and on to the others when they have been checked.
+type    = "SignedInk"
+version = 1
+
+[namespaces]
+csharp     = "Ikon.App.Signed.Protocol"
+typescript = ""
+
+[fields]
+# The signature
+Id   = "string"
+# How many of its lines stay as they are. The others are replaced
+From = "int32"
+# The lines that follow them (Ink.cs)
+Data = "binary"
+# They were just drawn, so the others see the pen draw them
+IsLive = "bool"

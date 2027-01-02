@@ -1,0 +1,31 @@
+# Server -> every browser, 15 times a second: the whole moving part of a job. Each one is complete, so a lost one does not matter.
+type       = "JobTick"
+version    = 1
+unreliable = true
+
+[namespaces]
+csharp     = "Ikon.App.InsideJob.Protocol"
+typescript = ""
+
+[fields]
+# Which job of this room it is about
+Job     = "int32"
+# Milliseconds on the server's clock
+Time    = "int32"
+# JobPhase in Game/Job.cs
+Phase   = "int32"
+Placing = "int32"
+# 12 bytes each, little-endian, the sneaker first and then the guards: u8 floor, u16 x and u16 z in hundredths of a metre,
+# i16 heading in thousandths, u8 speed in tenths, u8 what they do (Doing in Game/Guard.cs), u8 notice, u8 doubt, u8 flags
+# (guard: 1 = only heard, 2 = has let the sneaker pass; sneaker: 1 = hidden, 2 = running)
+People  = "binary"
+# One byte for each door: 1 open, 2 unlocked
+Doors   = "binary"
+# One byte for each room: 1 when its lamps are on
+Lamps   = "binary"
+# Number of what the sneaker can use, or -1
+Reach   = "int32"
+# 0 to 1 while a lock is picked or the lift is on its way
+Work    = "float32"
+# How light it is where the sneaker stands, 0 to 1
+Light   = "float32"

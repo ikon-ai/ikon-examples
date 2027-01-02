@@ -1,0 +1,18 @@
+{
+  "about": "Written by \u0027ikon update\u0027. It holds the template version of each file the tool last saw. \u0027ikon update\u0027 replaces a file you never changed, and tells you once each time the template changes a file you changed",
+  "files": {
+    "src/app.css": "79db3615360a513b",
+    "src/app.tsx": "7b2cf1e4aaef0ce8",
+    "src/auth/auth-guard.tsx": "ff18ed41ca5074fb",
+    "src/auth/auth.css": "d708ba0557b3c10f",
+    "src/auth/email-login-form.tsx": "81036c87701fc094",
+    "src/auth/login-button.tsx": "7c14565bf86dc29f",
+    "src/auth/phone-sign-in.tsx": "4556fb2bf4e547cb",
+    "src/auth/sign-in-confirmation.tsx": "e0fa58c58041ad6e",
+    "src/auth/sso-sign-in.tsx": "784c354854a1e214",
+    "src/i18n/en.ts": "41f344cd93613704",
+    "src/i18n/i18n.tsx": "32be6625fc7547f1",
+    "src/main.css": "5c158130f9f7b05c",
+    "src/main.tsx": "d82ef40befff6d8f"
+  }
+}

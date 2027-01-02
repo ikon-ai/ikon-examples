@@ -1,0 +1,265 @@
+.job,
+.job-map {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  background: #121a33;
+  font-family: Outfit, sans-serif;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+}
+
+.job-night,
+.job-night canvas {
+  position: absolute;
+  inset: 0;
+  touch-action: none;
+}
+
+.job-night:focus {
+  outline: none;
+}
+
+.job-labels {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.job-labels > * {
+  position: absolute;
+  top: 0;
+  left: 0;
+  will-change: transform;
+}
+
+.job-labels > [hidden] {
+  display: none;
+}
+
+.job-bubble {
+  width: max-content;
+  max-width: min(17rem, 62vw);
+  padding: 0.45rem 0.8rem;
+  border-radius: 1rem;
+  background: #fff1de;
+  color: #2a2036;
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1.25;
+  text-align: center;
+  box-shadow: 0 6px 20px #0008;
+}
+
+/* Fills up while a guard makes up his mind */
+.job-mark {
+  --full: 0%;
+  --paint: #ffd27a;
+  display: grid;
+  place-items: center;
+  width: 2.1rem;
+  height: 2.1rem;
+  border-radius: 50%;
+  background: radial-gradient(circle, #1c1630 57%, #0000 59%), conic-gradient(var(--paint) var(--full), #ffffff3d 0);
+  color: var(--paint);
+  font-size: 1.15rem;
+  font-weight: 700;
+}
+
+.job-mark[data-alert='true'] {
+  --paint: #ff7a4d;
+}
+
+.job-stick {
+  position: fixed;
+  width: 8.5rem;
+  height: 8.5rem;
+  margin: -4.25rem 0 0 -4.25rem;
+  border: 2px solid #ffffff38;
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.job-stick i {
+  position: absolute;
+  top: calc(50% - 1.4rem);
+  left: calc(50% - 1.4rem);
+  width: 2.8rem;
+  height: 2.8rem;
+  border-radius: 50%;
+  background: #fff1de;
+  opacity: 0.8;
+}
+
+.job-stick i[data-run='true'] {
+  background: #ff9a6b;
+}
+
+.job-hands {
+  position: absolute;
+  right: max(0.75rem, env(safe-area-inset-right));
+  bottom: max(1.25rem, env(safe-area-inset-bottom));
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  flex-direction: row-reverse;
+}
+
+.job-hands button {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  min-width: 3.25rem;
+  height: 3.25rem;
+  border: 0;
+  border-radius: 1.75rem;
+  overflow: hidden;
+  background: #fff1de;
+  color: #2a2036;
+  font: 600 1.05rem Outfit, sans-serif;
+  box-shadow: 0 6px 18px #0007;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.job-hands button:active {
+  transform: scale(0.95);
+}
+
+.job-hands button:focus-visible,
+.job-floors button:focus-visible,
+.job-failed button:focus-visible {
+  outline: 3px solid #2fe0a0;
+  outline-offset: 2px;
+}
+
+.job-hands .job-use {
+  padding: 0 1.4rem;
+  background: linear-gradient(90deg, #0a5f45 var(--work, 0%), #0f7b5a 0);
+  color: #fff;
+}
+
+.job-hands svg {
+  width: 1.5rem;
+  height: 1.5rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.job-eye {
+  display: grid;
+  place-items: center;
+  width: 2.5rem;
+  height: 3.25rem;
+  color: #ffd27a;
+  filter: drop-shadow(0 2px 5px #000a);
+}
+
+.job-eye[data-light='0'],
+.job-eye[data-light='0.25'] {
+  color: #8fb0ff;
+}
+
+.job kbd {
+  display: inline-grid;
+  place-items: center;
+  min-width: 1.6rem;
+  height: 1.6rem;
+  margin: 0 0.1rem;
+  padding: 0 0.4rem;
+  border-radius: 0.4rem;
+  background: #ffffff26;
+  font: 600 0.85rem Outfit, sans-serif;
+}
+
+.job-keys {
+  position: absolute;
+  left: 50%;
+  bottom: 6.5rem;
+  transform: translateX(-50%);
+  width: max-content;
+  max-width: 94vw;
+  margin: 0;
+  color: #fff1de;
+  font-size: 1.05rem;
+  font-weight: 500;
+  text-shadow: 0 1px 8px #000c;
+  pointer-events: none;
+}
+
+.job-touch {
+  display: none;
+}
+
+@media (pointer: coarse) {
+  .job-keyboard,
+  .job-use kbd {
+    display: none;
+  }
+
+  .job-touch {
+    display: inline;
+  }
+}
+
+.job-failed {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: 1rem;
+  margin: 0;
+  color: #fff1de;
+  font-size: 1.25rem;
+}
+
+.job-failed button,
+.job-floors button {
+  height: 2.5rem;
+  padding: 0 1.1rem;
+  border: 0;
+  border-radius: 1.25rem;
+  background: #fff1de;
+  color: #2a2036;
+  font: 600 0.95rem Outfit, sans-serif;
+  cursor: pointer;
+}
+
+.job-map {
+  background: #16234b linear-gradient(#ffffff0d 1px, #0000 1px) 0 0 / 100% 28px;
+}
+
+.job-map canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  touch-action: none;
+}
+
+.job-floors {
+  position: absolute;
+  top: 1rem;
+  left: 0.9rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  max-width: calc(100% - 11rem);
+}
+
+.job-floors button {
+  background: #ffffff24;
+  color: #fff1de;
+}
+
+.job-floors button[aria-pressed='true'] {
+  background: #fff1de;
+  color: #2a2036;
+}

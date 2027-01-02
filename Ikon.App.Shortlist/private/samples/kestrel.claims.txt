@@ -1,0 +1,51 @@
+R: 1
+A: value
+V: 1,089.00
+Q: Kestrel K14 laptop: EUR 1,089.00 per unit
+C: All prices are in euros and exclude VAT
+B: unit
+T: once
+X: excl
+R: 1
+A: value
+V: 3,600.00
+Q: Three-year care plan for the whole fleet: EUR 3,600.00, paid once with the order
+C: All prices are in euros and exclude VAT
+B: total
+T: once
+X: excl
+R: 1
+A: value
+V: 240.00
+Q: Delivery to your office in Tampere and unpacking: EUR 240.00
+C: All prices are in euros and exclude VAT
+B: total
+T: once
+X: excl
+R: 1
+A: value
+V: 38.00
+Q: The portal licence is EUR 38.00 per device and is charged each year
+C: All prices are in euros and exclude VAT
+B: unit
+T: year
+X: excl
+R: 2
+A: value
+V: 22 February 2027
+Q: We deliver all 40 laptops on 22 February 2027
+R: 3
+A: value
+V: 36
+Q: The warranty is 36 months from delivery
+R: 4
+A: value
+V: 16
+Q: each with a 14-inch display, 16 GB of memory
+R: 5
+A: yes
+Q: On-site repair on the next business day is included for the whole warranty period
+R: 6
+A: value
+V: 30
+Q: Invoices are due 30 days after delivery

@@ -1,0 +1,10 @@
+# Server to browsers: the signatures whose signers are writing now.
+type    = "SignedHere"
+version = 1
+
+[namespaces]
+csharp     = "Ikon.App.Signed.Protocol"
+typescript = ""
+
+[fields]
+Ids = "string[]"

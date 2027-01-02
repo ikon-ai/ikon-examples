@@ -1,0 +1,35 @@
+.sawdust-floor {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  container-type: size;
+}
+
+.sawdust-floor > p {
+  position: absolute;
+  inset: 0;
+  display: none;
+  place-items: center;
+  margin: 0;
+}
+
+.sawdust-label {
+  position: absolute;
+  top: 0;
+  left: 0;
+  white-space: nowrap;
+  text-align: center;
+  font-weight: 600;
+  font-size: clamp(11px, 1.5cqw, 24px);
+  line-height: 1.2;
+  color: #1f1b17;
+  pointer-events: none;
+}
+
+.sawdust-floor[data-failed] > p {
+  display: grid;
+}
+
+.sawdust-label.is-down {
+  color: #b3301a;
+}

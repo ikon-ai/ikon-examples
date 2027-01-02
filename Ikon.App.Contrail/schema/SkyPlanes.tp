@@ -1,0 +1,16 @@
+# Server -> every page, 12 times a second: all aeroplanes. Each message is complete, so a lost one does not matter.
+type       = "SkyPlanes"
+version    = 1
+unreliable = true
+
+[namespaces]
+csharp     = "Ikon.App.Contrail.Protocol"
+typescript = ""
+
+[fields]
+# The server's clock in milliseconds
+Time = "int32"
+# 23 bytes for each aeroplane, little-endian: i32 pilot, i32 time of the pose, i16 x, y and z in quarters of a metre,
+# i16 yaw, pitch and roll in hundredths of a degree, u8 speed in halves, u8 throttle in hundredths, u8 flags as in PlanePose,
+# and 16 = what the pilot draws now is held back, so the page does not draw it, 32 = the trail is taken out of the sky
+Planes = "binary"

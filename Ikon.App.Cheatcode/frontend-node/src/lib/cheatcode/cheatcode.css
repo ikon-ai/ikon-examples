@@ -1,0 +1,163 @@
+.cheat-game {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  background: #bfe3ee;
+  font-family: inherit;
+  color: #2c2430;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+}
+
+.cheat-none {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+}
+
+.cheat-stars {
+  position: absolute;
+  top: calc(58px + env(safe-area-inset-top));
+  left: calc(16px + env(safe-area-inset-left));
+  display: flex;
+  gap: 3px;
+  pointer-events: none;
+}
+
+.cheat-stars svg {
+  width: 30px;
+  height: 30px;
+  fill: rgb(44 36 48 / 0.16);
+  stroke: #2c2430;
+  stroke-width: 1.6;
+  stroke-linejoin: round;
+}
+
+.cheat-stars [data-got] {
+  fill: #ffc93c;
+  animation: cheat-pop 0.45s cubic-bezier(0.2, 1.6, 0.4, 1);
+}
+
+.cheat-says {
+  position: absolute;
+  top: 21%;
+  left: 50%;
+  max-width: min(84%, 34rem);
+  margin: 0;
+  translate: -50% 0;
+  font-size: clamp(1.4rem, 4.6vw, 2.4rem);
+  font-weight: 800;
+  line-height: 1.1;
+  text-align: center;
+  text-wrap: balance;
+  color: #fff;
+  text-shadow: 0 2px 0 #2c2430, 0 0 14px rgb(44 36 48 / 0.6);
+  pointer-events: none;
+  animation: cheat-pop 0.35s cubic-bezier(0.2, 1.6, 0.4, 1);
+}
+
+.cheat-stick {
+  position: absolute;
+  width: 124px;
+  height: 124px;
+  margin: -62px;
+  border: 2px solid rgb(255 255 255 / 0.75);
+  border-radius: 50%;
+  background: rgb(44 36 48 / 0.14);
+  pointer-events: none;
+}
+
+.cheat-stick i {
+  position: absolute;
+  inset: 34px;
+  border-radius: 50%;
+  background: #fff;
+}
+
+.cheat-hands {
+  position: absolute;
+  right: calc(18px + env(safe-area-inset-right));
+  bottom: 28px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 10px;
+}
+
+.cheat-hands button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  height: 46px;
+  padding: 0 18px;
+  border: 2px solid #2c2430;
+  border-radius: 23px;
+  background: #fff;
+  color: #2c2430;
+  font: inherit;
+  font-weight: 700;
+  touch-action: none;
+}
+
+.cheat-hands button:active {
+  background: #ffc93c;
+}
+
+.cheat-hands kbd {
+  font: inherit;
+  font-size: 0.8em;
+  font-weight: 600;
+  opacity: 0.55;
+}
+
+.cheat-hands .cheat-jump {
+  display: none;
+}
+
+@media (pointer: coarse) {
+  .cheat-hands kbd {
+    display: none;
+  }
+
+  .cheat-hands .cheat-jump {
+    display: grid;
+    place-items: center;
+    width: 84px;
+    height: 84px;
+    padding: 0;
+    border-radius: 50%;
+  }
+
+  .cheat-hands {
+    bottom: calc(168px + env(safe-area-inset-bottom));
+  }
+
+  @media (orientation: landscape) {
+    .cheat-hands {
+      bottom: calc(22px + env(safe-area-inset-bottom));
+    }
+  }
+}
+
+@keyframes cheat-pop {
+  from {
+    scale: 0.5;
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cheat-says,
+  .cheat-stars [data-got] {
+    animation: none;
+  }
+}
+
+/* The sky behind these may be any colour, night included */
+h1,
+.cheat-stars {
+  filter: drop-shadow(0 0 1px #fffaf0) drop-shadow(0 0 1px #fffaf0) drop-shadow(0 0 2px #fffaf0);
+}

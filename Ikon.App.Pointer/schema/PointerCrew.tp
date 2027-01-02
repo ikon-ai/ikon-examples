@@ -1,0 +1,10 @@
+# Server -> the browser of the person who is helped: the friends who watch. Pictures go to them only while there are any.
+type    = "PointerCrew"
+version = 1
+
+[namespaces]
+csharp     = "Ikon.App.Pointer.Protocol"
+typescript = ""
+
+[fields]
+Names = "string[]"

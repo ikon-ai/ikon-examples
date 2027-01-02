@@ -1,0 +1,1141 @@
+/* The look of branding/brand.md. The same colours are in the theme in ClearDeskApp.cs */
+.cd {
+  --cd-desk: #edf0f5;
+  --cd-sheet: #ffffff;
+  --cd-ink: #161a26;
+  --cd-soft: #5c6478;
+  --cd-faint: #98a0b3;
+  --cd-rule: #dce1ea;
+  --cd-wash: #e1e6ee;
+  --cd-sun: #ff7a45;
+  --cd-sun-soft: #ffe4d6;
+  --cd-lane-0: #ff7a45;
+  --cd-lane-1: #ffb55c;
+  --cd-lane-2: #7c9bd1;
+  --cd-lane-3: #9aa6b8;
+  --cd-lane-4: #c7cdd8;
+  --cd-sans: 'Figtree', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  background: var(--cd-desk);
+  color: var(--cd-ink);
+  font-family: var(--cd-sans);
+  font-feature-settings: 'tnum';
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: auto auto minmax(0, 1fr);
+  overflow: hidden;
+}
+
+.cd [data-lane='0'] { --lane: var(--cd-lane-0); }
+.cd [data-lane='1'] { --lane: var(--cd-lane-1); }
+.cd [data-lane='2'] { --lane: var(--cd-lane-2); }
+.cd [data-lane='3'] { --lane: var(--cd-lane-3); }
+.cd [data-lane='4'] { --lane: var(--cd-lane-4); }
+
+/* The desk's own buttons. The buttons that the server places in it keep the theme's look, so this names no bare "button" */
+:where(.cd-card, .cd-done, .cd-chip, .cd-copy, .cd-link, .cd-tab, .cd-move button, .cd-switch button, .cd-bar button, .cd-facts button, .cd-choice-picks button) {
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+}
+
+:where(.cd-card, .cd-done, .cd-chip, .cd-copy, .cd-link, .cd-tab, .cd-move button, .cd-switch button, .cd-bar button, .cd-facts button, .cd-choice-picks button):focus-visible {
+  outline: 2px solid var(--cd-ink);
+  outline-offset: 2px;
+}
+
+/* What went wrong lies over the page, so that it shows whichever view a phone is on */
+.cd-alert {
+  position: absolute;
+  top: 60px;
+  left: 50%;
+  z-index: 20;
+  width: min(520px, calc(100% - 24px));
+  transform: translateX(-50%);
+}
+
+/* The top bar */
+.cd-top {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  height: 56px;
+  padding: 0 20px 0 24px;
+}
+
+.cd-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.cd-brand-mark {
+  display: flex;
+  align-items: flex-end;
+  gap: 2.5px;
+  height: 18px;
+}
+
+.cd-brand-mark i {
+  width: 4px;
+  border-radius: 2px;
+  background: var(--lane);
+}
+
+.cd-brand-mark i:nth-child(1) { height: 18px; }
+.cd-brand-mark i:nth-child(2) { height: 14px; }
+.cd-brand-mark i:nth-child(3) { height: 10px; }
+.cd-brand-mark i:nth-child(4) { height: 7px; }
+.cd-brand-mark i:nth-child(5) { height: 4px; }
+
+.cd-brand-name {
+  font-size: 17px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.cd-switch {
+  display: flex;
+  padding: 3px;
+  border-radius: 999px;
+  background: var(--cd-wash);
+}
+
+.cd .cd-switch button {
+  height: 28px;
+  padding: 0 12px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--cd-soft);
+}
+
+.cd .cd-switch button.is-on {
+  background: var(--cd-sheet);
+  color: var(--cd-ink);
+  box-shadow: 0 1px 2px rgb(22 26 38 / 0.08);
+}
+
+.cd-count {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  margin-left: 8px;
+  min-width: 0;
+}
+
+.cd-count-number {
+  display: inline-block;
+  font-size: 26px;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1;
+  animation: cd-tick 0.35s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.cd-count-label {
+  font-size: 13px;
+  color: var(--cd-soft);
+  white-space: nowrap;
+}
+
+.cd-count-reading {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  margin-left: 8px;
+  font-size: 13px;
+  color: var(--cd-soft);
+  white-space: nowrap;
+}
+
+.cd-top-actions {
+  margin-left: auto;
+  min-width: 0;
+}
+
+.cd-dot {
+  width: 7px;
+  height: 7px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: var(--cd-sun);
+  animation: cd-beat 1.1s ease-in-out infinite;
+}
+
+/* The five lanes */
+.cd-board {
+  padding: 4px 20px 0;
+  min-width: 0;
+}
+
+.cd-lanes {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.cd-lane {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  height: 264px;
+  padding: 10px 6px 6px;
+  border-radius: 16px;
+  background: rgb(255 255 255 / 0.55);
+}
+
+.cd-lane-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  padding: 0 8px 8px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.cd-lane-dot {
+  width: 9px;
+  height: 9px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: var(--lane);
+}
+
+.cd-lane-name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.cd-lane-count {
+  margin-left: auto;
+  color: var(--cd-soft);
+  font-weight: 500;
+}
+
+.cd-lane-cards {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 5px;
+  min-height: 0;
+  padding: 1px 2px 4px;
+  overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: var(--cd-rule) transparent;
+}
+
+.cd-lane-empty {
+  margin: auto;
+  font-size: 13px;
+  color: var(--cd-faint);
+}
+
+.cd-card {
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  gap: 1px;
+  width: 100%;
+  padding: 8px 10px 8px 12px;
+  border: 0;
+  border-left: 3px solid var(--lane);
+  border-radius: 10px;
+  background: var(--cd-sheet);
+  box-shadow: 0 1px 2px rgb(22 26 38 / 0.05);
+  text-align: left;
+  will-change: transform;
+  transition: box-shadow 0.15s ease;
+}
+
+.cd-card:hover {
+  box-shadow: 0 3px 10px rgb(22 26 38 / 0.1);
+}
+
+.cd-card.is-open {
+  box-shadow: 0 0 0 2px var(--cd-ink);
+}
+
+.cd-card.is-done {
+  border-left-color: var(--cd-rule);
+  background: rgb(255 255 255 / 0.5);
+  box-shadow: none;
+  color: var(--cd-faint);
+}
+
+.cd-card.is-done.is-open {
+  box-shadow: 0 0 0 2px var(--cd-faint);
+}
+
+.cd-card-top {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+}
+
+.cd-card-who {
+  overflow: hidden;
+  font-size: 13.5px;
+  font-weight: 600;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.cd-card-tag {
+  flex-shrink: 0;
+  margin-left: auto;
+  font-size: 11.5px;
+  font-weight: 500;
+  color: var(--cd-soft);
+}
+
+.cd-card.is-flagged .cd-card-tag {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: var(--cd-ink);
+  color: #fff;
+  font-weight: 700;
+}
+
+.cd-card-subject {
+  overflow: hidden;
+  font-size: 12.5px;
+  color: var(--cd-soft);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.cd-card.is-done .cd-card-subject {
+  color: var(--cd-faint);
+}
+
+.cd-under {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-height: 34px;
+  padding: 4px 4px 0;
+}
+
+.cd-keys {
+  flex-shrink: 0;
+  margin: 0;
+  font-size: 12px;
+  color: var(--cd-faint);
+  white-space: nowrap;
+}
+
+.cd-notice {
+  margin: 2px 4px 0;
+  font-size: 12.5px;
+  color: var(--cd-soft);
+}
+
+/* One conversation, and its draft beside it */
+.cd-main {
+  display: grid;
+  grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr);
+  gap: 10px;
+  min-height: 0;
+  padding: 6px 20px 16px;
+}
+
+.cd-thread,
+.cd-draft {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  min-height: 0;
+  border-radius: 18px;
+  background: var(--cd-sheet);
+  box-shadow: 0 1px 2px rgb(22 26 38 / 0.05);
+}
+
+.cd-thread-head {
+  padding: 18px 24px 12px;
+  border-bottom: 1px solid var(--cd-rule);
+}
+
+.cd-thread-title {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.cd-thread-title h1 {
+  margin: 0;
+  font-size: 19px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.25;
+}
+
+.cd-thread-acts {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  gap: 10px;
+}
+
+.cd-move {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  padding: 3px 5px;
+  border-radius: 999px;
+  background: var(--cd-desk);
+}
+
+.cd-move button {
+  position: relative;
+  width: 22px;
+  height: 22px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+}
+
+.cd-move button::after {
+  content: '';
+  position: absolute;
+  inset: 6px;
+  border-radius: 50%;
+  background: var(--lane);
+  transition: inset 0.15s ease;
+}
+
+.cd-move button:hover::after {
+  inset: 4px;
+}
+
+.cd-move button.is-on {
+  background: var(--cd-sheet);
+  box-shadow: 0 0 0 1.5px var(--cd-ink);
+}
+
+.cd-done {
+  height: 30px;
+  padding: 0 14px;
+  border: 1px solid var(--cd-rule);
+  border-radius: 999px;
+  background: var(--cd-sheet);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.cd-done:hover {
+  border-color: var(--cd-ink);
+}
+
+.cd .cd-done.is-on {
+  border-color: var(--cd-ink);
+  background: var(--cd-ink);
+  color: #fff;
+}
+
+.cd-why {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 8px;
+  margin: 10px 0 0;
+  font-size: 13.5px;
+  line-height: 1.45;
+}
+
+.cd-why .cd-lane-dot {
+  align-self: center;
+}
+
+.cd-why-by {
+  color: var(--cd-faint);
+  font-size: 12.5px;
+}
+
+.cd-why-text {
+  color: var(--cd-soft);
+}
+
+.cd .cd-link {
+  padding: 0;
+  border: 0;
+  background: none;
+  font-size: 12.5px;
+  color: var(--cd-soft);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.cd-suspect {
+  margin: 10px 0 0;
+  padding: 9px 12px;
+  border-left: 3px solid var(--cd-ink);
+  border-radius: 8px;
+  background: var(--cd-desk);
+  font-size: 13.5px;
+  font-weight: 500;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+
+.cd-facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin: 12px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.cd-facts li {
+  display: inline-flex;
+  align-items: center;
+  height: 24px;
+  padding: 0 9px;
+  border-radius: 999px;
+  background: var(--cd-desk);
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--cd-soft);
+  white-space: nowrap;
+}
+
+.cd-facts li.is-warm {
+  background: var(--cd-sun-soft);
+  color: var(--cd-ink);
+}
+
+.cd-facts li:has(button) {
+  padding: 0;
+  background: none;
+}
+
+.cd-facts button {
+  height: 24px;
+  padding: 0 9px;
+  border: 1px solid var(--cd-rule);
+  border-radius: 999px;
+  background: var(--cd-sheet);
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--cd-ink);
+}
+
+.cd-facts button:hover,
+.cd-facts button.is-on {
+  border-color: var(--cd-ink);
+}
+
+.cd-messages {
+  flex: 1;
+  min-height: 0;
+  padding: 4px 24px 20px;
+  overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: var(--cd-rule) transparent;
+}
+
+.cd-message {
+  padding: 16px 0;
+  border-bottom: 1px solid var(--cd-rule);
+}
+
+.cd-message:last-child {
+  border-bottom: 0;
+}
+
+.cd-from {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 2px 8px;
+}
+
+.cd-from-name {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.cd-from-mail {
+  font-size: 12.5px;
+  color: var(--cd-soft);
+  overflow-wrap: anywhere;
+}
+
+.cd-from-mail.is-flagged {
+  padding: 0 6px;
+  border-radius: 5px;
+  background: var(--cd-ink);
+  color: #fff;
+  font-weight: 600;
+}
+
+.cd-from-when {
+  margin-left: auto;
+  font-size: 12px;
+  color: var(--cd-faint);
+  white-space: nowrap;
+}
+
+.cd-to,
+.cd-warn-line {
+  margin: 2px 0 0;
+  font-size: 12px;
+  color: var(--cd-faint);
+  overflow-wrap: anywhere;
+}
+
+.cd-warn-line {
+  color: var(--cd-ink);
+  font-weight: 500;
+}
+
+.cd-text {
+  margin: 10px 0 0;
+  font-size: 14.5px;
+  line-height: 1.6;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.cd-message.is-mine .cd-text {
+  color: var(--cd-soft);
+}
+
+.cd-mark {
+  padding: 2px 0;
+  border-radius: 3px;
+  background: linear-gradient(var(--cd-sun-soft), var(--cd-sun-soft)) no-repeat left / 100% 100%;
+  box-shadow: 0 1.5px 0 var(--cd-sun);
+  color: var(--cd-ink);
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+  animation: cd-light 0.5s ease-out;
+}
+
+.cd-files {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin: 10px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.cd-file {
+  padding: 3px 9px;
+  border: 1px dashed var(--cd-rule);
+  border-radius: 7px;
+  font-size: 12px;
+  color: var(--cd-soft);
+  overflow-wrap: anywhere;
+}
+
+.cd-quiet {
+  margin: 0;
+  font-size: 12.5px;
+  line-height: 1.5;
+  color: var(--cd-soft);
+}
+
+/* The draft */
+.cd-draft-scroll {
+  flex: 1;
+  min-height: 0;
+  padding: 18px 24px 8px;
+  overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: var(--cd-rule) transparent;
+}
+
+.cd-draft-to {
+  margin: 0 0 12px;
+  font-size: 12.5px;
+  color: var(--cd-soft);
+  overflow-wrap: anywhere;
+}
+
+.cd-letter {
+  font-size: 15.5px;
+  line-height: 1.55;
+}
+
+.cd-letter-edge {
+  margin: 0 0 8px;
+  color: var(--cd-soft);
+  white-space: pre-line;
+}
+
+.cd-letter-sign {
+  margin: 10px 0 0;
+}
+
+.cd-line {
+  margin: 0 -8px 2px;
+  padding: 5px 8px;
+  border-radius: 9px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.cd-line:hover {
+  background: var(--cd-desk);
+}
+
+.cd-line.is-lit {
+  background: var(--cd-sun-soft);
+}
+
+.cd-line.is-struck {
+  cursor: default;
+  color: var(--cd-faint);
+}
+
+.cd-line.is-struck:hover {
+  background: none;
+}
+
+.cd-line-why {
+  display: block;
+  font-size: 12px;
+  line-height: 1.4;
+  color: var(--cd-soft);
+}
+
+.cd .cd-chip {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 17px;
+  height: 17px;
+  margin-left: 6px;
+  padding: 0 4px;
+  border: 0;
+  border-radius: 6px;
+  background: var(--cd-ink);
+  color: #fff;
+  font-size: 10.5px;
+  font-weight: 700;
+  vertical-align: 2px;
+}
+
+.cd .cd-line.is-lit .cd-chip {
+  background: var(--cd-sun);
+}
+
+.cd-choice {
+  margin: 6px -8px;
+  padding: 10px 12px 12px;
+  border: 1.5px dashed var(--cd-sun);
+  background: var(--cd-sheet);
+}
+
+.cd-choice:hover {
+  background: var(--cd-sheet);
+}
+
+.cd-choice.is-lit {
+  background: #fff8f4;
+}
+
+.cd-choice-label {
+  margin: 0 0 2px;
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--cd-sun);
+}
+
+.cd-choice-text {
+  margin: 0 0 9px;
+}
+
+.cd-choice.is-out .cd-choice-text {
+  color: var(--cd-faint);
+  text-decoration: line-through;
+}
+
+.cd-choice-picks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.cd-choice-picks button {
+  height: 32px;
+  padding: 0 13px;
+  border: 1px solid var(--cd-rule);
+  border-radius: 999px;
+  background: var(--cd-sheet);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.cd-choice-picks button:hover {
+  border-color: var(--cd-ink);
+}
+
+.cd .cd-choice-picks button.is-on {
+  border-color: var(--cd-ink);
+  background: var(--cd-ink);
+  color: #fff;
+}
+
+.cd-support {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin: 14px 0 0;
+  padding: 12px 14px;
+  border-radius: 12px;
+  background: var(--cd-desk);
+  list-style: none;
+}
+
+.cd-support li {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+.cd-support-from {
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--cd-soft);
+}
+
+.cd-support-words {
+  overflow-wrap: anywhere;
+}
+
+.cd-draft-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 14px;
+  padding-bottom: 6px;
+}
+
+.cd-copy {
+  flex-shrink: 0;
+  height: 34px;
+  padding: 0 18px;
+  border: 1px solid var(--cd-ink);
+  border-radius: 999px;
+  background: var(--cd-sheet);
+  font-size: 13.5px;
+  font-weight: 600;
+}
+
+.cd .cd-copy:hover:not(:disabled) {
+  background: var(--cd-ink);
+  color: #fff;
+}
+
+.cd .cd-copy:disabled {
+  border-color: var(--cd-rule);
+  color: var(--cd-faint);
+  cursor: default;
+}
+
+.cd-composer {
+  padding: 8px 16px 14px;
+}
+
+.cd-composer:empty {
+  display: none;
+}
+
+.cd-status {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin: 6px 0;
+  font-size: 14px;
+  color: var(--cd-soft);
+}
+
+.cd-none {
+  grid-column: 1 / -1;
+  justify-content: center;
+}
+
+.cd-calm {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 28px 0 12px;
+}
+
+.cd-calm-line {
+  margin: 0;
+  font-size: 19px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.cd-bar,
+.cd-tabs {
+  display: none;
+}
+
+@keyframes cd-beat {
+  0%, 100% { transform: scale(0.7); opacity: 0.5; }
+  50% { transform: scale(1); opacity: 1; }
+}
+
+@keyframes cd-tick {
+  from { transform: translateY(-7px); opacity: 0; }
+  to { transform: none; opacity: 1; }
+}
+
+@keyframes cd-light {
+  from { background-size: 0% 100%; }
+  to { background-size: 100% 100%; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cd-dot,
+  .cd-count-number,
+  .cd-mark {
+    animation: none;
+  }
+}
+
+/* In a low window the lanes are less tall, so that the conversation has room */
+@media (max-height: 820px) and (min-width: 900px) {
+  .cd-lane {
+    height: 208px;
+  }
+}
+
+/* A phone: the lanes are one view and the conversation is another */
+.cd.is-narrow {
+  grid-template-rows: auto minmax(0, 1fr);
+}
+
+.cd.is-narrow .cd-top {
+  gap: 10px;
+  height: 52px;
+  padding: 0 10px 0 14px;
+}
+
+.cd.is-narrow .cd-brand-name,
+.cd.is-narrow .cd-count-label {
+  display: none;
+}
+
+.cd.is-narrow .cd-count {
+  margin-left: 0;
+}
+
+.cd.is-narrow .cd-count-reading {
+  margin-left: 2px;
+  font-size: 12px;
+}
+
+.cd.is-narrow .cd-board {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  padding: 2px 12px 10px;
+}
+
+.cd.is-narrow.is-thread .cd-board,
+.cd.is-narrow.is-lanes .cd-main {
+  display: none;
+}
+
+.cd.is-narrow .cd-tabs {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 6px;
+  margin-bottom: 10px;
+}
+
+.cd-tab {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1px;
+  min-height: 58px;
+  padding: 8px 2px 7px;
+  border: 0;
+  border-top: 3px solid var(--lane);
+  border-radius: 12px;
+  background: rgb(255 255 255 / 0.55);
+}
+
+.cd-tab.is-on {
+  background: var(--cd-sheet);
+  box-shadow: 0 0 0 2px var(--cd-ink);
+}
+
+.cd-tab-count {
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.cd-tab-name {
+  font-size: 11.5px;
+  font-weight: 500;
+  color: var(--cd-soft);
+}
+
+.cd.is-narrow .cd-lanes {
+  display: block;
+  flex: 1;
+  min-height: 0;
+}
+
+.cd.is-narrow .cd-lane {
+  height: 100%;
+  padding: 12px 8px 8px;
+}
+
+.cd.is-narrow .cd-lane-head {
+  font-size: 15px;
+}
+
+.cd.is-narrow .cd-lane-cards {
+  gap: 7px;
+}
+
+.cd.is-narrow .cd-card {
+  padding: 12px 12px 12px 14px;
+}
+
+.cd.is-narrow .cd-card-who {
+  font-size: 15px;
+}
+
+.cd.is-narrow .cd-card-subject {
+  font-size: 13.5px;
+}
+
+.cd.is-narrow .cd-under {
+  min-height: 0;
+  padding-top: 8px;
+}
+
+.cd.is-narrow .cd-main {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 0 12px 12px;
+  overflow-y: auto;
+}
+
+.cd.is-narrow .cd-bar {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  display: flex;
+  gap: 8px;
+  padding: 2px 0 8px;
+  background: var(--cd-desk);
+}
+
+.cd-bar button {
+  height: 44px;
+  min-width: 52px;
+  padding: 0 16px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--cd-sheet);
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.cd-bar button:first-child {
+  margin-right: auto;
+}
+
+.cd.is-narrow .cd-thread,
+.cd.is-narrow .cd-draft {
+  flex-shrink: 0;
+  min-height: auto;
+}
+
+.cd.is-narrow .cd-thread-head {
+  padding: 16px 16px 12px;
+}
+
+.cd.is-narrow .cd-thread-title {
+  flex-direction: column;
+  gap: 10px;
+}
+
+.cd.is-narrow .cd-move button {
+  width: 34px;
+  height: 34px;
+}
+
+.cd.is-narrow .cd-move button::after {
+  inset: 11px;
+}
+
+.cd.is-narrow .cd-done {
+  height: 40px;
+  padding: 0 20px;
+  font-size: 15px;
+}
+
+.cd.is-narrow .cd-messages,
+.cd.is-narrow .cd-draft-scroll {
+  overflow: visible;
+  padding-left: 16px;
+  padding-right: 16px;
+}
+
+.cd.is-narrow .cd-choice-picks button,
+.cd.is-narrow .cd-copy {
+  height: 44px;
+  padding: 0 18px;
+  font-size: 15px;
+}
+
+.cd.is-narrow .cd-facts li,
+.cd.is-narrow .cd-facts button {
+  height: 30px;
+  font-size: 13px;
+}
+
+.cd.is-narrow .cd-composer {
+  padding: 6px 10px 12px;
+}
+
+/* "This is fine" and "Flag it again" stand in the line they belong to, and read as part of it */
+.cd-suspect .cd-link,
+.cd-warn-line .cd-link {
+  font-size: inherit;
+  font-weight: 600;
+  color: var(--cd-ink);
+}
+
+.cd-thread-head .cd-warn-line {
+  margin-top: 8px;
+  font-size: 12.5px;
+  line-height: 1.45;
+}
+
+.cd.is-narrow .cd-keys {
+  white-space: normal;
+}

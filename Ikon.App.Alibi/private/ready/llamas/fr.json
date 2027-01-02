@@ -1,0 +1,187 @@
+{
+  "Id": "fr-llamas",
+  "Language": "fr",
+  "Title": "Quatre lamas et pas de portail",
+  "Happened": "À 10:30, quelqu'un a ouvert l'Enclos et a laissé quatre lamas primés partir dans la fête du village.",
+  "Picture": "rooms/llamas.jpg",
+  "Plot": {
+    "Culprit": 3,
+    "Scene": 2,
+    "Time": 1,
+    "Places": 5,
+    "Paths": [
+      [
+        2,
+        3,
+        3,
+        4
+      ],
+      [
+        2,
+        1,
+        1,
+        0
+      ],
+      [
+        2,
+        1,
+        3,
+        0
+      ],
+      [
+        0,
+        2,
+        3,
+        2
+      ]
+    ],
+    "Lies": [
+      {
+        "Suspect": 3,
+        "Time": 1,
+        "Place": 3
+      },
+      {
+        "Suspect": 0,
+        "Time": 1,
+        "Place": 4
+      }
+    ],
+    "Proofs": [
+      {
+        "Time": 1,
+        "Place": 4,
+        "Who": null
+      },
+      {
+        "Time": 3,
+        "Place": 0,
+        "Who": 1
+      },
+      {
+        "Time": 2,
+        "Place": 3,
+        "Who": 0
+      }
+    ],
+    "Touchy": [
+      1,
+      2,
+      3,
+      1
+    ]
+  },
+  "Times": [
+    "10:00",
+    "10:30",
+    "11:00",
+    "11:30"
+  ],
+  "Places": [
+    "Boulangerie",
+    "Verger",
+    "Enclos",
+    "Grange",
+    "Salon"
+  ],
+  "Suspects": [
+    {
+      "Name": "Rufus",
+      "Role": "maire",
+      "Look": {
+        "Body": "Round",
+        "Skin": "Peach",
+        "Hair": "None",
+        "HairColor": "Ginger",
+        "Hat": "Top",
+        "Glasses": "Monocle",
+        "FacialHair": "Moustache",
+        "Outfit": "Suit",
+        "Cloth": "Poppy",
+        "Trim": "Butter"
+      },
+      "Voice": "Daniel",
+      "Manner": "Pompous and booming, speaks as if to a crowd, and always comes back to the ribbon he is going to cut.",
+      "Confession": "Bon, d'accord ! À 10:30, j'étais dans la grange, en train d'essayer l'écharpe du prix. Elle est faite pour une chèvre, et elle me va mieux !",
+      "Offended": "Moi ? Un maire ouvre les fêtes, mon ami, pas les portails !"
+    },
+    {
+      "Name": "Ingrid",
+      "Role": "factrice",
+      "Look": {
+        "Body": "Tall",
+        "Skin": "Porcelain",
+        "Hair": "Bob",
+        "HairColor": "Blond",
+        "Hat": "Cap",
+        "Glasses": "Square",
+        "FacialHair": "None",
+        "Outfit": "Uniform",
+        "Cloth": "Sky",
+        "Trim": "Butter"
+      },
+      "Voice": "Alice",
+      "Manner": "Exact and brisk, counts everything, and always comes back to letters with too few stamps.",
+      "Confession": "",
+      "Offended": "Moi ? Je n'ai jamais ouvert quoi que ce soit qui ne m'était pas adressé."
+    },
+    {
+      "Name": "Tobias",
+      "Role": "apiculteur",
+      "Look": {
+        "Body": "Sturdy",
+        "Skin": "Umber",
+        "Hair": "Short",
+        "HairColor": "Grey",
+        "Hat": "Straw",
+        "Glasses": "None",
+        "FacialHair": "Beard",
+        "Outfit": "Overalls",
+        "Cloth": "Leaf",
+        "Trim": "Butter"
+      },
+      "Voice": "Bill",
+      "Manner": "Slow and calm, long pauses, compares everything to bees, and asks what the bees would say.",
+      "Confession": "",
+      "Offended": "Moi ? Non. Les abeilles vous l'auraient dit."
+    },
+    {
+      "Name": "Wilma",
+      "Role": "professeure de tricot",
+      "Look": {
+        "Body": "Small",
+        "Skin": "Honey",
+        "Hair": "Afro",
+        "HairColor": "Brown",
+        "Hat": "None",
+        "Glasses": "Round",
+        "FacialHair": "None",
+        "Outfit": "Jumper",
+        "Cloth": "Pink",
+        "Trim": "Teal"
+      },
+      "Voice": "Jessica",
+      "Manner": "Chatty and warm, starts in the middle of a story, and always comes back to how soft something is.",
+      "Confession": "Oh, bon, d'accord ! J'étais dans l'Enclos à 10:30 ! Ils avaient l'air si bien au chaud dans toute cette laine, et ils m'ont regardée !",
+      "Offended": "Moi ? Je comptais mes mailles ! Maintenant, je dois tout recommencer."
+    }
+  ],
+  "Things": [
+    {
+      "Name": "Petite pancarte",
+      "Kind": "Note",
+      "Text": "Une pancarte de la porte du salon : « Urgence théière. Je reviens vite. » Elle a été accrochée à 10:30, sans plus personne à l'intérieur."
+    },
+    {
+      "Name": "Reçu",
+      "Kind": "Receipt",
+      "Text": "Un reçu de la boulangerie, 11:30 : un petit pain, deux timbres, payé par Ingrid."
+    },
+    {
+      "Name": "Photo du prix",
+      "Kind": "Camera",
+      "Text": "La photo de cet appareil date de 11:00 : Rufus dans la grange, en train de serrer la main d'une chèvre."
+    }
+  ],
+  "Ending": "Wilma avait promis aux lamas de leur montrer le château gonflable, et elle tient toujours ses promesses. Les quatre vont bien, et l'un d'eux a gagné un gâteau."
+}

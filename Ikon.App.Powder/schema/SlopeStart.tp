@@ -1,0 +1,13 @@
+# Server to one rider: the start has been set. Sent again when it moves, because everybody is ready.
+type    = "SlopeStart"
+version = 1
+
+[namespaces]
+csharp     = "Ikon.App.Powder.Protocol"
+typescript = ""
+
+[fields]
+# Which of this rider's rides it is about
+Ride = "int32"
+# Milliseconds from now
+InMs = "int32"

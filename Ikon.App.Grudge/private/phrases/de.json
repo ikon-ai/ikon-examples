@@ -1,0 +1,98 @@
+{
+  "facts": {
+    "dodgesLeft": [
+      "Du weichst nach links aus, {name}. {n} von {of} Mal."
+    ],
+    "dodgesRight": [
+      "Du weichst nach rechts aus, {name}. {n} von {of} Mal."
+    ],
+    "dodgesBack": [
+      "Du springst nach hinten, {name}. {n} von {of} Mal."
+    ],
+    "hidesBehindPillar": [
+      "Schon wieder hinter dem Lippenstift, {name}? Bei {n} von {of} Angriffen!"
+    ],
+    "throwsFromFar": [
+      "Du wirfst von weit weg, {name}. {n} von {of} Würfen."
+    ],
+    "staysClose": [
+      "Du stehst direkt unter meiner Nase, {name}. Bei {n} von {of} Würfen."
+    ],
+    "helpsSameFriend": [
+      "Du rennst immer zu {friend}, {name}. {n} von {of} Mal."
+    ],
+    "fallsForAttack": [
+      "Derselbe Trick hat dich {n} Mal erwischt, {name}. {n} Mal!"
+    ]
+  },
+  "factsAboutAll": {
+    "dodgesLeft": [
+      "Ihr weicht alle nach links aus. {n} von {of} Mal!"
+    ],
+    "dodgesRight": [
+      "Ihr weicht alle nach rechts aus. {n} von {of} Mal!"
+    ],
+    "dodgesBack": [
+      "Ihr springt alle nach hinten. {n} von {of} Mal!"
+    ],
+    "hidesBehindPillar": [
+      "Ihr versteckt euch alle hinter meinem Lippenstift. {n} von {of} Mal!"
+    ],
+    "throwsFromFar": [
+      "Ihr werft alle von weit weg. {n} von {of} Würfen!"
+    ],
+    "staysClose": [
+      "Ihr steht alle unter meiner Nase. Bei {n} von {of} Würfen!"
+    ],
+    "fallsForAttack": [
+      "Derselbe Trick hat euch {n} Mal erwischt!"
+    ]
+  },
+  "threats": {
+    "dodgesLeft": [
+      "Meine andere Hand wartet dort."
+    ],
+    "dodgesRight": [
+      "Meine andere Hand wartet dort."
+    ],
+    "dodgesBack": [
+      "Pass auf, was hinter dir ist."
+    ],
+    "hidesBehindPillar": [
+      "Magst du Parfüm?"
+    ],
+    "throwsFromFar": [
+      "Schau, was ich gefunden habe. Einen Spiegel!"
+    ],
+    "staysClose": [
+      "Mein Arm braucht etwas Bewegung."
+    ],
+    "helpsSameFriend": [
+      "Ich komme auch dorthin."
+    ],
+    "fallsForAttack": [
+      "Also, hier kommt er wieder."
+    ]
+  },
+  "began": [
+    "Wer... hat... mein Haar berührt?",
+    "Mein Haar! Das wirst du büßen!"
+  ],
+  "nothing": [
+    "Du bist schwer zu durchschauen. Wie lästig.",
+    "Ich behalte euch im Auge. Euch alle."
+  ],
+  "won": [
+    "Seht euch das an. Jedes Haar sitzt.",
+    "Ich habe gewonnen, und ich bin umwerfend. Wieder!"
+  ],
+  "beaten": [
+    "Mein Haar! Das merke ich mir. Ich merke mir alles!"
+  ],
+  "deaf": [
+    "Das habe ich nicht gehört. Ich habe meinem Haar zugehört."
+  ],
+  "hello": [
+    "Anschauen ja, Haare anfassen nein."
+  ]
+}

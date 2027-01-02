@@ -1,0 +1,159 @@
+{
+  "Id": "pl-cake",
+  "Language": "pl",
+  "Title": "Tort bez środka",
+  "Happened": "O 3:00 w spiżarni ktoś zjadł cały środek z weselnego tortu.",
+  "Picture": "rooms/cake.jpg",
+  "Plot": {
+    "Culprit": 0,
+    "Scene": 1,
+    "Time": 2,
+    "Places": 4,
+    "Paths": [
+      [
+        2,
+        1,
+        1,
+        2
+      ],
+      [
+        0,
+        2,
+        3,
+        0
+      ],
+      [
+        3,
+        3,
+        2,
+        0
+      ]
+    ],
+    "Lies": [
+      {
+        "Suspect": 0,
+        "Time": 2,
+        "Place": 3
+      },
+      {
+        "Suspect": 1,
+        "Time": 2,
+        "Place": 0
+      }
+    ],
+    "Proofs": [
+      {
+        "Time": 1,
+        "Place": 1,
+        "Who": 0
+      },
+      {
+        "Time": 0,
+        "Place": 0,
+        "Who": 1
+      },
+      {
+        "Time": 2,
+        "Place": 0,
+        "Who": null
+      }
+    ],
+    "Touchy": [
+      2,
+      2,
+      2
+    ]
+  },
+  "Times": [
+    "2:00",
+    "2:30",
+    "3:00",
+    "3:30"
+  ],
+  "Places": [
+    "Szklarnia",
+    "Spiżarnia",
+    "Taras",
+    "Piwnica"
+  ],
+  "Suspects": [
+    {
+      "Name": "Dotty",
+      "Role": "ciocia babcia",
+      "Look": {
+        "Body": "Small",
+        "Skin": "Porcelain",
+        "Hair": "Bun",
+        "HairColor": "White",
+        "Hat": "Flowers",
+        "Glasses": "Round",
+        "FacialHair": "None",
+        "Outfit": "Dress",
+        "Cloth": "Plum",
+        "Trim": "Butter"
+      },
+      "Voice": "Lily",
+      "Manner": "Sweet and grand, calls everybody dear, and always comes back to how long she has waited for a slice of cake.",
+      "Confession": "Oj, no dobrze, kochanie! Byłam w spiżarni o 3:00. Chciałam tylko sprawdzić, czy środek jest taki puszysty i wilgotny, jak mówili!",
+      "Offended": "Ja? W moim wieku? Jest mi bardzo przykro, kochanie."
+    },
+    {
+      "Name": "Marvin",
+      "Role": "świadek pana młodego",
+      "Look": {
+        "Body": "Tall",
+        "Skin": "Bronze",
+        "Hair": "Curly",
+        "HairColor": "Black",
+        "Hat": "None",
+        "Glasses": "None",
+        "FacialHair": "Moustache",
+        "Outfit": "Suit",
+        "Cloth": "Teal",
+        "Trim": "Butter"
+      },
+      "Voice": "Will",
+      "Manner": "Nervous and terribly polite, apologises to furniture, and always comes back to the speech he has to give.",
+      "Confession": "No dobra, dobra! O 3:00 byłem w piwnicy i ćwiczyłem przemówienie weselne dla ogórków. Były wspaniałą publicznością!",
+      "Offended": "Ja? Bardzo mi przykro, ale nie. Przepraszam. Nie."
+    },
+    {
+      "Name": "Pilar",
+      "Role": "florystka",
+      "Look": {
+        "Body": "Round",
+        "Skin": "Honey",
+        "Hair": "Long",
+        "HairColor": "Brown",
+        "Hat": "None",
+        "Glasses": "None",
+        "FacialHair": "None",
+        "Outfit": "Apron",
+        "Cloth": "Poppy",
+        "Trim": "Cream"
+      },
+      "Voice": "Matilda",
+      "Manner": "Blunt and quick, judges everybody by the plant they would be, and always comes back to her peonies.",
+      "Confession": "",
+      "Offended": "Ja? Ja nawet nie lubię tortu. Ja lubię piwonie."
+    }
+  ],
+  "Things": [
+    {
+      "Name": "Zdjęcie",
+      "Kind": "Photo",
+      "Text": "Zdjęcie Dotty, jak pilnuje tortu w spiżarni. Zegar za nią pokazuje 2:30."
+    },
+    {
+      "Name": "Księga gości",
+      "Kind": "Book",
+      "Text": "Księga gości ze szklarni. Ostatni wpis jest z 2:00: «Marvin. Przywitał się z cytryną.»"
+    },
+    {
+      "Name": "Kartka na drzwiach",
+      "Kind": "Note",
+      "Text": "Kartka z drzwi szklarni: «Podłoga świeżo umyta. Zamknięte o 3:00, w środku nikogo!»"
+    }
+  ],
+  "Ending": "Dotty od dziewiątego roku życia obiecują pierwszy kawałek tortu na każdym weselu i nigdy go nie dostała. Tym razem zaczęła od środka, żeby nikt nie zauważył."
+}

@@ -1,0 +1,119 @@
+.ringer-ink,
+.ringer-paper {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 30;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  overflow: visible;
+}
+
+.ringer-bold {
+  stroke-width: 52;
+}
+
+.ringer-drawn {
+  stroke-dasharray: 1 2;
+  stroke-dashoffset: 1.02;
+  animation: ringer-draw linear forwards;
+}
+
+@keyframes ringer-draw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.ringer-pad {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.ringer-paper {
+  display: block;
+  width: min(100%, 46dvh);
+  aspect-ratio: 1;
+  overflow: hidden;
+  border-radius: 2rem;
+  touch-action: none;
+  cursor: crosshair;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.ringer-pad-row {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.ringer-pad-row button {
+  min-height: 3rem;
+  padding: 0 1.75rem;
+  border: 0;
+  border-radius: 999px;
+  font: 700 1.05rem/1 'Instrument Sans', sans-serif;
+  color: #14160c;
+  background: #fff;
+  cursor: pointer;
+}
+
+.ringer-pad-row .ringer-done {
+  padding: 0 2.5rem;
+  color: #fff;
+  background: #14160c;
+}
+
+.ringer-pad-row button:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+.ringer-pad-row button:focus-visible {
+  outline: 4px solid #14160c;
+  outline-offset: 3px;
+}
+
+.ringer-stage canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+/* What the Ringer says. The stage keeps it beside the Ringer. */
+.ringer-words {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: max-content;
+  padding: 0.6rem 1rem;
+  border-radius: 1.25rem 1.25rem 1.25rem 0.25rem;
+  font: 700 clamp(0.9rem, 1.5vw, 1.25rem)/1.2 'Instrument Sans', sans-serif;
+  color: #fff;
+  background: #14160c;
+  animation: ringer-say 260ms cubic-bezier(0.2, 1.6, 0.4, 1) both;
+}
+
+.ringer-words[data-side='left'] {
+  border-radius: 1.25rem 1.25rem 0.25rem 1.25rem;
+}
+
+@keyframes ringer-say {
+  from {
+    opacity: 0;
+    scale: 0.6;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ringer-drawn {
+    animation: none;
+    stroke-dashoffset: 0;
+  }
+
+  .ringer-words {
+    animation: none;
+  }
+}

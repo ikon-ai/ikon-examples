@@ -1,0 +1,917 @@
+/* The look of branding/brand.md. The same colours are in the theme in FrontPageApp.cs */
+.fp {
+  --fp-ink: #111111;
+  --fp-soft: #63615b;
+  --fp-rule: #e3e1da;
+  --fp-pale: #dcd9d0;
+  --fp-wash: #f3f2ee;
+  --fp-accent: #e0442e;
+  --fp-accent-ink: #b8321e;
+  --fp-ok: #1e7a46;
+  --fp-display: 'Inter Tight', 'Inter', system-ui, sans-serif;
+  --fp-text: 'Newsreader', Georgia, 'Times New Roman', serif;
+  --fp-plain: 'Inter', system-ui, sans-serif;
+  color: var(--fp-ink);
+  font-family: var(--fp-text);
+  width: 100%;
+}
+
+/* The app gives every element the theme's body typeface. Inside a story an element has its parent's, unless a rule below says otherwise */
+.fp * {
+  font-family: inherit;
+}
+
+.fp-label {
+  font: 600 11px/1.4 var(--fp-plain);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--fp-soft);
+  margin: 0;
+}
+
+.fp-quiet {
+  font: 500 13px/1.4 var(--fp-plain);
+  color: var(--fp-ink);
+  background: none;
+  border: 0;
+  padding: 2px 0;
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  text-decoration-color: var(--fp-pale);
+}
+
+.fp-quiet:hover {
+  text-decoration-color: var(--fp-ink);
+}
+
+/* The top of a story */
+.fp-top,
+.fp-part,
+.fp-working {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding-left: 32px;
+  padding-right: 32px;
+}
+
+.fp-top {
+  padding-top: 44px;
+  padding-bottom: 24px;
+}
+
+.fp-headline {
+  font: 800 clamp(36px, 5.2vw, 74px) / 0.99 var(--fp-display);
+  letter-spacing: -0.04em;
+  margin: 16px 0 0;
+  max-width: 15.5em;
+  text-wrap: balance;
+}
+
+.fp-standfirst {
+  font: 400 clamp(19px, 1.75vw, 25px) / 1.42 var(--fp-text);
+  color: #2b2a27;
+  margin: 26px 0 0;
+  max-width: 33em;
+  text-wrap: pretty;
+}
+
+.fp-byline {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 6px 24px;
+  margin-top: 34px;
+  padding-top: 12px;
+  border-top: 1px solid var(--fp-ink);
+  font: 400 12.5px/1.5 var(--fp-plain);
+  color: var(--fp-soft);
+}
+
+.fp-byline-tools {
+  display: flex;
+  gap: 20px;
+  align-items: baseline;
+}
+
+/* A figure in a sentence: press it to see where it comes from */
+.fp-chip {
+  font: 600 0.86em / inherit var(--fp-plain);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.01em;
+  color: var(--fp-ink);
+  padding: 0 0.06em;
+  margin: 0;
+  border: 0;
+  border-bottom: 2px solid var(--fp-accent);
+  border-radius: 0;
+  background: linear-gradient(#fbe4df, #fbe4df) no-repeat 0 100% / 100% 0;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-size 0.18s ease;
+}
+
+.fp-chip:hover,
+.fp-chip:focus-visible {
+  background-size: 100% 100%;
+  outline: none;
+}
+
+.fp-headline .fp-chip {
+  font: inherit;
+  letter-spacing: inherit;
+  padding: 0 0.04em;
+  border-bottom-width: 0.07em;
+}
+
+/* A part: its chart stays in place while its sentences pass */
+.fp-part {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  column-gap: 72px;
+  border-top: 1px solid var(--fp-rule);
+}
+
+.fp-figure {
+  order: 2;
+  position: sticky;
+  top: 84px;
+  align-self: start;
+  height: calc(100vh - 116px);
+  height: calc(100dvh - 116px);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.fp-steps {
+  order: 1;
+  padding: 56px 0 30vh;
+}
+
+/* The first chart is on the first screen, so the page is already drawing when it opens */
+@media (min-width: 900px) {
+  .fp-part:first-of-type .fp-figure {
+    justify-content: flex-start;
+    padding-top: 56px;
+  }
+}
+
+.fp-step {
+  font: 400 23px/1.5 var(--fp-text);
+  margin: 0 0 36vh;
+  opacity: 0.22;
+  transition: opacity 0.45s ease;
+  text-wrap: pretty;
+}
+
+.fp-step:last-child {
+  margin-bottom: 0;
+}
+
+.fp-step[data-on] {
+  opacity: 1;
+}
+
+.fp-heading {
+  font: 800 clamp(28px, 3vw, 42px) / 1.04 var(--fp-display);
+  letter-spacing: -0.03em;
+  margin-bottom: 18vh;
+  text-wrap: balance;
+}
+
+.fp-number {
+  display: block;
+  font: 600 12px/1 var(--fp-plain);
+  letter-spacing: 0.14em;
+  color: var(--fp-accent-ink);
+  margin-bottom: 14px;
+}
+
+/* Charts: all of them have the same look */
+.fp-chart {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 0;
+  height: 100%;
+  max-height: 580px;
+}
+
+.fp-chart-box {
+  flex: 1;
+  min-height: 0;
+}
+
+.fp-chart svg {
+  display: block;
+  overflow: visible;
+}
+
+.fp-chart-note,
+.fp-legend {
+  font: 400 12px/1.4 var(--fp-plain);
+  color: var(--fp-soft);
+}
+
+.fp-legend {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--fp-ink);
+}
+
+.fp-key {
+  width: 10px;
+  height: 10px;
+  background: #1d1d1b;
+  margin-left: 10px;
+}
+
+.fp-key:first-child {
+  margin-left: 0;
+}
+
+.fp-key.is-plan {
+  background: #c9c5ba;
+}
+
+.fp-bar {
+  fill: #1d1d1b;
+  transition:
+    transform 0.9s cubic-bezier(0.16, 0.84, 0.24, 1),
+    fill 0.35s ease;
+}
+
+.fp-rise {
+  transform: scaleY(0);
+}
+
+.fp-grow {
+  transform: scaleX(0);
+}
+
+.fp-chart[data-drawn] .fp-rise,
+.fp-chart[data-drawn] .fp-grow {
+  transform: none;
+}
+
+.fp-bar.is-plan {
+  fill: #c9c5ba;
+}
+
+.fp-bar.is-dim {
+  fill: var(--fp-pale);
+}
+
+.fp-bar.is-real.is-dim {
+  fill: #8d8a82;
+}
+
+.fp-bar.is-mark {
+  fill: var(--fp-accent);
+}
+
+.fp-line {
+  fill: none;
+  stroke: var(--fp-ink);
+  stroke-width: 2.25;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  transition:
+    stroke-dashoffset 1.7s cubic-bezier(0.3, 0.1, 0.2, 1),
+    stroke 0.35s ease;
+}
+
+.fp-chart[data-drawn] .fp-line {
+  stroke-dashoffset: 0;
+}
+
+.fp-line.is-dim {
+  stroke: #a5a299;
+}
+
+.fp-area {
+  fill: var(--fp-wash);
+  opacity: 0;
+  transition: opacity 0.9s ease 0.7s;
+}
+
+.fp-chart[data-drawn] .fp-area {
+  opacity: 1;
+}
+
+.fp-point {
+  fill: var(--fp-ink);
+  transition: r 0.3s ease;
+}
+
+.fp-point.is-mark {
+  fill: var(--fp-accent);
+  stroke: #ffffff;
+  stroke-width: 2.5;
+}
+
+.fp-drop {
+  stroke: var(--fp-accent);
+  stroke-width: 1;
+  stroke-dasharray: 2 3;
+}
+
+.fp-level line {
+  stroke: var(--fp-accent);
+  stroke-width: 1.25;
+  stroke-dasharray: 5 4;
+}
+
+.fp-level text {
+  font: 600 12px var(--fp-plain);
+  fill: var(--fp-accent-ink);
+  paint-order: stroke;
+  stroke: #ffffff;
+  stroke-width: 4px;
+}
+
+.fp-base {
+  stroke: var(--fp-ink);
+  stroke-width: 1;
+}
+
+.fp-gap {
+  stroke: var(--fp-soft);
+  stroke-width: 1;
+  stroke-dasharray: 2 3;
+}
+
+.fp-tick {
+  font: 400 11.5px var(--fp-plain);
+  fill: var(--fp-soft);
+}
+
+.fp-tick.is-mark {
+  fill: var(--fp-ink);
+  font-weight: 600;
+}
+
+.fp-call {
+  font: 700 13.5px var(--fp-plain);
+  font-variant-numeric: tabular-nums;
+  fill: var(--fp-accent-ink);
+}
+
+.fp-name {
+  font: 400 13px var(--fp-plain);
+  fill: var(--fp-ink);
+  transition: fill 0.35s ease;
+}
+
+.fp-value {
+  font: 500 12.5px var(--fp-plain);
+  font-variant-numeric: tabular-nums;
+  fill: var(--fp-ink);
+  transition: fill 0.35s ease;
+}
+
+.fp-name.is-dim,
+.fp-value.is-dim,
+.fp-value.is-soft {
+  fill: var(--fp-soft);
+}
+
+.fp-name.is-mark {
+  font-weight: 700;
+}
+
+.fp-value.is-mark {
+  font-weight: 700;
+  fill: var(--fp-accent-ink);
+}
+
+.fp-cell {
+  fill: var(--fp-ink);
+  opacity: 0;
+  transition: opacity 0.6s ease;
+}
+
+.fp-chart[data-drawn] .fp-cell {
+  opacity: var(--fp-fill, 0.5);
+}
+
+/* What the data cannot tell you */
+.fp-limits {
+  background: var(--fp-ink);
+  color: #ffffff;
+  padding: 88px 32px 96px;
+  margin-top: 8vh;
+}
+
+.fp-limits-head,
+.fp-limits ol {
+  max-width: 1116px;
+  margin: 0 auto;
+}
+
+.fp-limits-head {
+  font: 800 clamp(30px, 4.2vw, 58px) / 1 var(--fp-display);
+  letter-spacing: -0.035em;
+}
+
+.fp-limits ol {
+  list-style: none;
+  padding: 0;
+  margin-top: 44px;
+  counter-reset: limit;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 72px;
+}
+
+.fp-limits li {
+  counter-increment: limit;
+  font: 400 19px/1.45 var(--fp-text);
+  padding: 18px 0 20px 44px;
+  border-top: 1px solid #3a3a37;
+  position: relative;
+  text-wrap: pretty;
+}
+
+.fp-limits li::before {
+  content: counter(limit, decimal-leading-zero);
+  position: absolute;
+  left: 0;
+  top: 23px;
+  font: 600 12px/1 var(--fp-plain);
+  letter-spacing: 0.1em;
+  color: #ff7a66;
+}
+
+/* The workings, in small print */
+.fp-working {
+  padding-top: 44px;
+  padding-bottom: 72px;
+}
+
+.fp-working ol,
+.fp-left ul {
+  font: 400 12.5px/1.55 var(--fp-plain);
+  color: var(--fp-soft);
+  padding-left: 22px;
+  margin: 14px 0 0;
+  columns: 2;
+  column-gap: 72px;
+}
+
+.fp-working li {
+  break-inside: avoid;
+  padding: 2px 0;
+}
+
+.fp-working b {
+  color: var(--fp-ink);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.fp-left {
+  margin-top: 28px;
+  padding-top: 16px;
+  border-top: 1px solid var(--fp-rule);
+}
+
+/* The slip that shows a figure's working */
+.fp-slip-back {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  background: rgba(17, 17, 17, 0.3);
+  animation: fp-fade 0.2s ease;
+}
+
+.fp-slip {
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  width: min(720px, 100%);
+  max-height: 82dvh;
+  overflow-y: auto;
+  transform: translateX(-50%);
+  background: #ffffff;
+  border-top: 3px solid var(--fp-ink);
+  padding: 18px 28px 32px;
+  animation: fp-up 0.3s cubic-bezier(0.16, 0.84, 0.24, 1);
+}
+
+.fp-slip-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+
+.fp-slip-figure {
+  font: 800 clamp(40px, 7vw, 64px) / 1 var(--fp-display);
+  letter-spacing: -0.035em;
+  font-variant-numeric: tabular-nums;
+  margin-top: 14px;
+}
+
+.fp-slip-name {
+  font: 400 18px/1.4 var(--fp-text);
+  margin-top: 8px;
+}
+
+.fp-slip-formula {
+  font: 500 14px/1.5 var(--fp-plain);
+  font-variant-numeric: tabular-nums;
+  background: var(--fp-wash);
+  padding: 10px 14px;
+  margin-top: 16px;
+}
+
+.fp-slip-terms {
+  list-style: none;
+  padding: 0;
+  margin: 14px 0 0;
+}
+
+.fp-slip-terms > li {
+  border-top: 1px solid var(--fp-rule);
+  padding: 12px 0;
+}
+
+.fp-slip-term {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  font: 400 14px/1.45 var(--fp-plain);
+}
+
+.fp-slip-term b {
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.fp-slip-note {
+  font: 400 12.5px/1.5 var(--fp-plain);
+  color: var(--fp-soft);
+  margin-top: 8px;
+}
+
+.fp-slip-rows {
+  margin-top: 10px;
+  overflow-x: auto;
+}
+
+.fp-slip-rows table {
+  width: 100%;
+  border-collapse: collapse;
+  font: 400 12.5px/1.4 var(--fp-plain);
+  font-variant-numeric: tabular-nums;
+}
+
+.fp-slip-rows th {
+  text-align: left;
+  font-weight: 600;
+  color: var(--fp-soft);
+  border-bottom: 1px solid var(--fp-ink);
+  padding: 5px 14px 5px 0;
+  white-space: nowrap;
+}
+
+.fp-slip-rows td {
+  border-bottom: 1px solid var(--fp-rule);
+  padding: 5px 14px 5px 0;
+}
+
+.fp-slip-rows [data-number] {
+  text-align: right;
+}
+
+.fp-slip-rows td:first-child,
+.fp-slip-rows th:first-child {
+  color: var(--fp-soft);
+  text-align: left;
+  width: 48px;
+}
+
+.fp-slip-again {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 12px;
+  font: 400 14px/1.4 var(--fp-plain);
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 1px solid var(--fp-ink);
+}
+
+.fp-slip-again b {
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.fp-slip-again i {
+  font-style: normal;
+  font-weight: 600;
+  font-size: 12.5px;
+  color: var(--fp-accent-ink);
+  margin-left: auto;
+}
+
+.fp-slip-again[data-ok] i {
+  color: var(--fp-ok);
+}
+
+/* A file on its way to a story */
+.fp-wait {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 18vh 32px 20vh;
+}
+
+.fp-wait-name {
+  font: 800 clamp(34px, 5vw, 60px) / 1 var(--fp-display);
+  letter-spacing: -0.035em;
+  margin: 14px 0 28px;
+  overflow-wrap: anywhere;
+}
+
+.fp-wait-found {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.fp-wait-found li {
+  font: 400 19px/1.4 var(--fp-text);
+  padding: 9px 0;
+  border-top: 1px solid var(--fp-rule);
+  opacity: 0;
+  animation: fp-rise 0.5s cubic-bezier(0.16, 0.84, 0.24, 1) forwards;
+}
+
+.fp-wait-now {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font: 500 13px/1.4 var(--fp-plain);
+  color: var(--fp-soft);
+  margin-top: 22px;
+}
+
+.fp-wait-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--fp-accent);
+  animation: fp-pulse 1.1s ease-in-out infinite;
+}
+
+@keyframes fp-fade {
+  from {
+    opacity: 0;
+  }
+}
+
+@keyframes fp-up {
+  from {
+    transform: translate(-50%, 28px);
+    opacity: 0;
+  }
+}
+
+@keyframes fp-rise {
+  from {
+    transform: translateY(10px);
+    opacity: 0;
+  }
+
+  to {
+    transform: none;
+    opacity: 1;
+  }
+}
+
+@keyframes fp-pulse {
+  50% {
+    opacity: 0.25;
+    transform: scale(0.7);
+  }
+}
+
+/* A phone: the chart is pinned under the masthead and the sentences pass below it */
+@media (max-width: 899px) {
+  .fp-top,
+  .fp-part,
+  .fp-working {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .fp-top {
+    padding-top: 30px;
+    padding-bottom: 18px;
+  }
+
+  .fp-headline {
+    margin-top: 14px;
+  }
+
+  .fp-standfirst {
+    margin-top: 18px;
+  }
+
+  .fp-byline {
+    margin-top: 22px;
+  }
+
+  .fp-hint {
+    display: none;
+  }
+
+  .fp-part {
+    display: block;
+  }
+
+  .fp-figure {
+    top: 56px;
+    z-index: 5;
+    height: 44vh;
+    height: 44dvh;
+    background: #ffffff;
+    border-bottom: 1px solid var(--fp-rule);
+    padding: 14px 0 12px;
+    justify-content: flex-start;
+  }
+
+  .fp-steps {
+    padding: 9vh 0 22vh;
+  }
+
+  .fp-step {
+    font-size: 19.5px;
+    line-height: 1.48;
+    margin-bottom: 26vh;
+  }
+
+  .fp-heading {
+    font-size: 30px;
+    margin-bottom: 9vh;
+  }
+
+  .fp-limits {
+    padding: 56px 16px 60px;
+  }
+
+  .fp-limits ol {
+    grid-template-columns: minmax(0, 1fr);
+    margin-top: 28px;
+  }
+
+  .fp-limits li {
+    font-size: 17.5px;
+  }
+
+  .fp-working ol,
+  .fp-left ul {
+    columns: 1;
+  }
+
+  .fp-slip {
+    padding: 16px 16px 28px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fp-bar,
+  .fp-line,
+  .fp-area,
+  .fp-cell,
+  .fp-step {
+    transition: none;
+  }
+}
+
+/* A clean page for paper: every chart drawn, every sentence in full ink, each figure with the number of its working */
+@media print {
+  html,
+  body,
+  #root,
+  *:has(.fp-story) {
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: none !important;
+    overflow: visible !important;
+  }
+
+  .fp-story {
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+
+  .fp-top {
+    padding-top: 0;
+  }
+
+  .fp-headline {
+    font-size: 40pt;
+  }
+
+  .fp-byline-tools,
+  .fp-slip-back {
+    display: none;
+  }
+
+  .fp-part {
+    display: block;
+    break-inside: avoid;
+    padding-top: 18pt;
+    padding-bottom: 12pt;
+  }
+
+  .fp-figure {
+    position: static;
+    height: 250pt;
+    border: 0;
+    padding: 0;
+  }
+
+  .fp-steps {
+    padding: 14pt 0 0;
+  }
+
+  .fp-step,
+  .fp-heading {
+    opacity: 1;
+    margin-bottom: 8pt;
+    font-size: 12.5pt;
+  }
+
+  .fp-heading {
+    font-size: 20pt;
+  }
+
+  .fp-bar,
+  .fp-line,
+  .fp-area,
+  .fp-cell {
+    transition: none;
+  }
+
+  .fp-rise,
+  .fp-grow {
+    transform: none;
+  }
+
+  .fp-line {
+    stroke-dashoffset: 0;
+  }
+
+  .fp-area {
+    opacity: 1;
+  }
+
+  .fp-cell {
+    opacity: var(--fp-fill, 0.5);
+  }
+
+  .fp-chip {
+    border: 0;
+    background: none;
+    padding: 0;
+  }
+
+  .fp-chip::after {
+    content: attr(data-n);
+    font-size: 0.6em;
+    vertical-align: super;
+    color: var(--fp-soft);
+    margin-left: 1px;
+  }
+
+  .fp-limits {
+    background: none;
+    color: var(--fp-ink);
+    padding: 20pt 32px 0;
+    margin-top: 0;
+    break-inside: avoid;
+  }
+
+  .fp-limits li {
+    border-top-color: var(--fp-rule);
+    font-size: 11.5pt;
+    padding-top: 8pt;
+    padding-bottom: 8pt;
+  }
+
+  .fp-limits li::before {
+    color: var(--fp-accent-ink);
+    top: 12pt;
+  }
+
+  .fp-working {
+    padding-top: 20pt;
+  }
+}

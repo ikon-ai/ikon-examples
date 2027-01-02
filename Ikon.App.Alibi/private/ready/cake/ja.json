@@ -1,0 +1,159 @@
+{
+  "Id": "ja-cake",
+  "Language": "ja",
+  "Title": "中がからっぽのケーキ",
+  "Happened": "3:00に、食料庫で、だれかがウェディングケーキの真ん中をぜんぶ食べてしまった。",
+  "Picture": "rooms/cake.jpg",
+  "Plot": {
+    "Culprit": 0,
+    "Scene": 1,
+    "Time": 2,
+    "Places": 4,
+    "Paths": [
+      [
+        2,
+        1,
+        1,
+        2
+      ],
+      [
+        0,
+        2,
+        3,
+        0
+      ],
+      [
+        3,
+        3,
+        2,
+        0
+      ]
+    ],
+    "Lies": [
+      {
+        "Suspect": 0,
+        "Time": 2,
+        "Place": 3
+      },
+      {
+        "Suspect": 1,
+        "Time": 2,
+        "Place": 0
+      }
+    ],
+    "Proofs": [
+      {
+        "Time": 1,
+        "Place": 1,
+        "Who": 0
+      },
+      {
+        "Time": 0,
+        "Place": 0,
+        "Who": 1
+      },
+      {
+        "Time": 2,
+        "Place": 0,
+        "Who": null
+      }
+    ],
+    "Touchy": [
+      2,
+      2,
+      2
+    ]
+  },
+  "Times": [
+    "2:00",
+    "2:30",
+    "3:00",
+    "3:30"
+  ],
+  "Places": [
+    "温室",
+    "食料庫",
+    "テラス",
+    "地下室"
+  ],
+  "Suspects": [
+    {
+      "Name": "ドッティ",
+      "Role": "大おばさん",
+      "Look": {
+        "Body": "Small",
+        "Skin": "Porcelain",
+        "Hair": "Bun",
+        "HairColor": "White",
+        "Hat": "Flowers",
+        "Glasses": "Round",
+        "FacialHair": "None",
+        "Outfit": "Dress",
+        "Cloth": "Plum",
+        "Trim": "Butter"
+      },
+      "Voice": "Lily",
+      "Manner": "Sweet and grand, calls everybody dear, and always comes back to how long she has waited for a slice of cake.",
+      "Confession": "あら、しかたないわね、あなた！3:00には食料庫にいたのよ。真ん中が、みんなの言うほどしっとりしてるか、見たかっただけなの！",
+      "Offended": "わたしが？この年で？とっても傷ついたわ、あなた。"
+    },
+    {
+      "Name": "マーヴィン",
+      "Role": "花婿の付添人",
+      "Look": {
+        "Body": "Tall",
+        "Skin": "Bronze",
+        "Hair": "Curly",
+        "HairColor": "Black",
+        "Hat": "None",
+        "Glasses": "None",
+        "FacialHair": "Moustache",
+        "Outfit": "Suit",
+        "Cloth": "Teal",
+        "Trim": "Butter"
+      },
+      "Voice": "Will",
+      "Manner": "Nervous and terribly polite, apologises to furniture, and always comes back to the speech he has to give.",
+      "Confession": "わかった、わかったよ！3:00には地下室で、ピクルスに向かって結婚式のスピーチの練習をしてたんだ。さいこうのお客さんだったよ！",
+      "Offended": "ぼくが？悪いけど、ちがうよ。ごめん。ちがう。"
+    },
+    {
+      "Name": "ピラール",
+      "Role": "花屋さん",
+      "Look": {
+        "Body": "Round",
+        "Skin": "Honey",
+        "Hair": "Long",
+        "HairColor": "Brown",
+        "Hat": "None",
+        "Glasses": "None",
+        "FacialHair": "None",
+        "Outfit": "Apron",
+        "Cloth": "Poppy",
+        "Trim": "Cream"
+      },
+      "Voice": "Matilda",
+      "Manner": "Blunt and quick, judges everybody by the plant they would be, and always comes back to her peonies.",
+      "Confession": "",
+      "Offended": "わたし？ケーキなんて好きじゃないわ。好きなのはシャクヤクよ。"
+    }
+  ],
+  "Things": [
+    {
+      "Name": "スナップ写真",
+      "Kind": "Photo",
+      "Text": "食料庫でケーキの見張りをしているドッティの写真。うしろの時計は2:30をさしている。"
+    },
+    {
+      "Name": "来客ノート",
+      "Kind": "Book",
+      "Text": "温室の来客ノート。最後の行は2:00のもの：«マーヴィン。レモンにこんにちはと言った。»"
+    },
+    {
+      "Name": "ドアのメモ",
+      "Kind": "Note",
+      "Text": "温室のドアにあったメモ：«ゆかをふいたばかり。3:00にかぎをかけました。中にはだれもいません！»"
+    }
+  ],
+  "Ending": "ドッティは9歳のときから、結婚式のたびに最初の一切れをもらう約束をされていたのに、一度ももらえなかった。今回は、だれにも気づかれないように、真ん中から食べはじめたのだ。"
+}

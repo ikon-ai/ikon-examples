@@ -1,0 +1,808 @@
+/* The board draws itself; the page around it is Crosswind. Each theme sets the same variables.
+   No borders and no shadows: shape comes from light. */
+
+.cb-theme-night,
+.cb-theme-ink {
+  --cb-light: #f2f2f0;
+  --cb-dark: #56575c;
+  --cb-white-top: #ffffff;
+  --cb-white-fill: #ffffff;
+  --cb-white-base: #e6e6e6;
+  --cb-white-edge: #9a9a9a;
+  --cb-white-detail: rgba(0, 0, 0, 0.35);
+  --cb-black-top: #3a3b3f;
+  --cb-black-fill: #141416;
+  --cb-black-base: #000000;
+  --cb-black-edge: transparent;
+  --cb-black-detail: rgba(255, 255, 255, 0.4);
+  --cb-accent: #ffffff;
+  --cb-danger: #e0414f;
+  --cb-prey: #9a9a9a;
+  --cb-moved: rgba(240, 180, 60, 0.42);
+  --cb-lit: rgba(132, 166, 204, 0.85);
+  --cb-dim: transparent;
+  --cb-text: #f2f2f2;
+  --cb-muted: #8a8a8a;
+  --cb-surface: #0a0a0a;
+  --cb-chip: rgba(255, 255, 255, 0.08);
+  --cb-font: inherit;
+}
+
+.cb-theme-paper {
+  --cb-light: #f6f1e7;
+  --cb-dark: #7d6c59;
+  --cb-white-top: #ffffff;
+  --cb-white-fill: #fffdf8;
+  --cb-white-base: #e9dfcd;
+  --cb-white-edge: #8c7b66;
+  --cb-white-detail: rgba(60, 45, 30, 0.35);
+  --cb-black-top: #4a3a2c;
+  --cb-black-fill: #241a12;
+  --cb-black-base: #0f0a06;
+  --cb-black-edge: transparent;
+  --cb-black-detail: rgba(255, 240, 220, 0.35);
+  --cb-accent: #2b2119;
+  --cb-danger: #c0333f;
+  --cb-prey: #8c7b66;
+  --cb-moved: rgba(214, 150, 40, 0.38);
+  --cb-lit: rgba(132, 166, 204, 0.85);
+  --cb-dim: transparent;
+  --cb-text: #2b2119;
+  --cb-muted: #6f5f4f;
+  --cb-surface: #fbf6ec;
+  --cb-chip: rgba(60, 40, 20, 0.08);
+  --cb-font: inherit;
+}
+
+.cb-theme-terminal {
+  --cb-light: #0f3a22;
+  --cb-dark: #05160c;
+  --cb-white-top: #eafff2;
+  --cb-white-fill: #8dffbf;
+  --cb-white-base: #49d98a;
+  --cb-white-edge: transparent;
+  --cb-white-detail: rgba(3, 26, 12, 0.55);
+  --cb-black-top: #031009;
+  --cb-black-fill: #031009;
+  --cb-black-base: #031009;
+  --cb-black-edge: #5cf09f;
+  --cb-black-detail: rgba(92, 240, 159, 0.8);
+  --cb-accent: #5cf09f;
+  --cb-danger: #ff5f56;
+  --cb-prey: #ffc94d;
+  --cb-moved: rgba(92, 240, 159, 0.22);
+  --cb-lit: rgba(92, 240, 159, 0.16);
+  --cb-dim: transparent;
+  --cb-text: #8dffbf;
+  --cb-muted: #3fae6c;
+  --cb-surface: #020804;
+  --cb-chip: rgba(92, 240, 159, 0.1);
+  --cb-font: ui-monospace, 'SFMono-Regular', Menlo, monospace;
+}
+
+/* Fixed height: the stepper, the idea's name and its reason come and go without moving anything below. */
+.cb-below {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  height: 120px;
+  flex-shrink: 0;
+}
+
+.cb-countdown-track {
+  height: 3px;
+  flex-shrink: 0;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+/* Fills while a tried move waits to be played by itself. */
+.cb-countdown {
+  height: 100%;
+  background: var(--cb-text);
+  opacity: 0.5;
+  transform-origin: left;
+  animation: cb-countdown linear forwards;
+}
+
+@keyframes cb-countdown {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+.cb-bar {
+  display: flex;
+  align-items: center;
+  gap: 8px 16px;
+  min-height: 44px;
+  flex-wrap: nowrap;
+}
+
+.cb-bar .cb-toolbar {
+  margin-left: auto;
+}
+
+.cb-root {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 16px;
+  width: 100%;
+  color: var(--cb-text);
+  font-family: var(--cb-font);
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.cb-board {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  border-radius: 20px;
+  overflow: hidden;
+  touch-action: none;
+  isolation: isolate;
+  container-type: size;
+  background: var(--cb-dark);
+}
+
+/* A terminal screen: square corners, hard pixel edges on the pieces. */
+.cb-theme-terminal .cb-board {
+  border-radius: 4px;
+}
+
+.cb-theme-terminal .cb-glyph {
+  stroke-linejoin: miter;
+}
+
+.cb-theme-terminal .cb-board::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 40;
+  background: repeating-linear-gradient(to bottom, rgba(0, 0, 0, 0) 0 2px, rgba(0, 0, 0, 0.22) 2px 3px);
+}
+
+.cb-board.cb-active {
+  cursor: pointer;
+}
+
+.cb-square {
+  position: absolute;
+  width: 12.5%;
+  height: 12.5%;
+}
+
+.cb-square.cb-light {
+  background: var(--cb-light);
+}
+
+.cb-square.cb-dark {
+  background: var(--cb-dark);
+}
+
+.cb-square::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  transition: background-color 200ms ease;
+}
+
+.cb-moved::after {
+  background: var(--cb-moved);
+}
+
+/* Spotlight: what the picked-up piece cannot reach falls into shadow. */
+.cb-dim::after {
+  background: var(--cb-dim);
+}
+
+.cb-lit::after {
+  background: var(--cb-lit);
+}
+
+/* Where the picked-up piece can go: the whole square tinted mid-grey, which shows on white and on charcoal. */
+.cb-reach::after {
+  background: rgba(132, 166, 204, 0.62);
+}
+
+.cb-theme-terminal .cb-reach::after {
+  background: transparent;
+  box-shadow: inset 0 0 0 3px var(--cb-accent);
+}
+
+.cb-prey::after {
+  background: color-mix(in srgb, var(--cb-danger) 55%, transparent);
+}
+
+/* The light layer: each piece's reach, added together. */
+canvas.cb-light {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 5;
+  pointer-events: none;
+  transition: opacity 200ms ease;
+}
+
+canvas.cb-shade {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 4;
+  pointer-events: none;
+  transition: opacity 200ms ease;
+}
+
+.cb-piece {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 12.5%;
+  height: 12.5%;
+  z-index: 10;
+  pointer-events: none;
+  transition: transform 460ms cubic-bezier(0.22, 1, 0.36, 1), opacity 220ms ease;
+  will-change: transform;
+}
+
+.cb-glyph {
+  width: 100%;
+  height: 100%;
+  padding: 8%;
+  box-sizing: border-box;
+  display: block;
+  transition: transform 240ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.cb-lifted {
+  z-index: 25;
+}
+
+.cb-lifted .cb-glyph {
+  transform: scale(1.16);
+}
+
+/* Each piece has a thin edge in the opposite tone; it only shows on the square colour that matches the piece. */
+.cb-piece-white {
+  stroke: var(--cb-white-edge, transparent);
+  stroke-width: 2;
+  stroke-linejoin: round;
+}
+
+.cb-piece-black {
+  stroke: var(--cb-black-edge, transparent);
+  stroke-width: 3;
+  stroke-linejoin: round;
+}
+
+.cb-piece-dim {
+  opacity: 1;
+}
+
+.cb-detail-white {
+  stroke: var(--cb-white-detail);
+}
+
+.cb-detail-black {
+  stroke: var(--cb-black-detail);
+}
+
+.cb-ghost-old {
+  opacity: 0.16;
+  z-index: 9;
+}
+
+/* A piece that can be taken for free pulses red, or in their colour when it is theirs. */
+.cb-ring {
+  position: absolute;
+  width: 12.5%;
+  height: 12.5%;
+  z-index: 8;
+  pointer-events: none;
+}
+
+.cb-ring::before {
+  content: '';
+  position: absolute;
+  inset: 4%;
+  border-radius: 50%;
+  animation: cb-pulse 1.8s ease-in-out infinite;
+}
+
+.cb-ring-danger::before {
+  background: radial-gradient(circle, color-mix(in srgb, var(--cb-danger) 70%, transparent) 0%, transparent 66%);
+}
+
+.cb-ring-prey::before {
+  background: radial-gradient(circle, color-mix(in srgb, var(--cb-prey) 22%, transparent) 0%, transparent 66%);
+  animation-duration: 2.6s;
+}
+
+@keyframes cb-pulse {
+  0%,
+  100% {
+    transform: scale(0.85);
+    opacity: 0.6;
+  }
+  50% {
+    transform: scale(1.05);
+    opacity: 1;
+  }
+}
+
+.cb-arrows {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 20;
+}
+
+.cb-arrow {
+  stroke-width: 10;
+  stroke-linecap: round;
+  opacity: 0.95;
+  stroke-dasharray: var(--cb-len) var(--cb-len);
+  stroke-dashoffset: var(--cb-len);
+  animation: cb-draw 420ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes cb-draw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.cb-arrow-attack,
+.cb-arrow-idea,
+.cb-arrow-guard {
+  stroke: var(--cb-accent);
+}
+
+.cb-arrow-danger {
+  stroke: var(--cb-danger);
+}
+
+.cb-arrow-xray {
+  stroke: var(--cb-accent);
+  stroke-width: 6;
+  animation: none;
+  stroke-dasharray: 12 12;
+  stroke-dashoffset: 0;
+}
+
+.cb-head-attack,
+.cb-head-idea,
+.cb-head-guard,
+.cb-head-xray {
+  fill: var(--cb-accent);
+}
+
+.cb-head-danger {
+  fill: var(--cb-danger);
+}
+
+/* The idea's name, under the board where it covers nothing, above the sentence that explains it. */
+.cb-named {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.cb-stamp {
+  color: var(--cb-text);
+  font-size: 26px;
+  font-weight: 900;
+  letter-spacing: -0.02em;
+  line-height: 1.05;
+  text-transform: uppercase;
+  animation: cb-stamp 450ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.cb-stamp-bad {
+  color: var(--cb-danger);
+}
+
+@keyframes cb-stamp {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+}
+
+.cb-confirm {
+  position: absolute;
+  z-index: 36;
+  transform: translate(-50%, -110%);
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: var(--cb-text);
+  color: var(--cb-surface);
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+  pointer-events: none;
+  animation: cb-rise 260ms ease both;
+}
+
+@keyframes cb-rise {
+  from {
+    opacity: 0;
+    transform: translate(-50%, -80%);
+  }
+}
+
+.cb-stepper {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.cb-nav {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 999px;
+  border: 0;
+  background: var(--cb-chip);
+  color: var(--cb-text);
+  cursor: pointer;
+  transition: transform 120ms ease, opacity 160ms ease;
+}
+
+.cb-nav:active {
+  transform: scale(0.94);
+}
+
+.cb-nav:disabled {
+  opacity: 0.25;
+  cursor: default;
+}
+
+.cb-dots {
+  display: flex;
+  gap: 6px;
+}
+
+.cb-dot {
+  width: 8px;
+  height: 8px;
+  padding: 0;
+  border-radius: 50%;
+  border: 0;
+  background: var(--cb-chip);
+  cursor: pointer;
+  transition: transform 160ms ease, background-color 160ms ease;
+}
+
+.cb-dot-ours.cb-dot-on {
+  background: var(--cb-accent);
+}
+
+.cb-dot-theirs.cb-dot-on {
+  background: var(--cb-prey);
+}
+
+.cb-step-word {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--cb-accent);
+}
+
+.cb-step-theirs {
+  color: var(--cb-prey);
+}
+
+.cb-verdict {
+  margin-left: auto;
+  font-size: 15px;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  color: var(--cb-text);
+}
+
+.cb-verdict-bad {
+  color: var(--cb-danger);
+}
+
+.cb-why {
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1.3;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  color: var(--cb-text);
+  animation: cb-fade 300ms ease both;
+}
+
+.cb-why-danger {
+  color: var(--cb-danger);
+}
+
+@keyframes cb-fade {
+  from {
+    opacity: 0;
+  }
+}
+
+.cb-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+
+.cb-toolbar:empty {
+  display: none;
+}
+
+.cb-btn {
+  font: inherit;
+  font-size: 15px;
+  font-weight: 700;
+  padding: 12px 20px;
+  border-radius: 999px;
+  border: 0;
+  background: var(--cb-chip);
+  color: var(--cb-text);
+  cursor: pointer;
+  transition: transform 120ms ease;
+}
+
+.cb-btn:active {
+  transform: scale(0.97);
+}
+
+.cb-btn-primary {
+  background: var(--cb-text);
+  color: var(--cb-surface);
+}
+
+.cb-btn:focus-visible,
+.cb-nav:focus-visible,
+.cb-dot:focus-visible {
+  outline: 2px solid var(--cb-accent);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cb-piece,
+  .cb-glyph,
+  .cb-why,
+  .cb-confirm,
+  .cb-stamp {
+    transition: none;
+    animation: none;
+  }
+
+  .cb-ring::before {
+    animation: none;
+  }
+
+  .cb-arrow {
+    animation: none;
+    stroke-dasharray: none;
+    stroke-dashoffset: 0;
+  }
+}
+
+/* Whose turn it is: light rising from the mover's edge of the board. */
+.cb-turn-you .cb-board::before,
+.cb-turn-them .cb-board::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 22%;
+  z-index: 6;
+  pointer-events: none;
+  animation: cb-fade 400ms ease both;
+}
+
+.cb-turn-you .cb-board::before {
+  bottom: 0;
+  background: linear-gradient(to top, color-mix(in srgb, var(--cb-accent) 14%, transparent), transparent);
+}
+
+.cb-turn-them .cb-board::before {
+  top: 0;
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0.35), transparent);
+  animation: cb-breathe 1.6s ease-in-out infinite;
+}
+
+@keyframes cb-breathe {
+  0%,
+  100% {
+    opacity: 0.45;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+/* Text-only controls: no frames, no icons. */
+.cb-word {
+  font: inherit;
+  font-size: 16px;
+  font-weight: 700;
+  padding: 8px 2px;
+  border: 0;
+  background: none;
+  color: var(--cb-text);
+  cursor: pointer;
+}
+
+.cb-word:disabled {
+  opacity: 0.25;
+  cursor: default;
+}
+
+.cb-word:focus-visible {
+  outline: 2px solid var(--cb-accent);
+  outline-offset: 2px;
+}
+
+.cb-step-count {
+  font-weight: 500;
+  color: var(--cb-muted);
+  margin-left: 6px;
+}
+
+.cb-hint {
+  font-size: 15px;
+  color: var(--cb-muted);
+}
+
+/* The tried piece pulses until it is tapped again. */
+.cb-tried .cb-glyph {
+  animation: cb-breathe-piece 1.4s ease-in-out infinite;
+}
+
+@keyframes cb-breathe-piece {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.08);
+  }
+}
+
+/* The piece that just moved travels above the rest, so its path is the one you see. */
+.cb-moving {
+  z-index: 15;
+}
+
+/* A taken piece fades and shrinks away where it stood, instead of vanishing. */
+.cb-leaving {
+  z-index: 9;
+  pointer-events: none;
+  animation: cb-leave 520ms ease-in forwards;
+}
+
+@keyframes cb-leave {
+  0% {
+    opacity: 1;
+  }
+  45% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    scale: 0.6;
+  }
+}
+
+/* The piece that just moved pops once it lands, so the move is seen even when it was quick. */
+.cb-arrive {
+  width: 100%;
+  height: 100%;
+  animation: cb-arrive 520ms cubic-bezier(0.34, 1.56, 0.64, 1) 380ms both;
+}
+
+@keyframes cb-arrive {
+  0% {
+    transform: scale(1);
+  }
+  40% {
+    transform: scale(1.18);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cb-arrive {
+    animation: none;
+  }
+}
+
+/* The opponent's move is easy to follow: a slower slide, and a ghost of the piece fading where it was. */
+.cb-moving {
+  transition-duration: 720ms;
+}
+
+.cb-trail {
+  z-index: 9;
+  pointer-events: none;
+  animation: cb-trail 1400ms ease-out forwards;
+}
+
+@keyframes cb-trail {
+  0% {
+    opacity: 0.55;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+/* Check: a red glow under the king. Checkmate: solid red. Shown whatever the lines and glow settings are. */
+.cb-check::after {
+  background: radial-gradient(circle, color-mix(in srgb, var(--cb-danger) 85%, transparent) 0%, color-mix(in srgb, var(--cb-danger) 35%, transparent) 55%, transparent 75%);
+  animation: cb-fade 300ms ease both;
+}
+
+.cb-mate::after {
+  background: var(--cb-danger);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cb-trail {
+    animation: none;
+    opacity: 0;
+  }
+}
+
+/* On a wide screen the stepper and the idea's name sit beside the board, so the board can take the height. */
+@media (min-width: 1024px) {
+  .cb-root {
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 24px;
+  }
+
+  .cb-board {
+    flex: 1 1 0;
+    min-width: 0;
+  }
+
+  .cb-below {
+    width: 288px;
+    height: auto;
+    flex-shrink: 0;
+  }
+
+  .cb-bar {
+    flex-wrap: wrap;
+  }
+
+  .cb-bar .cb-toolbar {
+    margin-left: 0;
+  }
+}
+
+/* Wide screens: an empty column as wide as the side panel keeps the board itself in the middle. */
+@media (min-width: 1280px) {
+  .cb-centred::before {
+    content: '';
+    width: 288px;
+    flex-shrink: 0;
+  }
+}

@@ -1,0 +1,260 @@
+[
+ {
+  "id": "mervi",
+  "name": "Mervi",
+  "color": 2,
+  "hello": [
+   "Good evening everyone, I brought a pie and there is enough for all of us.",
+   "My day was fine, thank you, although the bus was eleven minutes late again."
+  ],
+  "answers": {
+   "sauna": "I would bring a good birch whisk, a thermos of coffee and some pie, because even a ghost gets hungry in the end.",
+   "lift": "I would say that I had cabbage soup for lunch, and then I would smile politely.",
+   "cat": "She complains that the food is served at six, when we clearly agreed on half past five.",
+   "ducks": "I would wash them all properly, dry them on the balcony and give one to every child in our building.",
+   "icecream": "Liver casserole with raisins, which my late aunt would have eaten with great pleasure.",
+   "fridge": "There is one of my good wooden spoons, a pea from 1998 and a great deal of dust.",
+   "king": "I would make meatballs and mashed potatoes, because he surely gets enough of the fancy things at home.",
+   "sport": "Carrying all the shopping bags inside in one go, preferably in January and on ice.",
+   "umbrella": "This is a very good umbrella, it has only been to two funerals and one christening, and it still opens nicely.",
+   "late": "I am late because the neighbour asked how I was, and I made the mistake of answering properly.",
+   "goose": "Hello, this is Mervi from downstairs, your goose is a lovely singer, but could it perhaps start after seven.",
+   "toast": "Dear friends, may your marriage last long, and may the spring come late this year.",
+   "bed": "Two suitcases, the winter blankets and a jigsaw puzzle with one piece missing.",
+   "power": "I can tell from the sound of a car door who is coming and whether they have eaten.",
+   "monday": "It is the day when everybody goes back to where they left their coffee cup on Friday.",
+   "boat": "I would call it Patience, because that is what it takes to own a boat."
+  },
+  "face": [
+   [337,346,367,349,393,360,415,378,430,401,436,427,432,454,418,477,397,496,372,510,343,516,313,512,286,500,265,482,251,459,246,432,249,406,261,382,281,362,308,350,337,346
+   ],
+   [657,344,687,348,713,361,734,379,750,401,755,428,752,454,739,478,718,498,692,509,663,514,633,511,606,501,584,482,571,459,565,432,569,406,582,382,602,363,628,349,657,344
+   ],
+   [435,420,446,413,457,408,468,404,478,400,489,399,500,398,511,399,522,400,532,404,543,408,554,413,565,420
+   ],
+   [340,419,351,423,356,435,352,446,340,451,329,447,324,435,328,424,340,419
+   ],
+   [660,419,671,423,676,435,672,446,660,451,649,447,644,435,648,424,660,419
+   ],
+   [330,650,351,671,372,689,394,705,415,718,436,727,458,734,479,739,500,740,521,739,542,734,564,727,585,718,606,705,628,689,649,671,670,650
+   ],
+   [250,250,264,238,278,228,292,219,307,212,321,206,335,202,349,200,363,200,378,201,392,204,406,209,420,215
+   ],
+   [580,215,594,209,608,204,622,201,637,200,651,200,665,202,679,206,693,212,708,219,722,228,736,238,750,250
+   ],
+   [480,520,485,535,490,546,495,552,500,554,505,552,510,546,515,535,520,520
+   ]
+  ]
+ },
+ {
+  "id": "otso",
+  "name": "Otso",
+  "color": 5,
+  "hello": [
+   "hi",
+   "slept badly. fine now"
+  ],
+  "answers": {
+   "sauna": "a towel for the ghost",
+   "lift": "i pressed all of them",
+   "cat": "me mostly",
+   "ducks": "one hundred baths",
+   "icecream": "gravel",
+   "fridge": "another fridge",
+   "king": "toast",
+   "sport": "sitting",
+   "umbrella": "its dry. five euros",
+   "late": "didnt want to come",
+   "goose": "your goose won. call me",
+   "toast": "stay cold",
+   "bed": "floor",
+   "power": "leaving early",
+   "monday": "dont",
+   "boat": "boat"
+  },
+  "face": [
+   [330,430,334,470
+   ],
+   [660,430,664,474
+   ],
+   [390,680,421,679,453,679,484,678,516,678,547,677,579,677,610,676
+   ]
+  ]
+ },
+ {
+  "id": "bea",
+  "name": "Bea",
+  "color": 6,
+  "hello": [
+   "HIII everyone omg I'm so ready for this!!! 🎉",
+   "best day EVER, I found a hat!! 😍"
+  ],
+  "answers": {
+   "sauna": "MARSHMALLOWS obviously!!! and a disco ball for the ghosts 👻✨",
+   "lift": "\"guys I think I'm gonna be sick\" WHILE HOLDING A CAKE!!! 😂",
+   "cat": "that I sing too LOUD in the mornings, which is literally impossible!! 😹",
+   "ducks": "DUCK PARTY!!! everyone gets one and we name them all Kevin 🦆🦆",
+   "icecream": "toothpaste and TUNA omg I'm crying!!! 🤢😂",
+   "fridge": "my other earring!!! I KNEW it!! 😭✨",
+   "king": "TACOS!!! and he has to build his own, no exceptions 👑🌮",
+   "sport": "competitive HUGGING!!! gold medal every time 🥇😍",
+   "umbrella": "this umbrella has seen CONCERTS!!! it's basically famous!! 🤩",
+   "late": "there was a DOG!! I had to say hi, it was the LAW!! 🐶",
+   "goose": "hi hi hi!!! your goose is AMAZING but it's 4 am, love you, bye!! 🪿",
+   "toast": "to the COOLEST couple I know!!! please never move to Spain!! ⛄😭",
+   "bed": "SO many socks!!! and one slice of birthday cake, don't judge me 🎂",
+   "power": "I can make ANY song about me!!! 🎤😂",
+   "monday": "it's like Friday but EVIL!!! 😈",
+   "boat": "BOATY SPICE!!! I will not be taking questions 🚤✨"
+  },
+  "face": [
+   [317,282,350,282,382,297,408,323,428,355,439,392,437,431,427,468,414,502,394,535,365,557,330,562,297,555,266,542,239,521,218,490,205,455,198,416,201,376,217,340,244,315,273,298,304,285,337,280,370,289,398,311,421,341,436,377,439,416
+   ],
+   [686,263,719,267,750,280,775,303,794,332,808,363,820,397,823,434,814,470,794,500,768,523,740,540,710,551,678,553,646,545,617,530,590,508,569,478,561,442,563,405,571,371,581,338,598,307,623,282,653,268,686,263,719,267,750,280,775,303,793,332,808,363
+   ],
+   [339,380,384,426,359,496,304,475,307,400,363,388,381,460,334,499,295,444,329,383,381,413,368,489
+   ],
+   [669,370,714,416,689,486,634,465,637,389,693,378,711,449,664,489,625,433,659,373,711,403,698,478
+   ],
+   [240,630,266,675,293,715,320,751,346,782,372,808,399,829,426,845,452,856,478,863,505,865,532,862,558,854,584,842,611,825,638,802,664,776,690,744,717,707,744,666,770,620
+   ],
+   [240,630,273,636,306,642,339,646,372,650,406,653,439,654,472,655,505,655,538,654,571,652,604,649,638,645,671,640,704,634,737,628,770,620
+   ],
+   [180,300,160,273,140,247,120,220
+   ],
+   [230,250,217,217,203,183,190,150
+   ],
+   [770,250,787,217,803,183,820,150
+   ],
+   [830,300,850,275,870,250,890,225
+   ]
+  ]
+ },
+ {
+  "id": "dev",
+  "name": "Dev",
+  "color": 4,
+  "hello": [
+   "Hello. For the record, I am on time (19:58).",
+   "Two things: 1) I am hungry, 2) someone moved my chair."
+  ],
+  "answers": {
+   "sauna": "A thermometer (calibrated), because \"haunted\" and \"badly ventilated\" feel exactly the same.",
+   "lift": "\"Technically, this cable was due for inspection in March.\"",
+   "cat": "Two things: 1) the bowl is 80% full, 2) nobody has explained the vacuum cleaner.",
+   "ducks": "Sort them by size (they are all the same size), then write a short report.",
+   "icecream": "Plain water, frozen (technically that is just ice).",
+   "fridge": "A wall. Also the warranty (expired).",
+   "king": "Soup. It scales well (he may bring guards).",
+   "sport": "Queueing. Clear rules, no equipment (possibly a thermos).",
+   "umbrella": "One umbrella, used, 94% waterproof (the other 6% builds character).",
+   "late": "Technically I am early for tomorrow, so on average I am on time.",
+   "goose": "Your goose reached 91 decibels at 05:12. I have a spreadsheet, call me.",
+   "toast": "Three things matter in a marriage: trust, shade, and a temperature below zero.",
+   "bed": "One box labelled \"cables\" (it contains cables).",
+   "power": "I remember every password (except the one I need).",
+   "monday": "Day 1 of 7 (some countries say day 2, they are wrong).",
+   "boat": "Hull Number 1. There may be others (budget permitting)."
+  },
+  "face": [
+   [230,350,330,350,430,350,430,425,430,500,330,500,230,500,230,425,230,350
+   ],
+   [570,350,670,350,770,350,770,425,770,500,670,500,570,500,570,425,570,350
+   ],
+   [430,420,500,420,570,420
+   ],
+   [310,425,350,425
+   ],
+   [650,425,690,425
+   ],
+   [360,680,430,680,500,680,570,680,640,680,640,720
+   ]
+  ]
+ },
+ {
+  "id": "lumi",
+  "name": "Lumi",
+  "color": 1,
+  "hello": [
+   "hmm hello... is this on?",
+   "my day was... long? I think? what day is it"
+  ],
+  "answers": {
+   "sauna": "hmm... would the ghost even sweat? maybe just water then...",
+   "lift": "\"do you ever feel like it's... watching us?\"",
+   "cat": "honestly probably that I stare back... she started it though?",
+   "ducks": "put them in a lake and just... see who they become?",
+   "icecream": "candle maybe? like the smell but... you eat it?",
+   "fridge": "hmm... what if it's us, and we are behind the fridge?",
+   "king": "pancakes...? do kings like pancakes? everyone likes pancakes right",
+   "sport": "remembering why you came into the room... I would lose",
+   "umbrella": "it's an umbrella but... what if it never rains again? that would be sad",
+   "late": "I was on time but then... I saw a cloud?",
+   "goose": "hi... is your goose okay? it sounds like it wants to tell us something...",
+   "toast": "to love... and to not thinking about april too much?",
+   "bed": "I looked once... I don't look anymore",
+   "power": "I always know when it's about to be quiet... like now?",
+   "monday": "hmm it's like when a song starts again but... you didn't press play?",
+   "boat": "maybe Lake... so it always feels at home?"
+  },
+  "face": [
+   [401,347,412,368,417,392,420,415,423,440,421,466,409,489,391,502,371,508,352,512,333,510,315,502,299,487,285,469,273,447,271,421,278,396,290,376,301,357
+   ],
+   [672,515,651,520,632,514,614,508,596,496,584,474,579,448,579,421,589,397,605,382,621,369,639,357,660,359,677,376,689,397,697,421
+   ],
+   [352,450,356,462
+   ],
+   [640,470,646,480
+   ],
+   [400,690,412,678,424,667,436,659,448,653,460,649,472,647,484,647,496,649,508,654,520,660
+   ],
+   [757,557,748,586,735,617,748,650
+   ],
+   [250,270,262,258,275,248,288,240,300,233,312,229,325,226,338,225,350,226,362,230,375,234,388,241,400,250
+   ]
+  ]
+ },
+ {
+  "id": "gus",
+  "name": "Gus",
+  "color": 7,
+  "hello": [
+   "haha hello hello sorry im late the dog ate my shoe and then i had to find anohter shoe",
+   "good day haha i fell off a chair but in a cool way"
+  ],
+  "answers": {
+   "sauna": "id bring my cousin because hes scarier than any ghost and he never leaves haha",
+   "lift": "i fixed this one myself haha no its fine it only makes that noise when its going down",
+   "cat": "she says i sit in her chair and then i say its my chair and then we both sit in it haha",
+   "ducks": "put them in my boss car and then act really suprised and then help him look for more haha",
+   "icecream": "wet dog and mint because then at least your breath is ok haha",
+   "fridge": "a pizza i lost in 2019 and i think its alive now haha i can hear it",
+   "king": "sausage soup and then if he wants more theres more and then we watch the game haha",
+   "sport": "falling down stairs but you get points for style and i would have like 3 medals allready haha",
+   "umbrella": "its a good umbrella it only has one hole and the hole is where you look out haha",
+   "late": "so the bus came and i waved at it and then it waved back and left haha",
+   "goose": "hey man its gus your goose is in my kitchen haha its ok hes had breakfast",
+   "toast": "you two are so cool haha get it and also dont stand by the grill please",
+   "bed": "my other bed haha no its mostly crisps and a trophy i dont remember winning",
+   "power": "i can open any jar but then i cant close it again haha",
+   "monday": "its when you wake up and its not sunday and then you check again and its still not sunday haha",
+   "boat": "the sinking feeling haha my uncle had one and guess what happend"
+  },
+  "face": [
+   [331,375,351,396,366,411,396,424,406,446,389,468,369,484,341,493,312,491,284,494,246,495,227,473,234,448,236,429,240,408,260,392,285,378
+   ],
+   [737,279,758,296,776,314,791,335,798,360,798,386,797,410,801,436,804,467,794,497,769,513,739,513,714,506,692,505,669,507,645,502,625,488,608,468,593,446,580,420,577,390,590,363,613,346,633,333,646,315,660,290
+   ],
+   [329,429,339,439,354,449,341,461,330,469,314,468,318,450,315,434,329,429
+   ],
+   [679,391,699,403,711,419,703,439,681,443,658,441,651,421,659,403,679,391
+   ],
+   [499,430,485,447,485,477,489,501,466,544,471,552,506,557,540,575
+   ],
+   [271,692,307,700,319,707,344,732,381,747,404,725,444,737,473,724,500,714,513,700,536,705,548,729,574,758,612,769,634,768,658,738,661,720,684,705,718,709,746,684,760,670
+   ],
+   [521,692,514,726,515,760
+   ]
+  ]
+ }
+]

@@ -1,0 +1,159 @@
+{
+  "Id": "et-cake",
+  "Language": "et",
+  "Title": "Õõnes tort",
+  "Happened": "Kell 3:00 sõi keegi söögitoas pulmatordi keskelt kõik välja.",
+  "Picture": "rooms/cake.jpg",
+  "Plot": {
+    "Culprit": 0,
+    "Scene": 1,
+    "Time": 2,
+    "Places": 4,
+    "Paths": [
+      [
+        2,
+        1,
+        1,
+        2
+      ],
+      [
+        0,
+        2,
+        3,
+        0
+      ],
+      [
+        3,
+        3,
+        2,
+        0
+      ]
+    ],
+    "Lies": [
+      {
+        "Suspect": 0,
+        "Time": 2,
+        "Place": 3
+      },
+      {
+        "Suspect": 1,
+        "Time": 2,
+        "Place": 0
+      }
+    ],
+    "Proofs": [
+      {
+        "Time": 1,
+        "Place": 1,
+        "Who": 0
+      },
+      {
+        "Time": 0,
+        "Place": 0,
+        "Who": 1
+      },
+      {
+        "Time": 2,
+        "Place": 0,
+        "Who": null
+      }
+    ],
+    "Touchy": [
+      2,
+      2,
+      2
+    ]
+  },
+  "Times": [
+    "2:00",
+    "2:30",
+    "3:00",
+    "3:30"
+  ],
+  "Places": [
+    "Kasvuhoone",
+    "Söögituba",
+    "Terrass",
+    "Kelder"
+  ],
+  "Suspects": [
+    {
+      "Name": "Dotty",
+      "Role": "vanatädi",
+      "Look": {
+        "Body": "Small",
+        "Skin": "Porcelain",
+        "Hair": "Bun",
+        "HairColor": "White",
+        "Hat": "Flowers",
+        "Glasses": "Round",
+        "FacialHair": "None",
+        "Outfit": "Dress",
+        "Cloth": "Plum",
+        "Trim": "Butter"
+      },
+      "Voice": "Lily",
+      "Manner": "Sweet and grand, calls everybody dear, and always comes back to how long she has waited for a slice of cake.",
+      "Confession": "Noh, olgu pealegi, kullake! Kell 3:00 olin ma söögitoas. Tahtsin ainult näha, kas tordi keskosa on tõesti nii mahlane, nagu kõik ütlesid!",
+      "Offended": "Mina? Minu east? Mul on väga valus, kullake."
+    },
+    {
+      "Name": "Marvin",
+      "Role": "peiupoiss",
+      "Look": {
+        "Body": "Tall",
+        "Skin": "Bronze",
+        "Hair": "Curly",
+        "HairColor": "Black",
+        "Hat": "None",
+        "Glasses": "None",
+        "FacialHair": "Moustache",
+        "Outfit": "Suit",
+        "Cloth": "Teal",
+        "Trim": "Butter"
+      },
+      "Voice": "Will",
+      "Manner": "Nervous and terribly polite, apologises to furniture, and always comes back to the speech he has to give.",
+      "Confession": "Hea küll, hea küll! Kell 3:00 oli mu asukoht kelder: harjutasin seal oma pulmakõnet hapukurkidele. Nad olid imeline publik!",
+      "Offended": "Mina? Mul on väga kahju, aga ei. Vabandust. Ei."
+    },
+    {
+      "Name": "Pilar",
+      "Role": "florist",
+      "Look": {
+        "Body": "Round",
+        "Skin": "Honey",
+        "Hair": "Long",
+        "HairColor": "Brown",
+        "Hat": "None",
+        "Glasses": "None",
+        "FacialHair": "None",
+        "Outfit": "Apron",
+        "Cloth": "Poppy",
+        "Trim": "Cream"
+      },
+      "Voice": "Matilda",
+      "Manner": "Blunt and quick, judges everybody by the plant they would be, and always comes back to her peonies.",
+      "Confession": "",
+      "Offended": "Mina? Mulle ei meeldi kook üldse. Mulle meeldivad pojengid."
+    }
+  ],
+  "Things": [
+    {
+      "Name": "Foto",
+      "Kind": "Photo",
+      "Text": "Foto Dottyst, kes seisab söögitoas tordi juures vahis. Kell tema selja taga näitab 2:30."
+    },
+    {
+      "Name": "Külaliste raamat",
+      "Kind": "Book",
+      "Text": "Kasvuhoone külaliste raamat. Viimane rida on kella 2:00 ajast: «Marvin. Ütles sidrunile tere.»"
+    },
+    {
+      "Name": "Ukse sedel",
+      "Kind": "Note",
+      "Text": "Sedel kasvuhoone uksel: «Põrand just pestud. Lukus kell 3:00 ja sees pole kedagi!»"
+    }
+  ],
+  "Ending": "Dottyle on igal pulmal lubatud esimest tükki juba üheksa-aastasest saati, aga ta pole seda kunagi saanud. Seekord alustas ta keskelt, et keegi ei märkaks."
+}

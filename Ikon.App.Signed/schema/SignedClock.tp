@@ -1,0 +1,13 @@
+# Both ways: a browser asks what time it is on the card's clock, and the server answers with the same message.
+type    = "SignedClock"
+version = 1
+
+[namespaces]
+csharp     = "Ikon.App.Signed.Protocol"
+typescript = ""
+
+[fields]
+# The browser's own time, sent back as it came
+Sent = "float64"
+# Milliseconds on the card's clock
+Now  = "float64"

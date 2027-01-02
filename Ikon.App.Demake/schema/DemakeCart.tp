@@ -1,0 +1,54 @@
+# Server → client (reliable): everything IRIS must hold to render a cart.
+# Sent when a console mounts (in reply to DemakeReady) and when the running
+# cart changes.
+#
+# Palette RAM model: SpriteSheet is TileCount × 256 bytes of 4-bit SLOT
+# indices (0 = transparent, 1-15 = colors) — a tile physically cannot show
+# more than 15 colors. TileBanks is one byte per tile selecting which of the
+# (up to 8) banks colors it; Banks is 8 × 16 master-palette indices — the
+# initial register state, rewritable per frame via the PAL opcode (palette
+# cycling). Each layer's Tiles is MapWidth × MapHeight little-endian uint16
+# tile ids, 0xFFFF = empty cell — the INITIAL tile RAM: the running map is
+# mutable via the MAPSET/MAPSHIFT opcodes and self-heals through MAPROW.
+# TileSize is 16 (chunky) or 8 (dense); the sheet packs TileSize² slot bytes
+# per tile, and sprites draw at the same granularity.
+#
+# Surfaces is the cart's material programs: a count byte, then each program's
+# length and bytes. A map cell with bit 15 set does not index the sheet — its
+# low four bits name a surface and the next five a bank, and IRIS weaves it at
+# that cell's own world coordinate. That is how a world larger than a thousand
+# tiles is drawn without repeating: sixteen programs of sixty-four bytes in
+# place of a sheet, which is the trade this machine exists to make.
+type    = "DemakeCart"
+version = 7
+
+[namespaces]
+csharp     = "Ikon.App.Demake.Protocol"
+typescript = ""
+
+[fields]
+CartId      = "string"
+Title       = "string"
+TileCount   = "uint32"
+SpriteSheet = "binary"
+TileBanks   = "binary"
+Banks       = "binary"
+TileSize    = "uint32"
+MapWidth    = "uint32"
+MapHeight   = "uint32"
+Surfaces    = "binary"
+
+Layers      = "DemakeMapLayer[]"
+
+# A layer DECLARES its kind; a cell never does. Kind 0 is tiles (Cells holds
+# MapWidth x MapHeight uint16 ids). Kind 1 is a surface: no map at all — Fill
+# names the material (bit 15 | bank | surface) evaluated at every world
+# coordinate, bounded by MaskLayer/MaskSet when MaskLayer >= 0 (bit N of
+# MaskSet = draw where that region layer's cell id is N). Kind 2 is a region
+# layer: never drawn, it is the world's logical truth and the mask source.
+[nested.DemakeMapLayer]
+Tiles     = "binary"
+Kind      = "uint32"
+Fill      = "uint32"
+MaskLayer = "int32"
+MaskSet   = "uint32"

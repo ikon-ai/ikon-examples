@@ -1,0 +1,173 @@
+{
+ "Id": "1-bird",
+ "Owner": "",
+ "Picture": "examples/1-bird.png",
+ "Url": "",
+ "Parts": "examples/1-bird-parts.png",
+ "PartsUrl": "",
+ "Width": 513,
+ "Height": 261,
+ "Facing": 2,
+ "Rig": {
+  "Gait": 2,
+  "Body": {
+   "X": 0,
+   "Y": 0,
+   "Width": 513,
+   "Height": 261,
+   "Left": 0,
+   "Top": 0
+  },
+  "Limbs": [
+   {
+    "Kind": 2,
+    "Piece": {
+     "X": 515,
+     "Y": 0,
+     "Width": 47,
+     "Height": 66,
+     "Left": 189,
+     "Top": 186
+    },
+    "Joint": {
+     "X": 0.40542664905992576,
+     "Y": 0.7846372512668397
+    },
+    "Tip": {
+     "X": 0.4395711500974659,
+     "Y": 0.9597701149425287
+    },
+    "Reach": 0.030164933345495706,
+    "Parent": -1
+   },
+   {
+    "Kind": 2,
+    "Piece": {
+     "X": 515,
+     "Y": 68,
+     "Width": 49,
+     "Height": 69,
+     "Left": 274,
+     "Top": 190
+    },
+    "Joint": {
+     "X": 0.567181843497633,
+     "Y": 0.7939244663382595
+    },
+    "Tip": {
+     "X": 0.6091617933723197,
+     "Y": 0.9904214559386973
+    },
+    "Reach": 0.027323550330055475,
+    "Parent": -1
+   },
+   {
+    "Kind": 4,
+    "Piece": {
+     "X": 515,
+     "Y": 139,
+     "Width": 169,
+     "Height": 97,
+     "Left": 2,
+     "Top": 15
+    },
+    "Joint": {
+     "X": 0.2486170380907223,
+     "Y": 0.2651962307134721
+    },
+    "Tip": {
+     "X": 0.004873294346978557,
+     "Y": 0.19731800766283525
+    },
+    "Reach": 0.07029938633568744,
+    "Parent": -1
+   },
+   {
+    "Kind": 4,
+    "Piece": {
+     "X": 686,
+     "Y": 0,
+     "Width": 170,
+     "Height": 96,
+     "Left": 341,
+     "Top": 37
+    },
+    "Joint": {
+     "X": 0.7438974717057985,
+     "Y": 0.3322754045862641
+    },
+    "Tip": {
+     "X": 0.9951267056530214,
+     "Y": 0.3007662835249042
+    },
+    "Reach": 0.06545398039629126,
+    "Parent": -1
+   }
+  ],
+  "Features": [
+   {
+    "Kind": 6,
+    "Box": {
+     "Left": 0.418,
+     "Top": 0.252,
+     "Right": 0.482,
+     "Bottom": 0.331
+    },
+    "Lid": "#D5B656",
+    "Line": "#271D00",
+    "Parent": -1
+   },
+   {
+    "Kind": 6,
+    "Box": {
+     "Left": 0.49,
+     "Top": 0.252,
+     "Right": 0.56,
+     "Bottom": 0.331
+    },
+    "Lid": "#C4AB5C",
+    "Line": "#241803",
+    "Parent": -1
+   },
+   {
+    "Kind": 7,
+    "Box": {
+     "Left": 0.451,
+     "Top": 0.371,
+     "Right": 0.519,
+     "Bottom": 0.485
+    },
+    "Lid": "#B99C4F",
+    "Line": "#261F02",
+    "Parent": -1
+   }
+  ],
+  "IsFallback": false,
+  "Refused": []
+ },
+ "Nature": {
+  "Name": "Bumble Puff",
+  "Voice": 0,
+  "Traits": [
+   2,
+   1,
+   8
+  ],
+  "Because": [
+   "round startled mouth",
+   "huge wide eyes",
+   "tiny dangling legs"
+  ],
+  "Lines": {
+   "Hello": "Ooh, hello there!",
+   "Play": "Let us bounce around!",
+   "Chase": "You cannot catch me!",
+   "Flee": "Whoosh, I am gone!",
+   "Hide": "You will never find me here.",
+   "Share": "A tasty treat for you!",
+   "Thanks": "Yum, thank you so much!",
+   "Touched": "Bop! That tickles!"
+  }
+ },
+ "MadeAt": "2026-12-25T18:59:22.165396+00:00"
+}

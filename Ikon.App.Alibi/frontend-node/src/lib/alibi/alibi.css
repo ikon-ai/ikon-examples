@@ -1,0 +1,24 @@
+/* Paper casts a small hard shadow on the paper below it */
+.alibi-cut {
+  filter: drop-shadow(0.6px 1.6px 1px rgb(45 23 54 / 0.38));
+}
+
+.alibi-suspect {
+  display: block;
+  overflow: visible;
+}
+
+/* The torn edge shows the white inside of the paper */
+.alibi-half {
+  filter: drop-shadow(1.5px 0 0 #fffaf0) drop-shadow(-1.5px 0 0 #fffaf0) drop-shadow(1px 3px 2px rgb(45 23 54 / 0.4));
+}
+
+.alibi-face,
+.alibi-thing {
+  display: block;
+}
+
+/* Many small ones are on the board at once */
+.alibi-face .alibi-cut {
+  filter: none;
+}

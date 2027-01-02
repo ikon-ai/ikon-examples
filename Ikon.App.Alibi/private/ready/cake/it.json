@@ -1,0 +1,159 @@
+{
+  "Id": "it-cake",
+  "Language": "it",
+  "Title": "La torta col buco",
+  "Happened": "Alle 3:00, nella dispensa, qualcuno ha mangiato tutto il centro della torta nuziale.",
+  "Picture": "rooms/cake.jpg",
+  "Plot": {
+    "Culprit": 0,
+    "Scene": 1,
+    "Time": 2,
+    "Places": 4,
+    "Paths": [
+      [
+        2,
+        1,
+        1,
+        2
+      ],
+      [
+        0,
+        2,
+        3,
+        0
+      ],
+      [
+        3,
+        3,
+        2,
+        0
+      ]
+    ],
+    "Lies": [
+      {
+        "Suspect": 0,
+        "Time": 2,
+        "Place": 3
+      },
+      {
+        "Suspect": 1,
+        "Time": 2,
+        "Place": 0
+      }
+    ],
+    "Proofs": [
+      {
+        "Time": 1,
+        "Place": 1,
+        "Who": 0
+      },
+      {
+        "Time": 0,
+        "Place": 0,
+        "Who": 1
+      },
+      {
+        "Time": 2,
+        "Place": 0,
+        "Who": null
+      }
+    ],
+    "Touchy": [
+      2,
+      2,
+      2
+    ]
+  },
+  "Times": [
+    "2:00",
+    "2:30",
+    "3:00",
+    "3:30"
+  ],
+  "Places": [
+    "Serra",
+    "Dispensa",
+    "Terrazza",
+    "Cantina"
+  ],
+  "Suspects": [
+    {
+      "Name": "Dotty",
+      "Role": "prozia",
+      "Look": {
+        "Body": "Small",
+        "Skin": "Porcelain",
+        "Hair": "Bun",
+        "HairColor": "White",
+        "Hat": "Flowers",
+        "Glasses": "Round",
+        "FacialHair": "None",
+        "Outfit": "Dress",
+        "Cloth": "Plum",
+        "Trim": "Butter"
+      },
+      "Voice": "Lily",
+      "Manner": "Sweet and grand, calls everybody dear, and always comes back to how long she has waited for a slice of cake.",
+      "Confession": "Uffa, e va bene, tesoro! Alle 3:00 ero nella dispensa. Volevo solo vedere se il centro era morbido come dicevano!",
+      "Offended": "Io? Alla mia età? Sono molto offesa, tesoro."
+    },
+    {
+      "Name": "Marvin",
+      "Role": "testimone dello sposo",
+      "Look": {
+        "Body": "Tall",
+        "Skin": "Bronze",
+        "Hair": "Curly",
+        "HairColor": "Black",
+        "Hat": "None",
+        "Glasses": "None",
+        "FacialHair": "Moustache",
+        "Outfit": "Suit",
+        "Cloth": "Teal",
+        "Trim": "Butter"
+      },
+      "Voice": "Will",
+      "Manner": "Nervous and terribly polite, apologises to furniture, and always comes back to the speech he has to give.",
+      "Confession": "Va bene, va bene! Alle 3:00 ero nella cantina a provare il discorso di nozze davanti ai sottaceti. Erano un pubblico meraviglioso!",
+      "Offended": "Io? Mi dispiace tanto, ma no. Scusi. No."
+    },
+    {
+      "Name": "Pilar",
+      "Role": "fioraia",
+      "Look": {
+        "Body": "Round",
+        "Skin": "Honey",
+        "Hair": "Long",
+        "HairColor": "Brown",
+        "Hat": "None",
+        "Glasses": "None",
+        "FacialHair": "None",
+        "Outfit": "Apron",
+        "Cloth": "Poppy",
+        "Trim": "Cream"
+      },
+      "Voice": "Matilda",
+      "Manner": "Blunt and quick, judges everybody by the plant they would be, and always comes back to her peonies.",
+      "Confession": "",
+      "Offended": "Io? A me la torta non piace nemmeno. A me piacciono le peonie."
+    }
+  ],
+  "Things": [
+    {
+      "Name": "Foto",
+      "Kind": "Photo",
+      "Text": "Una foto di Dotty che fa la guardia alla torta nella dispensa. L'orologio dietro di lei segna le 2:30."
+    },
+    {
+      "Name": "Libro dei visitatori",
+      "Kind": "Book",
+      "Text": "Il libro dei visitatori della serra. L'ultima riga è delle 2:00: «Marvin. Ha salutato un limone.»"
+    },
+    {
+      "Name": "Biglietto sulla porta",
+      "Kind": "Note",
+      "Text": "Un biglietto attaccato alla porta della serra: «Pavimento appena lavato. Chiuso a chiave alle 3:00, e dentro non c'è nessuno!»"
+    }
+  ],
+  "Ending": "Da quando aveva nove anni, a ogni matrimonio Dotty si sente promettere la prima fetta, e non l'ha mai avuta. Stavolta ha cominciato dal centro, così nessuno se ne sarebbe accorto."
+}

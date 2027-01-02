@@ -1,0 +1,203 @@
+{
+ "Id": "dishwasher",
+ "Idea": "The dishwasher needs emptying and everybody pretends not to notice",
+ "Script": {
+  "Title": "The First Move",
+  "Tagline": "Someone has to break the silence.",
+  "Release": "THIS THANKSGIVING",
+  "Look": "Fine-grained 35mm film, long anamorphic lenses and low autumn sunlight give a late-1990s suburban kitchen a palette of tobacco brown, butter yellow and cold surgical steel.",
+  "Cast": "The father is 58, broad and stooped, with a square face, heavy eyelids and neatly parted silver hair, wearing a burgundy cable-knit sweater, tan corduroys and brown leather slippers. The mother is 56, tall and lean, with high cheekbones and a blunt black bob, wearing an ivory silk blouse, charcoal trousers and black loafers. Their daughter is 29, compact and athletic, with a round freckled face and curly auburn hair in a high ponytail, wearing a forest-green sweatshirt, faded straight-leg jeans and white socks. Their son is 26, lanky, with a long narrow face, a sandy mustache and shaggy blond hair, wearing a washed-blue denim shirt over a white T-shirt, black jeans and gray sneakers.",
+  "Music": "A solitary felt-piano note rings out every four seconds, joined by a low, uneasy bass clarinet; muted violins pick up a quickening pulse until the full brass section bears down over pounding timpani, then everything cuts out for the delicate clink of silverware.",
+  "Delivery": "Measured, intimate, with grave restraint",
+  "Narrator": "deep",
+  "Letters": "bold",
+  "Scenes": [
+   {
+    "Picture": "Wide 40mm view across a spotless oak kitchen in pale morning light. A broad, stooped 58-year-old man with neatly parted silver hair, a burgundy cable-knit sweater, tan corduroys and brown leather slippers sits alone at the breakfast table, peeling an apple in one continuous spiral. A stainless-steel dishwasher sits beneath the counter behind him.",
+    "Motion": "The camera creeps forward as the lengthening coil of apple peel comes to rest on his slipper.",
+    "Line": "At six twelve, the cycle ended.",
+    "Card": ""
+   },
+   {
+    "Picture": "Low 75mm close-up of the stainless-steel dishwasher beneath the oak counter, a single green indicator glowing beside its recessed handle. In the brushed metal, the distorted reflection of a square-faced silver-haired man in a burgundy cable-knit sweater holds a half-peeled apple very still.",
+    "Motion": "The dishwasher door pops open two inches, a plume of steam rises and the reflected man slowly turns his back.",
+    "Line": "",
+    "Card": ""
+   },
+   {
+    "Picture": "Through a narrow gap between pantry shelves, an 85mm lens catches a tall, lean 56-year-old woman with high cheekbones, a blunt black bob, an ivory silk blouse and charcoal trousers looking straight at the steam rising from the dishwasher. Warm sunlight catches the rim of an empty porcelain cup in her hand.",
+    "Motion": "The camera slides sideways as she brings the empty cup to her lips and takes a long, deliberate sip.",
+    "Line": "By seven, everyone in the house knew.",
+    "Card": ""
+   },
+   {
+    "Picture": "Overhead 32mm view of a rectangular kitchen island in hard shafts of gold light. A compact, freckled 29-year-old woman with a curly auburn ponytail, forest-green sweatshirt, faded jeans and white socks faces a lanky 26-year-old man with shaggy blond hair, a sandy mustache, an open blue denim shirt, white T-shirt, black jeans and gray sneakers. Both are squeezed into the narrow passage on the far side of the island, opposite the open dishwasher.",
+    "Motion": "The camera descends as they sidestep twice in perfect unison, neither willing to take the clear route past the dishwasher.",
+    "Line": "",
+    "Card": "FOUR ADULTS"
+   },
+   {
+    "Picture": "A 100mm macro view in raking afternoon light looks into an oak cutlery drawer lined with dark green felt. Every molded compartment is empty except for a tiny silver pair of sugar tongs. Beyond the drawer, a lanky young man with shaggy blond hair, a sandy mustache and a washed-blue denim shirt holds a steaming bowl of spaghetti.",
+    "Motion": "The camera snaps focus from the sugar tongs to the young man's eyes as he reaches down and takes them.",
+    "Line": "They could hold out for hours.",
+    "Card": ""
+   },
+   {
+    "Picture": "Low, wide 28mm framing from inside the kitchen at dusk. A broad silver-haired man in a burgundy sweater, a lean woman with a blunt black bob and ivory blouse, a freckled young woman in a green sweatshirt with an auburn ponytail and a lanky blond young man in a denim shirt sit around a dining table in the adjoining room. Four untouched steaks glisten in the amber light. There is no cutlery.",
+    "Motion": "The camera races backward toward the dishwasher as all four chairs scrape away from the table at once.",
+    "Line": "But eventually, someone would need a fork.",
+    "Card": "ELEVEN HOURS LATER"
+   },
+   {
+    "Picture": "A perfectly symmetrical 50mm view from the back of a fully loaded dishwasher, looking out between gleaming ranks of white plates. In the cool interior light, a square-faced 58-year-old man with heavy eyelids, neatly parted silver hair and a burgundy cable-knit sweater crouches before the cutlery basket. Behind him, three adult silhouettes fill the warmly lit kitchen doorway.",
+    "Motion": "The camera stays absolutely still as he extracts a single fork and gently shuts the door on us.",
+    "Line": "",
+    "Card": ""
+   }
+  ]
+ },
+ "Shots": [
+  {
+   "Scene": {
+    "Picture": "Wide 40mm view across a spotless oak kitchen in pale morning light. A broad, stooped 58-year-old man with neatly parted silver hair, a burgundy cable-knit sweater, tan corduroys and brown leather slippers sits alone at the breakfast table, peeling an apple in one continuous spiral. A stainless-steel dishwasher sits beneath the counter behind him.",
+    "Motion": "The camera creeps forward as the lengthening coil of apple peel comes to rest on his slipper.",
+    "Line": "At six twelve, the cycle ended.",
+    "Card": ""
+   },
+   "Picture": {
+    "Name": "0.jpg",
+    "Url": "/samples/dishwasher/0.jpg"
+   },
+   "Clip": {
+    "Name": "0.mp4",
+    "Url": "/samples/dishwasher/0.mp4"
+   },
+   "Voice": {
+    "Name": "0.wav",
+    "Url": "/samples/dishwasher/0.wav"
+   },
+   "VoiceSeconds": 6.24
+  },
+  {
+   "Scene": {
+    "Picture": "Low 75mm close-up of the stainless-steel dishwasher beneath the oak counter, a single green indicator glowing beside its recessed handle. In the brushed metal, the distorted reflection of a square-faced silver-haired man in a burgundy cable-knit sweater holds a half-peeled apple very still.",
+    "Motion": "The dishwasher door pops open two inches, a plume of steam rises and the reflected man slowly turns his back.",
+    "Line": "",
+    "Card": ""
+   },
+   "Picture": {
+    "Name": "1.jpg",
+    "Url": "/samples/dishwasher/1.jpg"
+   },
+   "Clip": {
+    "Name": "1.mp4",
+    "Url": "/samples/dishwasher/1.mp4"
+   },
+   "Voice": null,
+   "VoiceSeconds": 0
+  },
+  {
+   "Scene": {
+    "Picture": "Through a narrow gap between pantry shelves, an 85mm lens catches a tall, lean 56-year-old woman with high cheekbones, a blunt black bob, an ivory silk blouse and charcoal trousers looking straight at the steam rising from the dishwasher. Warm sunlight catches the rim of an empty porcelain cup in her hand.",
+    "Motion": "The camera slides sideways as she brings the empty cup to her lips and takes a long, deliberate sip.",
+    "Line": "By seven, everyone in the house knew.",
+    "Card": ""
+   },
+   "Picture": {
+    "Name": "2.jpg",
+    "Url": "/samples/dishwasher/2.jpg"
+   },
+   "Clip": {
+    "Name": "2.mp4",
+    "Url": "/samples/dishwasher/2.mp4"
+   },
+   "Voice": {
+    "Name": "2.wav",
+    "Url": "/samples/dishwasher/2.wav"
+   },
+   "VoiceSeconds": 5.84
+  },
+  {
+   "Scene": {
+    "Picture": "Overhead 32mm view of a rectangular kitchen island in hard shafts of gold light. A compact, freckled 29-year-old woman with a curly auburn ponytail, forest-green sweatshirt, faded jeans and white socks faces a lanky 26-year-old man with shaggy blond hair, a sandy mustache, an open blue denim shirt, white T-shirt, black jeans and gray sneakers. Both are squeezed into the narrow passage on the far side of the island, opposite the open dishwasher.",
+    "Motion": "The camera descends as they sidestep twice in perfect unison, neither willing to take the clear route past the dishwasher.",
+    "Line": "",
+    "Card": "FOUR ADULTS"
+   },
+   "Picture": {
+    "Name": "3.jpg",
+    "Url": "/samples/dishwasher/3.jpg"
+   },
+   "Clip": {
+    "Name": "3.mp4",
+    "Url": "/samples/dishwasher/3.mp4"
+   },
+   "Voice": null,
+   "VoiceSeconds": 0
+  },
+  {
+   "Scene": {
+    "Picture": "A 100mm macro view in raking afternoon light looks into an oak cutlery drawer lined with dark green felt. Every molded compartment is empty except for a tiny silver pair of sugar tongs. Beyond the drawer, a lanky young man with shaggy blond hair, a sandy mustache and a washed-blue denim shirt holds a steaming bowl of spaghetti.",
+    "Motion": "The camera snaps focus from the sugar tongs to the young man's eyes as he reaches down and takes them.",
+    "Line": "They could hold out for hours.",
+    "Card": ""
+   },
+   "Picture": {
+    "Name": "4.jpg",
+    "Url": "/samples/dishwasher/4.jpg"
+   },
+   "Clip": {
+    "Name": "4.mp4",
+    "Url": "/samples/dishwasher/4.mp4"
+   },
+   "Voice": {
+    "Name": "4.wav",
+    "Url": "/samples/dishwasher/4.wav"
+   },
+   "VoiceSeconds": 5.84
+  },
+  {
+   "Scene": {
+    "Picture": "Low, wide 28mm framing from inside the kitchen at dusk. A broad silver-haired man in a burgundy sweater, a lean woman with a blunt black bob and ivory blouse, a freckled young woman in a green sweatshirt with an auburn ponytail and a lanky blond young man in a denim shirt sit around a dining table in the adjoining room. Four untouched steaks glisten in the amber light. There is no cutlery.",
+    "Motion": "The camera races backward toward the dishwasher as all four chairs scrape away from the table at once.",
+    "Line": "But eventually, someone would need a fork.",
+    "Card": "ELEVEN HOURS LATER"
+   },
+   "Picture": {
+    "Name": "5.jpg",
+    "Url": "/samples/dishwasher/5.jpg"
+   },
+   "Clip": {
+    "Name": "5.mp4",
+    "Url": "/samples/dishwasher/5.mp4"
+   },
+   "Voice": {
+    "Name": "5.wav",
+    "Url": "/samples/dishwasher/5.wav"
+   },
+   "VoiceSeconds": 6.48
+  },
+  {
+   "Scene": {
+    "Picture": "A perfectly symmetrical 50mm view from the back of a fully loaded dishwasher, looking out between gleaming ranks of white plates. In the cool interior light, a square-faced 58-year-old man with heavy eyelids, neatly parted silver hair and a burgundy cable-knit sweater crouches before the cutlery basket. Behind him, three adult silhouettes fill the warmly lit kitchen doorway.",
+    "Motion": "The camera stays absolutely still as he extracts a single fork and gently shuts the door on us.",
+    "Line": "",
+    "Card": ""
+   },
+   "Picture": {
+    "Name": "6.jpg",
+    "Url": "/samples/dishwasher/6.jpg"
+   },
+   "Clip": {
+    "Name": "6.mp4",
+    "Url": "/samples/dishwasher/6.mp4"
+   },
+   "Voice": null,
+   "VoiceSeconds": 0
+  }
+ ],
+ "Music": {
+  "Name": "music.mp3",
+  "Url": "/samples/dishwasher/music.mp3"
+ }
+}

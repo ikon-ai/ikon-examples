@@ -1,0 +1,26 @@
+# Server → client (reliable): one VOX speech utterance. Speech is an EVENT
+# spanning seconds, not per-frame chip state — it must not vanish with a
+# dropped display frame, so it rides the reliable channel.
+# Phonemes is pairs of [phonemeId u8, durationFrames u8]; ids index the fixed
+# phoneme ROM both sides hold. PitchHz is the robotic base pitch; the voice
+# fields are per-mille scalars (1000 = neutral, 0 = "use the default"):
+# Throat scales all formants (tract length), Mouth scales F2 (articulation),
+# Breath mixes noise into voiced phonemes, Droop is pitch fall per second,
+# Wobble is a slow glottis vibrato. Speed never rides the wire — the server
+# pre-scales the phoneme durations. Flags bit0: interrupt the last utterance.
+type    = "DemakeSay"
+version = 2
+
+[namespaces]
+csharp     = "Ikon.App.Demake.Protocol"
+typescript = ""
+
+[fields]
+PitchHz  = "uint32"
+Phonemes = "binary"
+ThroatPm = "uint32"
+MouthPm  = "uint32"
+BreathPm = "uint32"
+DroopPm  = "uint32"
+WobblePm = "uint32"
+Flags    = "uint32"

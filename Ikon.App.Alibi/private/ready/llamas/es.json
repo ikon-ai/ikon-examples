@@ -1,0 +1,187 @@
+{
+  "Id": "es-llamas",
+  "Language": "es",
+  "Title": "Cuatro llamas y ni un portón",
+  "Happened": "A las 10:30 alguien abrió el corral y dejó salir a cuatro llamas premiadas a la feria del pueblo.",
+  "Picture": "rooms/llamas.jpg",
+  "Plot": {
+    "Culprit": 3,
+    "Scene": 2,
+    "Time": 1,
+    "Places": 5,
+    "Paths": [
+      [
+        2,
+        3,
+        3,
+        4
+      ],
+      [
+        2,
+        1,
+        1,
+        0
+      ],
+      [
+        2,
+        1,
+        3,
+        0
+      ],
+      [
+        0,
+        2,
+        3,
+        2
+      ]
+    ],
+    "Lies": [
+      {
+        "Suspect": 3,
+        "Time": 1,
+        "Place": 3
+      },
+      {
+        "Suspect": 0,
+        "Time": 1,
+        "Place": 4
+      }
+    ],
+    "Proofs": [
+      {
+        "Time": 1,
+        "Place": 4,
+        "Who": null
+      },
+      {
+        "Time": 3,
+        "Place": 0,
+        "Who": 1
+      },
+      {
+        "Time": 2,
+        "Place": 3,
+        "Who": 0
+      }
+    ],
+    "Touchy": [
+      1,
+      2,
+      3,
+      1
+    ]
+  },
+  "Times": [
+    "10:00",
+    "10:30",
+    "11:00",
+    "11:30"
+  ],
+  "Places": [
+    "Panadería",
+    "Huerto",
+    "Corral",
+    "Granero",
+    "Tetería"
+  ],
+  "Suspects": [
+    {
+      "Name": "Rufus",
+      "Role": "alcalde",
+      "Look": {
+        "Body": "Round",
+        "Skin": "Peach",
+        "Hair": "None",
+        "HairColor": "Ginger",
+        "Hat": "Top",
+        "Glasses": "Monocle",
+        "FacialHair": "Moustache",
+        "Outfit": "Suit",
+        "Cloth": "Poppy",
+        "Trim": "Butter"
+      },
+      "Voice": "Daniel",
+      "Manner": "Pompous and booming, speaks as if to a crowd, and always comes back to the ribbon he is going to cut.",
+      "Confession": "¡Está bien! A las 10:30 estaba en el granero, probándome la banda del premio. ¡Es para una cabra, y a mí me queda mejor!",
+      "Offended": "¿Yo? ¡Un alcalde abre las ferias, amigo mío, no los portones!"
+    },
+    {
+      "Name": "Ingrid",
+      "Role": "cartera",
+      "Look": {
+        "Body": "Tall",
+        "Skin": "Porcelain",
+        "Hair": "Bob",
+        "HairColor": "Blond",
+        "Hat": "Cap",
+        "Glasses": "Square",
+        "FacialHair": "None",
+        "Outfit": "Uniform",
+        "Cloth": "Sky",
+        "Trim": "Butter"
+      },
+      "Voice": "Alice",
+      "Manner": "Exact and brisk, counts everything, and always comes back to letters with too few stamps.",
+      "Confession": "",
+      "Offended": "¿Yo? Nunca he abierto nada que no llevara mi nombre."
+    },
+    {
+      "Name": "Tobias",
+      "Role": "apicultor",
+      "Look": {
+        "Body": "Sturdy",
+        "Skin": "Umber",
+        "Hair": "Short",
+        "HairColor": "Grey",
+        "Hat": "Straw",
+        "Glasses": "None",
+        "FacialHair": "Beard",
+        "Outfit": "Overalls",
+        "Cloth": "Leaf",
+        "Trim": "Butter"
+      },
+      "Voice": "Bill",
+      "Manner": "Slow and calm, long pauses, compares everything to bees, and asks what the bees would say.",
+      "Confession": "",
+      "Offended": "¿Yo? No. Las abejas se lo habrían contado."
+    },
+    {
+      "Name": "Wilma",
+      "Role": "profesora de punto",
+      "Look": {
+        "Body": "Small",
+        "Skin": "Honey",
+        "Hair": "Afro",
+        "HairColor": "Brown",
+        "Hat": "None",
+        "Glasses": "Round",
+        "FacialHair": "None",
+        "Outfit": "Jumper",
+        "Cloth": "Pink",
+        "Trim": "Teal"
+      },
+      "Voice": "Jessica",
+      "Manner": "Chatty and warm, starts in the middle of a story, and always comes back to how soft something is.",
+      "Confession": "¡Ay, está bien! ¡A las 10:30 estaba en el corral! ¡Se las veía tan calentitas con tanta lana, y me miraban!",
+      "Offended": "¿Yo? ¡Estaba contando puntos! Ahora tengo que empezar de nuevo."
+    }
+  ],
+  "Things": [
+    {
+      "Name": "Cartelito",
+      "Kind": "Note",
+      "Text": "Un cartel de la puerta de la tetería: «Emergencia de tetera. Vuelvo enseguida.» Lo colgaron a las 10:30, sin nadie dentro."
+    },
+    {
+      "Name": "Recibo",
+      "Kind": "Receipt",
+      "Text": "Un recibo de la panadería, 11:30: un bollo, dos sellos, pagado por Ingrid."
+    },
+    {
+      "Name": "Foto del premio",
+      "Kind": "Camera",
+      "Text": "La imagen de esta cámara es de las 11:00: Rufus en el granero, dándole la mano a una cabra."
+    }
+  ],
+  "Ending": "Wilma les había prometido a las llamas que verían el castillo hinchable, y ella cumple sus promesas. Las cuatro están bien, y una de ellas ganó una tarta."
+}

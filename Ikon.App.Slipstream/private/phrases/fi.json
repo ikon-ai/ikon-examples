@@ -1,0 +1,24 @@
+{
+  "times": ["toinen kerta", "kolmas kerta", "neljäs kerta", "viides kerta", "kuudes kerta"],
+  "places": ["ensimmäinen", "toinen", "kolmas", "neljäs", "viides", "kuudes", "seitsemäs", "kahdeksas"],
+  "lines": {
+    "start": ["Ja matkaan! {laps} kierrosta, ja {a} lähtee keulasta!", "Valot sammuvat, nyt mennään! {a} johtaa!", "Nyt lähti! Kahdeksan autoa, {laps} kierrosta!"],
+    "lead": ["{a} menee johtoon!", "Kärki vaihtuu! Nyt johtaa {a}!", "{a} ohittaa ja on ensimmäinen!", "Siinä se on! {a} on kärjessä!"],
+    "pass": ["{a} menee ohi! {b} jää taakse!", "{a} löytää raon, ja {b} menettää paikan!", "Hieno ohitus! {a} on nyt {place}!", "{b} ei pysty puolustamaan! {a} menee!"],
+    "slingshot": ["Imusta ohi! {a} lentää, ja {b} jää!", "Mikä linko! {a} menee ohi!", "{a} käytti imun täydellisesti!", "Imuun, sivulle ja ohi! {a} on {place}!"],
+    "touch": ["Kosketus! {a} ja {b}!", "Oho, nyt osuu! {a} ja {b} kylki kyljessä!", "Maalit vaihtuivat! {a} ja {b}!"],
+    "feud": ["Taas mennään! {a} edellä, {b} takana!", "{a} ja {b} eivät jätä toisiaan rauhaan!", "Jo {count} kertaa paikat vaihtoon! {a} edellä, {b} perässä!"],
+    "crash": ["Voi ei! {a} on seinässä, mutka {turn}!", "{a} pyörii! Mutka {turn} puree!", "Kova osuma! {a}, mutka {turn}!", "{a} menettää auton hallinnan!"],
+    "crashAgain": ["{a} ja mutka {turn}! {times} tänään!", "Taas mutka {turn}! {a}, {times} tänään!"],
+    "takeover": ["{a} tulee mukaan kisaan!", "Ja sieltä tulee {a}, suoraan tositoimiin!"],
+    "lastLap": ["Viimeinen kierros! {a} johtaa, ja {b} jahtaa!", "Kierros jäljellä! {a} on edessä!"],
+    "lastLapClose": ["Viimeinen kierros! {a} johtaa, mutta {b} on aivan kiinni!", "Yksi kierros, eikä mitään eroa! {a} ja {b}!"],
+    "record": ["{a} ajoi juuri radan parhaan kierroksen!", "Uusi rataennätys! {a}!"],
+    "win": ["{a} voittaa! Mikä ajo!", "Maalissa! {a} vie voiton!", "Se on {a}! {a} voittaa kisan!"],
+    "winAgain": ["{a} voittaa taas! {times} tänään!", "Voittaja on {a}! {times} tänään!"],
+    "photo": ["Maalikamera! {a} vie nenän mitalla, {b} toinen!", "Rinnakkain maaliin! {a} juuri ja juuri ennen, {b} perässä!"],
+    "finish": ["{a} on maalissa! Sija on {place}!", "Ja {a} ylittää viivan, {place}!"],
+    "chase": ["{a} on aivan takana! {b} näkee sen peileistä!", "{b} edellä, {a} aivan kannoilla!", "Löytääkö {a} ohituspaikan?", "{a} ahdistelee, {b} puolustaa!", "{a} saalistaa! {b}, varo!"],
+    "alone": ["{a} on karussa, edessä vapaa rata!", "{b} tarvitsee nyt jotain erityistä! {a} karkaa!", "{a} ajaa omaa kisaansa!"]
+  }
+}

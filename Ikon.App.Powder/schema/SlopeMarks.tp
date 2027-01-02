@@ -1,0 +1,13 @@
+# Server to everybody on a slope, about 15 times a second: where the riders are. Each one is complete,
+# so the next makes up for a lost one.
+type    = "SlopeMarks"
+version = 1
+unreliable = true
+
+[namespaces]
+csharp     = "Ikon.App.Powder.Protocol"
+typescript = ""
+
+[fields]
+# For each rider the client id (int32) and a mark (Marks.cs), little-endian
+Riders = "binary"

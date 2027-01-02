@@ -1,0 +1,98 @@
+{
+  "facts": {
+    "dodgesLeft": [
+      "Tu esquives à gauche, {name}. {n} fois sur {of}."
+    ],
+    "dodgesRight": [
+      "Tu esquives à droite, {name}. {n} fois sur {of}."
+    ],
+    "dodgesBack": [
+      "Tu sautes en arrière, {name}. {n} fois sur {of}."
+    ],
+    "hidesBehindPillar": [
+      "Encore derrière le rouge à lèvres, {name} ? {n} attaques sur {of} !"
+    ],
+    "throwsFromFar": [
+      "Tu lances de loin, {name}. {n} lancers sur {of}."
+    ],
+    "staysClose": [
+      "Tu restes juste sous mon nez, {name}. {n} lancers sur {of}."
+    ],
+    "helpsSameFriend": [
+      "Tu cours toujours vers {friend}, {name}. {n} fois sur {of}."
+    ],
+    "fallsForAttack": [
+      "Le même tour t'a eu {n} fois, {name}. {n} fois !"
+    ]
+  },
+  "factsAboutAll": {
+    "dodgesLeft": [
+      "Vous esquivez tous à gauche. {n} fois sur {of} !"
+    ],
+    "dodgesRight": [
+      "Vous esquivez tous à droite. {n} fois sur {of} !"
+    ],
+    "dodgesBack": [
+      "Vous sautez tous en arrière. {n} fois sur {of} !"
+    ],
+    "hidesBehindPillar": [
+      "Vous vous cachez tous derrière mon rouge à lèvres. {n} fois sur {of} !"
+    ],
+    "throwsFromFar": [
+      "Vous lancez tous de loin. {n} lancers sur {of} !"
+    ],
+    "staysClose": [
+      "Vous restez tous sous mon nez. {n} lancers sur {of} !"
+    ],
+    "fallsForAttack": [
+      "Le même tour vous a eus {n} fois !"
+    ]
+  },
+  "threats": {
+    "dodgesLeft": [
+      "Mon autre main t'attend là-bas."
+    ],
+    "dodgesRight": [
+      "Mon autre main t'attend là-bas."
+    ],
+    "dodgesBack": [
+      "Attention à ce qu'il y a derrière toi."
+    ],
+    "hidesBehindPillar": [
+      "Tu aimes le parfum ?"
+    ],
+    "throwsFromFar": [
+      "Regarde ce que j'ai trouvé. Un miroir !"
+    ],
+    "staysClose": [
+      "Mon bras a besoin d'exercice."
+    ],
+    "helpsSameFriend": [
+      "J'y serai aussi."
+    ],
+    "fallsForAttack": [
+      "Alors, le revoilà."
+    ]
+  },
+  "began": [
+    "Qui... a touché... mes cheveux ?",
+    "Mes cheveux ! Tu vas me le payer !"
+  ],
+  "nothing": [
+    "Tu es difficile à lire. C'est agaçant.",
+    "Je vous surveille. Tous."
+  ],
+  "won": [
+    "Regardez ça. Pas un cheveu de travers.",
+    "J'ai gagné, et je suis splendide. Encore !"
+  ],
+  "beaten": [
+    "Mes cheveux ! Je m'en souviendrai. Je me souviens de tout !"
+  ],
+  "deaf": [
+    "Je n'ai pas entendu. J'écoutais mes cheveux."
+  ],
+  "hello": [
+    "On regarde, mais on ne touche pas aux cheveux."
+  ]
+}

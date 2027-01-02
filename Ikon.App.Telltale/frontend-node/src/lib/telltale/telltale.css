@@ -1,0 +1,143 @@
+/* The wall and the small things beside it. The colours are those of branding/brand.md, palette.ts and the theme in TelltaleApp.cs. */
+.tt-wall {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  min-height: 200px;
+  overflow: hidden;
+  background: #0a0e13;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.tt-wall canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+/* The wall in words, for a screen reader and for a check that reads the page as text */
+.tt-told {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.tt-tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.tt-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 36px;
+  padding: 0 12px;
+  border: 1px solid #232e3a;
+  border-radius: 5px;
+  background: transparent;
+  color: #e6edf3;
+  font: 500 13px Barlow, system-ui, sans-serif;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.tt-button:hover {
+  background: #18212b;
+}
+
+.tt-button:focus-visible {
+  outline: 2px solid #6fc3d8;
+  outline-offset: 2px;
+}
+
+.tt-button.is-primary {
+  height: 44px;
+  padding: 0 18px;
+  border-color: #f5b544;
+  background: #f5b544;
+  color: #0a0e13;
+  font-weight: 600;
+  font-size: 15px;
+}
+
+.tt-button.is-primary:hover {
+  opacity: 0.9;
+}
+
+.tt-link {
+  min-width: 0;
+  flex: 1 1 220px;
+  padding: 8px 10px;
+  overflow: hidden;
+  border: 1px solid #232e3a;
+  border-radius: 5px;
+  background: #18212b;
+  color: #e6edf3;
+  font: 12px 'JetBrains Mono', ui-monospace, monospace;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  user-select: all;
+}
+
+.tt-hint {
+  color: #8593a3;
+  font-size: 13px;
+}
+
+.tt-print {
+  display: none;
+}
+
+/* On paper: the handover note and its log alone, in ink on white */
+@media print {
+  html,
+  body {
+    height: auto !important;
+    overflow: visible !important;
+    background: #fff !important;
+  }
+
+  body > *:not(.tt-print) {
+    display: none !important;
+  }
+
+  .tt-print {
+    display: block;
+    padding: 12mm 4mm;
+    color: #111;
+    font: 11pt/1.45 Barlow, Helvetica, Arial, sans-serif;
+  }
+
+  .tt-print h1 {
+    margin: 0 0 6mm;
+    font: 600 18pt 'Barlow Condensed', Helvetica, Arial, sans-serif;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+  }
+
+  .tt-print-note {
+    margin: 0 0 4mm;
+    font-size: 13pt;
+  }
+
+  .tt-print-small {
+    margin: 0 0 6mm;
+    color: #555;
+    font-size: 9pt;
+  }
+
+  .tt-print pre {
+    margin: 0;
+    border-top: 0.2mm solid #ccc;
+    padding-top: 3mm;
+    font: 9pt/1.6 'JetBrains Mono', ui-monospace, monospace;
+    white-space: pre-wrap;
+  }
+}

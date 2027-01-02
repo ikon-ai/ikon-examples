@@ -1,0 +1,18 @@
+# Server -> browsers: something happened, to be seen and heard once.
+type    = "JobNews"
+version = 1
+
+[namespaces]
+csharp     = "Ikon.App.InsideJob.Protocol"
+typescript = ""
+
+[fields]
+# NewsKind in Game/Job.cs, or 100 when somebody in the crew points at a place
+Kind   = "int32"
+Floor  = "int32"
+X      = "float32"
+Z      = "float32"
+# Number of the guard, or -1
+Guard  = "int32"
+Text   = "string"
+Target = "int32"

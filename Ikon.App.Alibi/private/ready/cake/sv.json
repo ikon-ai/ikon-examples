@@ -1,0 +1,159 @@
+{
+  "Id": "sv-cake",
+  "Language": "sv",
+  "Title": "Den urholkade tårtan",
+  "Happened": "Klockan 3:00 åt någon upp hela mitten av bröllopstårtan i skafferiet.",
+  "Picture": "rooms/cake.jpg",
+  "Plot": {
+    "Culprit": 0,
+    "Scene": 1,
+    "Time": 2,
+    "Places": 4,
+    "Paths": [
+      [
+        2,
+        1,
+        1,
+        2
+      ],
+      [
+        0,
+        2,
+        3,
+        0
+      ],
+      [
+        3,
+        3,
+        2,
+        0
+      ]
+    ],
+    "Lies": [
+      {
+        "Suspect": 0,
+        "Time": 2,
+        "Place": 3
+      },
+      {
+        "Suspect": 1,
+        "Time": 2,
+        "Place": 0
+      }
+    ],
+    "Proofs": [
+      {
+        "Time": 1,
+        "Place": 1,
+        "Who": 0
+      },
+      {
+        "Time": 0,
+        "Place": 0,
+        "Who": 1
+      },
+      {
+        "Time": 2,
+        "Place": 0,
+        "Who": null
+      }
+    ],
+    "Touchy": [
+      2,
+      2,
+      2
+    ]
+  },
+  "Times": [
+    "2:00",
+    "2:30",
+    "3:00",
+    "3:30"
+  ],
+  "Places": [
+    "Växthus",
+    "Skafferi",
+    "Terrass",
+    "Källare"
+  ],
+  "Suspects": [
+    {
+      "Name": "Dotty",
+      "Role": "grandtant",
+      "Look": {
+        "Body": "Small",
+        "Skin": "Porcelain",
+        "Hair": "Bun",
+        "HairColor": "White",
+        "Hat": "Flowers",
+        "Glasses": "Round",
+        "FacialHair": "None",
+        "Outfit": "Dress",
+        "Cloth": "Plum",
+        "Trim": "Butter"
+      },
+      "Voice": "Lily",
+      "Manner": "Sweet and grand, calls everybody dear, and always comes back to how long she has waited for a slice of cake.",
+      "Confession": "Åh, jaja, kära du! Jag var i skafferiet klockan 3:00. Jag ville bara se om mitten var lika saftig som alla sa!",
+      "Offended": "Jag? I min ålder? Jag är djupt sårad, kära du."
+    },
+    {
+      "Name": "Marvin",
+      "Role": "marskalk",
+      "Look": {
+        "Body": "Tall",
+        "Skin": "Bronze",
+        "Hair": "Curly",
+        "HairColor": "Black",
+        "Hat": "None",
+        "Glasses": "None",
+        "FacialHair": "Moustache",
+        "Outfit": "Suit",
+        "Cloth": "Teal",
+        "Trim": "Butter"
+      },
+      "Voice": "Will",
+      "Manner": "Nervous and terribly polite, apologises to furniture, and always comes back to the speech he has to give.",
+      "Confession": "Okej, okej! Klockan 3:00 var jag i källaren och övade på mitt bröllopstal för de inlagda gurkorna. De var en underbar publik!",
+      "Offended": "Jag? Förlåt, men nej. Förlåt. Nej."
+    },
+    {
+      "Name": "Pilar",
+      "Role": "florist",
+      "Look": {
+        "Body": "Round",
+        "Skin": "Honey",
+        "Hair": "Long",
+        "HairColor": "Brown",
+        "Hat": "None",
+        "Glasses": "None",
+        "FacialHair": "None",
+        "Outfit": "Apron",
+        "Cloth": "Poppy",
+        "Trim": "Cream"
+      },
+      "Voice": "Matilda",
+      "Manner": "Blunt and quick, judges everybody by the plant they would be, and always comes back to her peonies.",
+      "Confession": "",
+      "Offended": "Jag? Jag tycker inte ens om tårta. Jag tycker om pioner."
+    }
+  ],
+  "Things": [
+    {
+      "Name": "Kortet",
+      "Kind": "Photo",
+      "Text": "Ett kort på Dotty som står vakt över tårtan i skafferiet. Klockan bakom henne visar 2:30."
+    },
+    {
+      "Name": "Gästboken",
+      "Kind": "Book",
+      "Text": "Gästboken från växthuset. Sista raden är från 2:00: «Marvin. Hälsade på en citron.»"
+    },
+    {
+      "Name": "Lappen på dörren",
+      "Kind": "Note",
+      "Text": "En lapp från växthusdörren: «Golvet är nytvättat. Låst klockan 3:00, och ingen därinne!»"
+    }
+  ],
+  "Ending": "Dotty har fått löfte om den första biten på varje bröllop sedan hon var nio år, och hon har aldrig fått den. Den här gången började hon i mitten, så att ingen skulle märka något."
+}

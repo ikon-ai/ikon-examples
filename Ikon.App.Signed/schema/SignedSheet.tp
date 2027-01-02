@@ -1,0 +1,19 @@
+# Everything on a signature but the ink. A signer sends their own stickers, hand, color and height, and the server sends all of it to the others.
+type    = "SignedSheet"
+version = 1
+
+[namespaces]
+csharp     = "Ikon.App.Signed.Protocol"
+typescript = ""
+
+[fields]
+Id     = "string"
+Name   = "string"
+Words  = "string"
+Hand   = "int32"
+Color  = "int32"
+Height = "float64"
+# Five numbers for each sticker: kind, x, y, size, and its turn in hundredths of a radian
+Stickers = "int32[]"
+# The address of the photo, or empty
+Photo  = "string"

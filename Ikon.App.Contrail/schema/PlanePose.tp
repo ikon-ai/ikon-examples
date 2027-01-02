@@ -1,0 +1,27 @@
+# Page -> server, 15 times a second: where one aeroplane is. A lost one is replaced by the next.
+type       = "PlanePose"
+version    = 1
+unreliable = true
+
+[namespaces]
+csharp     = "Ikon.App.Contrail.Protocol"
+typescript = ""
+
+[fields]
+# Which placing by the server this follows. The server ignores poses from before it moved the aeroplane
+Placing = "int32"
+# Metres east of the middle of the world, above the sea, and south of the middle
+X = "float32"
+Y = "float32"
+Z = "float32"
+# Degrees: 0 is north and it grows clockwise. Pitch is up, roll is to the right
+Yaw   = "float32"
+Pitch = "float32"
+Roll  = "float32"
+# Metres a second, along the way it flies and upwards
+Speed = "float32"
+Climb = "float32"
+# 0 to 1
+Throttle = "float32"
+# 1 = wheels on the ground, 2 = the trail is on, 4 = waving with the wings, 8 = in the sea
+Flags = "int32"

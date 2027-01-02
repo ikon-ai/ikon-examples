@@ -1,0 +1,12 @@
+# Client → server (reliable): a click or tap on the picture, in the console's own
+# pixels. A game reads it with Chip.Tapped, and the shelf opens the game under it.
+type    = "DemakeTap"
+version = 1
+
+[namespaces]
+csharp     = "Ikon.App.Demake.Protocol"
+typescript = ""
+
+[fields]
+X = "uint32"
+Y = "uint32"

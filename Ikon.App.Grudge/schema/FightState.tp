@@ -1,0 +1,14 @@
+# Server to everybody in the arena, 20 times a second. Each one is complete, so the next makes up for a lost one.
+type       = "FightState"
+version    = 1
+unreliable = true
+
+[namespaces]
+csharp     = "Ikon.App.Grudge.Protocol"
+typescript = ""
+
+[fields]
+# Steps since the arena opened
+Step  = "int32"
+# The boss, the fighters, the attacks, what is in the air and what happened lately. Snapshot.cs writes it and snapshot.ts reads it
+World = "binary"

@@ -1,0 +1,11 @@
+# Server to browsers: the card opens for everybody at the same moment.
+type    = "SignedCue"
+version = 1
+
+[namespaces]
+csharp     = "Ikon.App.Signed.Protocol"
+typescript = ""
+
+[fields]
+# Milliseconds on the card's clock
+StartsAt = "float64"
